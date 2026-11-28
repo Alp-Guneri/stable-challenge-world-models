@@ -1,6 +1,7 @@
 """Plots and tables for the InfoNCE experiments: the ablation's report with this experiment's panels and colors.
 
     .venv/bin/python experiments/infonce/report.py --name weights
+    .venv/bin/python experiments/infonce/report.py --name contrastive
 
 Writes experiments/infonce/results/<name>/report/ (same files as experiments/ablations/report.py, the grouped figures
 being training_by_loss_cnn-mlp.png and top1_by_horizon_by_loss_cnn-mlp.png).
@@ -15,7 +16,9 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "ablations"))
 sys.path.insert(1, str(HERE))
 import report as ablation_report  # noqa: E402  (experiments/ablations/report.py)
-from infonce_presets import LOSS_GROUPS, LOSS_STYLE, SUITES  # noqa: E402
+import json  # noqa: E402
+
+from infonce_presets import SUITE_GROUPS, SUITE_STYLE, SUITES  # noqa: E402
 
 
 def main():
@@ -24,10 +27,24 @@ def main():
     p.add_argument("--name", required=True, help="<results-root>/<name>/")
     p.add_argument("--results-root", type=Path, default=HERE / "results")
     p.add_argument("--smooth", type=int, default=None, help="rolling-mean window in steps (default: run length/200)")
+    p.add_argument("--suite", choices=SUITES, default=None,
+                   help="panels and colors of this suite (default: the one the run was launched with)")
     args = p.parse_args()
-    order = SUITES.get(args.name) or [c for suite in SUITES.values() for c in suite]
-    ablation_report.report(args.results_root / args.name, args.smooth, combo_order=order, loss_style=LOSS_STYLE,
-                           loss_groups=LOSS_GROUPS)
+    results = args.results_root / args.name
+    suite = args.suite or suite_of(results, args.name)
+    ablation_report.report(results, args.smooth, combo_order=SUITES[suite], loss_style=SUITE_STYLE[suite],
+                           loss_groups=SUITE_GROUPS[suite])
+
+
+def suite_of(results, name):
+    """The suite a run was launched with (its jobs.json); else the suite named like the run; else "weights"."""
+    try:
+        suite = json.loads((results / "jobs.json").read_text())["args"]["suite"]
+        if suite in SUITES:
+            return suite
+    except (OSError, ValueError, KeyError):
+        pass
+    return name if name in SUITES else "weights"
 
 
 if __name__ == "__main__":

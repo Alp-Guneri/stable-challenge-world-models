@@ -49,6 +49,7 @@ Predictor-history variants (presets.HISTORY_ENCODERS / HISTORY_PREDICTORS, exper
 
 from __future__ import annotations
 
+import math
 import sys
 from pathlib import Path
 
@@ -427,6 +428,51 @@ class WorldModel(nn.Module):
 
 # ------------------------------------------------------------------------------------------------------ losses
 
+# Contrastive losses from two stable-pretraining pull requests, not merged at the time of writing, copied here (same
+# math, line for line) so the installed package is not needed. Training runs on one process, so the PRs' cross-GPU
+# gathering reduces to the local batch (rank 0, world size 1); tests compare these with the PRs' own classes.
+
+def rince(pred, target, temperature, q, lam):
+    """Robust InfoNCE (Chuang et al. 2022), as RINCELoss._compute in stable-pretraining PR #477 (head 8d8a6f4).
+    pred, target [B, D]: each prediction's positive is its own target, the candidates are every target in the batch."""
+    logits = (F.normalize(pred, dim=-1) @ F.normalize(target, dim=-1).T) / temperature
+    pos = logits.gather(1, torch.arange(len(pred), device=pred.device).unsqueeze(1)).squeeze(1)
+    log_s = torch.logsumexp(logits, dim=1)
+    return (torch.exp(q * pos) * torch.expm1(q * (math.log(lam) + log_s - pos)) / q).mean()
+
+
+def pvc_geometric(views, temperature):
+    """Poly-view contrastive loss with geometric aggregation (Shidani et al. 2024), as PVCLoss(aggregation="geometric")
+    in stable-pretraining PR #482 (head c61d2ee). views: M >= 2 tensors [K, D], row i of each from the same sample.
+    For every ordered pair of a sample's views, one must pick the other out of every other sample's views; the
+    sample's remaining views are masked. M = 2 is NT-Xent."""
+    z = F.normalize(torch.stack(list(views)), dim=-1)  # [M, K, D]
+    m, k = z.shape[:2]
+    n = m * k
+    anchors = z.reshape(n, -1)
+    logits = anchors @ anchors.T / temperature  # [M * K, M * K]
+    rows = torch.arange(n, device=z.device)
+    same_sample = rows[None, :] % k == rows[:, None] % k
+    lse_neg = logits.masked_fill(same_sample, -torch.inf).logsumexp(dim=-1)
+    shifts = torch.arange(1, m, device=z.device)
+    targets = ((rows[:, None] // k + shifts) % m) * k + rows[:, None] % k
+    pos = logits.gather(1, targets)  # [M * K, M - 1]
+    nll = torch.logaddexp(pos, lse_neg[:, None]) - pos
+    return nll.mean()
+
+
+def multi_rollout(model, emb, actions, views):
+    """The rollouts of a preset with `views` views (presets.py): views - 1 rollouts, from the contexts ending at t,
+    t+5, ..., each to t+25. Returns (preds, compared):
+        preds     list of [B, HORIZON - r, D]: rollout r predicts horizons r+1 .. HORIZON (preds[0] is the evaluator's)
+        compared  {horizon k: [its prediction from every rollout]} for the horizons every rollout predicts (k >= views
+                  - 1), each with views - 1 predictions; with the target, that is `views` views of horizon k."""
+    c = model.encoder.context_len
+    preds = [model.rollout(emb[:, r : r + c], actions[:, r:]).float() for r in range(views - 1)]
+    compared = {k: [preds[r][:, k - 1 - r] for r in range(views - 1)] for k in range(views - 1, HORIZON + 1)}
+    return preds, compared
+
+
 def effective_rank(x):
     """exp(entropy) of the normalized covariance spectrum: ~1 when collapsed, up to D when isotropic."""
     x = x.float() - x.float().mean(0)
@@ -443,20 +489,34 @@ def loss_terms(model, batch, vcreg, sigreg, loss_name):
     the two original losses ref/total and lewm/total), so every run's metrics.csv has the same columns.
     Returns (loss to optimize, dict of scalars to log)."""
     w = LOSS_PRESETS[loss_name]
+    views, kind = w.get("views", 2), w.get("contrastive", "infonce")  # absent: 1 rollout, InfoNCE (every older preset)
+    assert 2 <= views <= HORIZON + 1, views
     frames = example_train.to_model_frames(batch["frames"])  # [B, HIST + HORIZON, 3, 64, 64]
     emb = model.encoder.embed(frames).float()  # [B, n, D], all embeddings of the sample
     c = model.encoder.context_len
     target = emb[:, c:]  # [B, HORIZON, D]
-    pred = model.rollout(emb[:, :c], batch["actions"]).float()  # [B, HORIZON, D]
+    preds, compared = multi_rollout(model, emb, batch["actions"], views)
+    pred = preds[0]  # [B, HORIZON, D], the evaluator's rollout (from t): the diagnostics below use it
     # The regularizers see the full embeddings only: a causal encoder's first n_partial embeddings (context only,
     # from fewer frames) are left out, so the regularized set is the same as the baseline's. 0 for every other encoder.
     n_partial = getattr(model.encoder, "n_partial", 0)
     full = emb[:, n_partial:]
 
+    def contrastive():
+        """The term in the "infonce" weight's slot: InfoNCE (one way, each prediction against its own target), RINCE
+        (the same pairs) or PVC (per compared horizon, its target and its predictions as the views), averaged."""
+        if kind == "pvc":
+            parts = [pvc_geometric([target[:, k - 1], *ps], w["tau"]) for k, ps in compared.items()]
+        else:
+            pair = ((lambda p, t: rince(p, t, w["tau"], w["q"], w["lam"])) if kind == "rince"
+                    else (lambda p, t: example_train.info_nce(p, t, w["tau"])))
+            parts = [pair(p, target[:, k - 1]) for k, ps in compared.items() for p in ps]
+        return sum(parts) / len(parts)
+
     builders = {
-        "mse": lambda: (pred - target).square().mean(),
-        "infonce": lambda: sum(example_train.info_nce(pred[:, k], target[:, k], w["tau"])
-                               for k in range(HORIZON)) / HORIZON,
+        # every prediction of every rollout, averaged: with 1 rollout, the original MSE
+        "mse": lambda: torch.cat([(p - target[:, r:]).square() for r, p in enumerate(preds)], 1).mean(),
+        "infonce": contrastive,
         "vcreg": lambda: vcreg(full.flatten(0, 1)),
         "vcreg_t": lambda: vcreg((full - full.mean(1, keepdim=True)).flatten(0, 1)),
         "sigreg": lambda: sigreg(full.transpose(0, 1)),
@@ -473,10 +533,13 @@ def loss_terms(model, batch, vcreg, sigreg, loss_name):
     terms = {}
     with torch.no_grad():
         v = {t: x.detach() for t, x in values.items()}
-        ref_nce = v["infonce"] if w["tau"] == 0.1 else sum(  # the original losses' InfoNCE uses temperature 0.1
+        plain = kind == "infonce" and views == 2  # the trained term is the original InfoNCE (maybe another temperature)
+        ref_nce = v["infonce"] if plain and w["tau"] == 0.1 else sum(  # the original losses' InfoNCE: temperature 0.1
             example_train.info_nce(pred[:, k], target[:, k]) for k in range(HORIZON)) / HORIZON
-        if w["tau"] != 0.1:  # the InfoNCE this preset trains, at its own temperature
+        if plain and w["tau"] != 0.1:  # the InfoNCE this preset trains, at its own temperature
             terms["infonce_trained_tau"] = v["infonce"]
+        elif not plain:  # the RINCE / PVC / multi-rollout InfoNCE term this preset trains
+            terms["contrastive_trained"] = v["infonce"]
         terms.update({"ref/infonce": ref_nce, "ref/vcreg": v["vcreg"], "ref/vcreg_t": v["vcreg_t"],
                       "lewm/sigreg": v["sigreg"],
                       "ref/total": 25 * v["mse"] + v["vcreg"] + v["vcreg_t"] + ref_nce,

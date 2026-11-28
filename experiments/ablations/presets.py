@@ -40,6 +40,48 @@ def grid_name(nce, mse):
 INFONCE_PRESETS = {grid_name(n, m): dict(mse=m, infonce=n, tau=0.1, vcreg=1, vcreg_t=1, sigreg=0)
                    for m in MSE_GRID for n in NCE_GRID if grid_name(n, m) not in LOSS_PRESETS}
 LOSS_PRESETS.update(INFONCE_PRESETS)
+
+# Contrastive suite (experiments/infonce, suite "contrastive"): InfoNCE swapped for RINCE (stable-pretraining PR #477)
+# or poly-view PVC (PR #482), and a multi-rollout InfoNCE control, on the reference loss otherwise (MSE 25, VCReg 1,
+# VCReg within clip 1). Two optional preset keys; absent, they take the values every other preset uses:
+#   contrastive  "infonce" (default), "rince" or "pvc": the loss in the "infonce" weight's slot (models.loss_terms)
+#   views        2 (default): one rollout, from t. V: V - 1 rollouts, from the contexts ending at t, t+5, ...; the
+#                contrastive term only at the horizons every rollout predicts (t+5(V-1) .. t+25), each with V views
+#                (V - 1 predictions + the target). The MSE covers every prediction of every rollout.
+# RINCE also has q and lam. Names: ref_rince<w>x, ref_pvc<w>x_v<V>, ref_nce<w>x_v<V> (views 2 = ref_nce<w>x).
+CONTRASTIVE_WEIGHTS = (0.25, 0.5, 1, 2, 4, 8, 16, 32)
+CONTRASTIVE_VIEWS = (2, 3, 4, 5, 6)
+CONTROL_WEIGHTS = (2, 4, 8)  # the multi-rollout InfoNCE control
+RINCE_SETTINGS = dict(tau=0.5, q=0.1, lam=0.01)  # the official code's CIFAR-10 settings, as PR #477's benchmark
+
+
+def weight_tag(w):
+    """0.25 -> '025', 8 -> '8' (as grid_name)."""
+    return f"{w:g}".replace(".", "")
+
+
+def rince_name(w):
+    return f"ref_rince{weight_tag(w)}x"
+
+
+def pvc_name(w, views):
+    return f"ref_pvc{weight_tag(w)}x_v{views}"
+
+
+def multi_nce_name(w, views):
+    return grid_name(w, 25) + ("" if views == 2 else f"_v{views}")
+
+
+_REF_REST = dict(mse=25, vcreg=1, vcreg_t=1, sigreg=0)
+CONTRASTIVE_PRESETS = {
+    **{rince_name(w): dict(_REF_REST, infonce=w, contrastive="rince", **RINCE_SETTINGS) for w in CONTRASTIVE_WEIGHTS},
+    **{pvc_name(w, v): dict(_REF_REST, infonce=w, tau=0.1, contrastive="pvc", views=v)
+       for v in CONTRASTIVE_VIEWS for w in CONTRASTIVE_WEIGHTS},
+    **{multi_nce_name(w, v): dict(_REF_REST, infonce=w, tau=0.1, views=v)
+       for v in CONTRASTIVE_VIEWS[1:] for w in CONTROL_WEIGHTS},  # views 2 = ref_nce<w>x, already trained
+}
+assert not set(CONTRASTIVE_PRESETS) & set(LOSS_PRESETS)
+LOSS_PRESETS.update(CONTRASTIVE_PRESETS)
 LOSSES = tuple(LOSS_PRESETS)
 
 # How the report groups losses into panels (at most 5 lines each), and each loss's color slot and line style. Color
@@ -157,4 +199,9 @@ def trains(loss, column):
     if column in ("train/ref/total", "train/lewm/total"):
         return column.split("/")[1] == loss
     term = COLUMN_TERM.get(column)
-    return term is None or loss not in LOSS_PRESETS or LOSS_PRESETS[loss][term] != 0
+    if term is None or loss not in LOSS_PRESETS:
+        return True
+    w = LOSS_PRESETS[loss]
+    if term == "infonce" and (w.get("contrastive", "infonce") != "infonce" or w.get("views", 2) != 2):
+        return False  # ref/infonce is the original InfoNCE, logged; this preset trains contrastive_trained instead
+    return w[term] != 0

@@ -1,9 +1,10 @@
 """Submit an InfoNCE experiment to Slurm, with the ablation's launcher: one job per combination (its seeds in series
-inside the job) and a report job when all have ended. The reference loss, ref_nce2x and the blend anchors are linked
-from experiments/ablations/results/{main,loss} instead of retrained.
+inside the job) and a report job when all have ended. Finished combinations (the baselines) and the blend anchors are
+linked from experiments/ablations/results/{main,loss} and this folder's results/weights instead of retrained.
 
     .venv/bin/python experiments/infonce/launch.py --name weights --dry-run   # print, submit nothing
     .venv/bin/python experiments/infonce/launch.py --name weights             # the real run
+    .venv/bin/python experiments/infonce/launch.py --name contrastive --suite contrastive --dry-run
 
 Suites are in infonce_presets.py. Results go to experiments/infonce/results/<name>/. Every option of
 experiments/ablations/launch.py works here (--seeds, --steps, --combos, --constraint, --time, ...).
