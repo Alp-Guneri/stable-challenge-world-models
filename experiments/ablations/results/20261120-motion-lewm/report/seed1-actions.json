@@ -1,0 +1,46 @@
+{
+  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-motion-lewm/reference-s1.onnx": {
+    "20": {
+      "retrieval_top1": 0.6448948948948949,
+      "retrieval_delta_interval_95": [
+        0.0,
+        0.0
+      ],
+      "action_top1_of_8": 0.9346846846846847,
+      "action_mrr_of_8": 0.9651213713713712,
+      "recorded_order_beats_reordered": 0.68993993993994
+    },
+    "25": {
+      "retrieval_top1": 0.6298798798798799,
+      "retrieval_delta_interval_95": [
+        0.0,
+        0.0
+      ],
+      "action_top1_of_8": 0.924924924924925,
+      "action_mrr_of_8": 0.9587712712712714,
+      "recorded_order_beats_reordered": 0.6951951951951952
+    }
+  },
+  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-motion-lewm/motion-s1.onnx": {
+    "20": {
+      "retrieval_top1": 0.6471471471471472,
+      "retrieval_delta_interval_95": [
+        -0.015765765765765764,
+        0.02027027027027027
+      ],
+      "action_top1_of_8": 0.9286786786786787,
+      "action_mrr_of_8": 0.9621809309309309,
+      "recorded_order_beats_reordered": 0.6666666666666666
+    },
+    "25": {
+      "retrieval_top1": 0.6081081081081081,
+      "retrieval_delta_interval_95": [
+        -0.03978978978978979,
+        -0.003003003003003003
+      ],
+      "action_top1_of_8": 0.9219219219219219,
+      "action_mrr_of_8": 0.9570892320892321,
+      "recorded_order_beats_reordered": 0.6726726726726727
+    }
+  }
+}

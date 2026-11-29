@@ -1,0 +1,46 @@
+{
+  "/tmp/strong2_snapshots/strong_s30000.onnx": {
+    "20": {
+      "retrieval_top1": 0.674924924924925,
+      "retrieval_delta_interval_95": [
+        0.0,
+        0.0
+      ],
+      "action_top1_of_8": 0.9421921921921922,
+      "action_mrr_of_8": 0.9687258687258687,
+      "recorded_order_beats_reordered": 0.7064564564564565
+    },
+    "25": {
+      "retrieval_top1": 0.6276276276276276,
+      "retrieval_delta_interval_95": [
+        0.0,
+        0.0
+      ],
+      "action_top1_of_8": 0.9354354354354354,
+      "action_mrr_of_8": 0.9642079579579578,
+      "recorded_order_beats_reordered": 0.6981981981981982
+    }
+  },
+  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-motion-lewm/strong-motion-snapshots/strong_s30000.onnx": {
+    "20": {
+      "retrieval_top1": 0.6509009009009009,
+      "retrieval_delta_interval_95": [
+        -0.04279279279279279,
+        -0.006006006006006006
+      ],
+      "action_top1_of_8": 0.9406906906906907,
+      "action_mrr_of_8": 0.968125268125268,
+      "recorded_order_beats_reordered": 0.7079579579579579
+    },
+    "25": {
+      "retrieval_top1": 0.6328828828828829,
+      "retrieval_delta_interval_95": [
+        -0.013513513513513514,
+        0.023273273273273273
+      ],
+      "action_top1_of_8": 0.9294294294294294,
+      "action_mrr_of_8": 0.9610798298298298,
+      "recorded_order_beats_reordered": 0.6944444444444444
+    }
+  }
+}

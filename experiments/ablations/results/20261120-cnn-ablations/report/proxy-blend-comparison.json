@@ -1,0 +1,189 @@
+{
+  "windows": 1332,
+  "episodes": 333,
+  "old_weights": {
+    "cross_episode_top1": 0.5,
+    "motion_r2": 0.5
+  },
+  "new_weights": {
+    "same_episode_top1": 0.4,
+    "recorded_action_top1": 0.4,
+    "motion_r2": 0.2
+  },
+  "results": {
+    "floor.onnx": {
+      "raw": {
+        "cross_episode_top1": 0.012612612612612614,
+        "motion_r2": 0.09134176096068805,
+        "same_episode_top1": 0.20908408408408408,
+        "recorded_action_top1": 0.0
+      },
+      "per_horizon": {
+        "5": {
+          "cross_episode_top1": 0.03528528528528529,
+          "motion_r2": 0.323225790042733
+        },
+        "10": {
+          "cross_episode_top1": 0.01126126126126126,
+          "motion_r2": 0.18261113801930634
+        },
+        "15": {
+          "cross_episode_top1": 0.009009009009009009,
+          "motion_r2": 0.11392143415068595
+        },
+        "20": {
+          "cross_episode_top1": 0.0045045045045045045,
+          "motion_r2": 0.04557320009461774,
+          "same_episode_top1": 0.2087087087087087,
+          "recorded_action_top1": 0.0
+        },
+        "25": {
+          "cross_episode_top1": 0.003003003003003003,
+          "motion_r2": -0.2086227575039029,
+          "same_episode_top1": 0.20945945945945946,
+          "recorded_action_top1": 0.0
+        }
+      },
+      "normalized": {
+        "cross_episode_top1": 0.0,
+        "motion_r2": 0.0,
+        "same_episode_top1": 0.0,
+        "recorded_action_top1": 0.0
+      },
+      "old_blend": 0.0,
+      "new_blend": 0.0
+    },
+    "ref_holdout.onnx": {
+      "raw": {
+        "cross_episode_top1": 0.7018018018018017,
+        "motion_r2": 0.9477973886413558,
+        "same_episode_top1": 0.8566066066066067,
+        "recorded_action_top1": 0.9192942942942943
+      },
+      "per_horizon": {
+        "5": {
+          "cross_episode_top1": 0.8678678678678678,
+          "motion_r2": 0.9870502560009891
+        },
+        "10": {
+          "cross_episode_top1": 0.771021021021021,
+          "motion_r2": 0.9715321784255679
+        },
+        "15": {
+          "cross_episode_top1": 0.6921921921921922,
+          "motion_r2": 0.9514908666331929
+        },
+        "20": {
+          "cross_episode_top1": 0.6013513513513513,
+          "motion_r2": 0.9241552017580945,
+          "same_episode_top1": 0.8648648648648649,
+          "recorded_action_top1": 0.9211711711711712
+        },
+        "25": {
+          "cross_episode_top1": 0.5765765765765766,
+          "motion_r2": 0.9047584403889339,
+          "same_episode_top1": 0.8483483483483484,
+          "recorded_action_top1": 0.9174174174174174
+        }
+      },
+      "normalized": {
+        "cross_episode_top1": 1.0,
+        "motion_r2": 1.0,
+        "same_episode_top1": 1.0,
+        "recorded_action_top1": 1.0
+      },
+      "old_blend": 1.0,
+      "new_blend": 1.0
+    },
+    "ref_long.onnx": {
+      "raw": {
+        "cross_episode_top1": 0.8037537537537538,
+        "motion_r2": 0.9526271293298034,
+        "same_episode_top1": 0.9298048048048049,
+        "recorded_action_top1": 0.9575825825825826
+      },
+      "per_horizon": {
+        "5": {
+          "cross_episode_top1": 0.9121621621621622,
+          "motion_r2": 0.9810287585849938
+        },
+        "10": {
+          "cross_episode_top1": 0.8513513513513513,
+          "motion_r2": 0.968285431687234
+        },
+        "15": {
+          "cross_episode_top1": 0.7980480480480481,
+          "motion_r2": 0.9529433212983905
+        },
+        "20": {
+          "cross_episode_top1": 0.7424924924924925,
+          "motion_r2": 0.9394438740554261,
+          "same_episode_top1": 0.9376876876876877,
+          "recorded_action_top1": 0.9496996996996997
+        },
+        "25": {
+          "cross_episode_top1": 0.7147147147147147,
+          "motion_r2": 0.9214342610229723,
+          "same_episode_top1": 0.9219219219219219,
+          "recorded_action_top1": 0.9654654654654654
+        }
+      },
+      "normalized": {
+        "cross_episode_top1": 1.147930283224401,
+        "motion_r2": 1.0056392188133867,
+        "same_episode_top1": 1.1130434782608696,
+        "recorded_action_top1": 1.041649652919559
+      },
+      "old_blend": 1.0767847510188937,
+      "new_blend": 1.0630050962348487,
+      "official": 1.091212,
+      "old_abs_error": 0.014427248981106366,
+      "new_abs_error": 0.028206903765151337
+    },
+    "strong.onnx": {
+      "raw": {
+        "cross_episode_top1": 0.73993993993994,
+        "motion_r2": 0.9317585749340077,
+        "same_episode_top1": 0.8866366366366367,
+        "recorded_action_top1": 0.9391891891891893
+      },
+      "per_horizon": {
+        "5": {
+          "cross_episode_top1": 0.8490990990990991,
+          "motion_r2": 0.976626655616945
+        },
+        "10": {
+          "cross_episode_top1": 0.8063063063063063,
+          "motion_r2": 0.9589575533235619
+        },
+        "15": {
+          "cross_episode_top1": 0.7522522522522522,
+          "motion_r2": 0.933177266209644
+        },
+        "20": {
+          "cross_episode_top1": 0.6636636636636637,
+          "motion_r2": 0.9068262462467251,
+          "same_episode_top1": 0.8896396396396397,
+          "recorded_action_top1": 0.9421921921921922
+        },
+        "25": {
+          "cross_episode_top1": 0.6283783783783784,
+          "motion_r2": 0.8832051532731626,
+          "same_episode_top1": 0.8836336336336337,
+          "recorded_action_top1": 0.9361861861861862
+        }
+      },
+      "normalized": {
+        "cross_episode_top1": 1.0553376906318084,
+        "motion_r2": 0.9812730359997959,
+        "same_episode_top1": 1.046376811594203,
+        "recorded_action_top1": 1.0216414863209473
+      },
+      "old_blend": 1.0183053633158021,
+      "new_blend": 1.0234619263660192,
+      "official": 0.982441,
+      "old_abs_error": 0.03586436331580212,
+      "new_abs_error": 0.04102092636601917
+    }
+  }
+}

@@ -70,3 +70,23 @@ From the repo root, with `train.npz` in `corpus/` as in CHALLENGE.md. CPU is eno
 - **Why** the dot moves this way. These are correlations from a straight-line rule, not physics.
 - **How our models score.** A straight-line rule on the dot's measured position is not a world model.
 - **How accurate the tracking is.** The data has no true positions to compare against.
+
+## Physical dynamics and action timing
+
+[Sprite tracking and signed correlations](track_actions.py) measure positions in pixels and compare raw actions with displacement and acceleration across time lags. [Dynamics fitting](fit_dynamics.py) isolates wall-clear transitions and evaluates episode-disjoint linear regressions separately for x and y. [Action-history fitting](fit_action_history.py) tests longer action histories on consistent windows and varies collision clearance.
+
+The red scene is consistent with near-direct velocity control away from walls. The green maze shows persistent velocity and a stronger contribution from the preceding action than from the current action. These fits identify associations in image-space under the recorded observation and action alignment. They do not identify a physical actuator delay or the simulator's native action units. [Coefficients, signed correlations and plots](results/action_timing/report/)
+
+## Partial observability
+
+[Five-step displacement prediction](predict_five_steps.py) compares the three permitted positions and five future actions with privileged variants that also see one-frame velocity and the preceding action. The largest gap appears in the green maze on wall-clear paths. The privileged comparison provides an empirical reference for this benchmark, with the physical estimates and model capacity held fixed within each comparison. [Metrics by environment and inputs](results/partial_observability/report/)
+
+Run from the repository root. The four commands share generated intermediates under `corpus/experiments/action-kinematics/`. The state diagnostics reuse the centroids and collision masks there.
+
+```bash
+export PYTHONPATH=. OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2
+uv run --locked experiments/data_analysis/track_actions.py
+uv run --locked experiments/data_analysis/fit_dynamics.py
+uv run --locked experiments/data_analysis/fit_action_history.py
+uv run --locked experiments/data_analysis/predict_five_steps.py
+```

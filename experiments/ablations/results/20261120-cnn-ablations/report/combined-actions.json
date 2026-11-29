@@ -1,0 +1,46 @@
+{
+  "reference.onnx": {
+    "20": {
+      "retrieval_top1": 0.6268768768768769,
+      "retrieval_delta_interval_95": [
+        0.0,
+        0.0
+      ],
+      "action_top1_of_8": 0.9301801801801802,
+      "action_mrr_of_8": 0.962080830830831,
+      "recorded_order_beats_reordered": 0.6771771771771772
+    },
+    "25": {
+      "retrieval_top1": 0.5908408408408409,
+      "retrieval_delta_interval_95": [
+        0.0,
+        0.0
+      ],
+      "action_top1_of_8": 0.9204204204204204,
+      "action_mrr_of_8": 0.9556556556556557,
+      "recorded_order_beats_reordered": 0.6681681681681682
+    }
+  },
+  "combined.onnx": {
+    "20": {
+      "retrieval_top1": 0.6493993993993994,
+      "retrieval_delta_interval_95": [
+        0.0022522522522522522,
+        0.04279279279279279
+      ],
+      "action_top1_of_8": 0.9286786786786787,
+      "action_mrr_of_8": 0.9624937437437437,
+      "recorded_order_beats_reordered": 0.6944444444444444
+    },
+    "25": {
+      "retrieval_top1": 0.6043543543543544,
+      "retrieval_delta_interval_95": [
+        -0.008258258258258258,
+        0.036036036036036036
+      ],
+      "action_top1_of_8": 0.9256756756756757,
+      "action_mrr_of_8": 0.9594281781781782,
+      "recorded_order_beats_reordered": 0.6869369369369369
+    }
+  }
+}

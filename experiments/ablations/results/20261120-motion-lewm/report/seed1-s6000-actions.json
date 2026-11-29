@@ -1,0 +1,46 @@
+{
+  "reference-s1_s6000.onnx": {
+    "20": {
+      "retrieval_top1": 0.5352852852852853,
+      "retrieval_delta_interval_95": [
+        0.0,
+        0.0
+      ],
+      "action_top1_of_8": 0.9039039039039038,
+      "action_mrr_of_8": 0.9480114042614043,
+      "recorded_order_beats_reordered": 0.6493993993993994
+    },
+    "25": {
+      "retrieval_top1": 0.49774774774774777,
+      "retrieval_delta_interval_95": [
+        0.0,
+        0.0
+      ],
+      "action_top1_of_8": 0.9024024024024024,
+      "action_mrr_of_8": 0.9465787215787216,
+      "recorded_order_beats_reordered": 0.6253753753753754
+    }
+  },
+  "motion-s1_s6000.onnx": {
+    "20": {
+      "retrieval_top1": 0.5285285285285285,
+      "retrieval_delta_interval_95": [
+        -0.028528528528528527,
+        0.015015015015015015
+      ],
+      "action_top1_of_8": 0.8963963963963963,
+      "action_mrr_of_8": 0.9443506006006006,
+      "recorded_order_beats_reordered": 0.6418918918918919
+    },
+    "25": {
+      "retrieval_top1": 0.4894894894894895,
+      "retrieval_delta_interval_95": [
+        -0.03078078078078078,
+        0.014264264264264264
+      ],
+      "action_top1_of_8": 0.9009009009009009,
+      "action_mrr_of_8": 0.9458279708279709,
+      "recorded_order_beats_reordered": 0.6223723723723724
+    }
+  }
+}

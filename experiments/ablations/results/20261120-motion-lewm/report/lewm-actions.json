@@ -1,0 +1,68 @@
+{
+  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-motion-lewm/lewm-b128.onnx": {
+    "20": {
+      "retrieval_top1": 0.13513513513513514,
+      "retrieval_delta_interval_95": [
+        0.0,
+        0.0
+      ],
+      "action_top1_of_8": 0.4024024024024024,
+      "action_mrr_of_8": 0.5354667167167168,
+      "recorded_order_beats_reordered": 0.512012012012012
+    },
+    "25": {
+      "retrieval_top1": 0.1111111111111111,
+      "retrieval_delta_interval_95": [
+        0.0,
+        0.0
+      ],
+      "action_top1_of_8": 0.41816816816816815,
+      "action_mrr_of_8": 0.543129736879737,
+      "recorded_order_beats_reordered": 0.5180180180180181
+    }
+  },
+  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-motion-lewm/lewm-b256.onnx": {
+    "20": {
+      "retrieval_top1": 0.09234234234234234,
+      "retrieval_delta_interval_95": [
+        -0.06231231231231231,
+        -0.024024024024024024
+      ],
+      "action_top1_of_8": 0.46621621621621623,
+      "action_mrr_of_8": 0.6345747533247533,
+      "recorded_order_beats_reordered": 0.5195195195195195
+    },
+    "25": {
+      "retrieval_top1": 0.07807807807807808,
+      "retrieval_delta_interval_95": [
+        -0.05105105105105105,
+        -0.015765765765765764
+      ],
+      "action_top1_of_8": 0.45795795795795796,
+      "action_mrr_of_8": 0.6243287930787931,
+      "recorded_order_beats_reordered": 0.5180180180180181
+    }
+  },
+  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-motion-lewm/lewm-b512.onnx": {
+    "20": {
+      "retrieval_top1": 0.02027027027027027,
+      "retrieval_delta_interval_95": [
+        -0.14189189189189189,
+        -0.08858858858858859
+      ],
+      "action_top1_of_8": 0.3483483483483483,
+      "action_mrr_of_8": 0.5332502145002146,
+      "recorded_order_beats_reordered": 0.5112612612612613
+    },
+    "25": {
+      "retrieval_top1": 0.024024024024024024,
+      "retrieval_delta_interval_95": [
+        -0.11188063063063063,
+        -0.06156156156156156
+      ],
+      "action_top1_of_8": 0.3551051051051051,
+      "action_mrr_of_8": 0.5395726083226082,
+      "recorded_order_beats_reordered": 0.5157657657657657
+    }
+  }
+}
