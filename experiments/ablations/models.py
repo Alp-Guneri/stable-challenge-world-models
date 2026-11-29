@@ -489,7 +489,7 @@ def loss_terms(model, batch, vcreg, sigreg, loss_name):
     the two original losses ref/total and lewm/total), so every run's metrics.csv has the same columns.
     Returns (loss to optimize, dict of scalars to log)."""
     w = LOSS_PRESETS[loss_name]
-    views, kind = w.get("views", 2), w.get("contrastive", "infonce")  # absent: 1 rollout, InfoNCE (every older preset)
+    views = w.get("views", 2)
     assert 2 <= views <= HORIZON + 1, views
     frames = example_train.to_model_frames(batch["frames"])  # [B, HIST + HORIZON, 3, 64, 64]
     emb = model.encoder.embed(frames).float()  # [B, n, D], all embeddings of the sample
@@ -501,6 +501,24 @@ def loss_terms(model, batch, vcreg, sigreg, loss_name):
     # from fewer frames) are left out, so the regularized set is the same as the baseline's. 0 for every other encoder.
     n_partial = getattr(model.encoder, "n_partial", 0)
     full = emb[:, n_partial:]
+    return loss_from_embeddings(pred, target, full, vcreg, sigreg, loss_name, n_partial=n_partial,
+                                embeddings=emb, extra_rollouts=(preds, compared))
+
+
+def loss_from_embeddings(pred, target, full, vcreg, sigreg, loss_name, *,
+                         n_partial=0, embeddings=None, report_indices=None, extra_rollouts=None):
+    """Compute the shared objective for encoded targets, including dense campaign rollouts."""
+    w = LOSS_PRESETS[loss_name]
+    views, kind = w.get("views", 2), w.get("contrastive", "infonce")
+    horizons = pred.shape[1]
+    report_indices = range(horizons) if report_indices is None else report_indices
+    if extra_rollouts is None:
+        if views != 2:
+            raise ValueError("Multi-view objectives need the additional aligned rollouts")
+        preds = [pred]
+        compared = {k + 1: [pred[:, k]] for k in range(horizons)}
+    else:
+        preds, compared = extra_rollouts
 
     def contrastive():
         """The term in the "infonce" weight's slot: InfoNCE (one way, each prediction against its own target), RINCE
@@ -515,7 +533,8 @@ def loss_terms(model, batch, vcreg, sigreg, loss_name):
 
     builders = {
         # every prediction of every rollout, averaged: with 1 rollout, the original MSE
-        "mse": lambda: torch.cat([(p - target[:, r:]).square() for r, p in enumerate(preds)], 1).mean(),
+        "mse": lambda: ((pred - target).square().mean() if extra_rollouts is None else
+                        torch.cat([(p - target[:, r:]).square() for r, p in enumerate(preds)], 1).mean()),
         "infonce": contrastive,
         "vcreg": lambda: vcreg(full.flatten(0, 1)),
         "vcreg_t": lambda: vcreg((full - full.mean(1, keepdim=True)).flatten(0, 1)),
@@ -535,7 +554,7 @@ def loss_terms(model, batch, vcreg, sigreg, loss_name):
         v = {t: x.detach() for t, x in values.items()}
         plain = kind == "infonce" and views == 2  # the trained term is the original InfoNCE (maybe another temperature)
         ref_nce = v["infonce"] if plain and w["tau"] == 0.1 else sum(  # the original losses' InfoNCE: temperature 0.1
-            example_train.info_nce(pred[:, k], target[:, k]) for k in range(HORIZON)) / HORIZON
+            example_train.info_nce(pred[:, k], target[:, k]) for k in range(horizons)) / horizons
         if plain and w["tau"] != 0.1:  # the InfoNCE this preset trains, at its own temperature
             terms["infonce_trained_tau"] = v["infonce"]
         elif not plain:  # the RINCE / PVC / multi-rollout InfoNCE term this preset trains
@@ -548,17 +567,17 @@ def loss_terms(model, batch, vcreg, sigreg, loss_name):
         mse = v["mse"]
         terms["mse"] = mse.detach()
         per_k = (pred - target).square().mean((0, 2))
-        for k in range(HORIZON):
-            terms[f"mse_k{k + 1}"] = per_k[k]
+        for k, index in enumerate(report_indices, 1):
+            terms[f"mse_k{k}"] = per_k[index]
         p, t = F.normalize(pred, dim=-1), F.normalize(target, dim=-1)
         terms["cos_pred_target"] = (p * t).sum(-1).mean()
         # in-batch retrieval: does each prediction pick out its own target among the batch? (what InfoNCE trains)
-        hits = [(p[:, k] @ t[:, k].T).argmax(1) == torch.arange(len(p), device=p.device) for k in range(HORIZON)]
+        hits = [(p[:, k] @ t[:, k].T).argmax(1) == torch.arange(len(p), device=p.device) for k in report_indices]
         terms["batch_top1"] = torch.stack(hits).float().mean()
         terms["emb_std"] = full.flatten(0, 1).std(0).mean()
         terms["emb_eff_rank"] = effective_rank(full.flatten(0, 1))
         if n_partial:  # are the partial embeddings informative, or ignored by the predictor?
-            partial = emb[:, :n_partial].flatten(0, 1)
+            partial = embeddings[:, :n_partial].flatten(0, 1)
             terms["emb_partial_std"] = partial.std(0).mean()
             terms["emb_partial_eff_rank"] = effective_rank(partial)
         terms["pred_std"] = pred.flatten(0, 1).std(0).mean()

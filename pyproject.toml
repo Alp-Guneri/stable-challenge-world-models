@@ -5,8 +5,11 @@ description = "Self-supervised action-conditioned world model challenge with an 
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+  "matplotlib",
   "numpy",
+  "pandas",
   "scikit-learn",
+  "scipy",
   "onnx",
   "onnxruntime-gpu==1.22.*; sys_platform == 'linux'",
   "onnxruntime==1.22.*; sys_platform != 'linux'",
