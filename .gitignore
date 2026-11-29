@@ -18,3 +18,22 @@ experiments/predictor_history/results/**
 experiments/infonce/results/**
 !experiments/infonce/results/**/
 !experiments/infonce/results/**/report/**
+
+# Research reports are published separately from generated diagnostics and campaign runs.
+experiments/state_diagnostics/results/**
+!experiments/state_diagnostics/results/**/
+!experiments/state_diagnostics/results/**/report/**
+experiments/physics_informed/results/**
+!experiments/physics_informed/results/**/
+!experiments/physics_informed/results/**/report/**
+
+# Keep generated artifacts excluded even when a report folder is allowed above.
+*.ckpt
+*.pt
+*.pth
+*.npz
+*.log
+*.partial
+*.tmp
+*.onnx
+!example_submission/model.onnx

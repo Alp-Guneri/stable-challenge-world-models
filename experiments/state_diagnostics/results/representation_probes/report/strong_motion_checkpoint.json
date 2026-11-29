@@ -1,0 +1,7 @@
+{
+  "path": "corpus/experiments/20261120-motion-lewm/strong-motion.onnx",
+  "sha256": "a2a76fccf1797bd8912e5a7debc838d58879d01ccfb8a15b393d887c7013bd30",
+  "provider": "CPUExecutionProvider",
+  "dimension": 512,
+  "unique_clips": 31004
+}

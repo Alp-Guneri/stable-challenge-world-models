@@ -64,12 +64,14 @@ def normalize(embeddings):
     return embeddings / np.maximum(np.linalg.norm(embeddings, axis=-1, keepdims=True), 1e-12)
 
 
-def retrieval_hits(u, v, episode):
+def retrieval_hits(u, v, episode, candidate_group=None):
     """Find the closest normalized target, excluding other windows from the query episode."""
     sim = u @ v.T
     same_episode = episode[:, None] == episode[None, :]
     np.fill_diagonal(same_episode, False)
     sim[same_episode] = -np.inf  # a neighbouring window of the same episode is not a wrong answer
+    if candidate_group is not None:
+        sim[candidate_group[:, None] != candidate_group[None, :]] = -np.inf
     return sim.argmax(1) == np.arange(len(sim))
 
 

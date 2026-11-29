@@ -1,0 +1,85 @@
+model,group,scene,source,paths,windows,rmse_2d
+reference_s0,Reference CNN,red_wall,rollout,all,592,1.6575975
+reference_s0,Reference CNN,red_wall,rollout,clear,68,1.6036837
+reference_s0,Reference CNN,red_wall,observed_future,all,592,1.7361476
+reference_s0,Reference CNN,red_wall,observed_future,clear,68,1.5165924
+reference_s0,Reference CNN,red_wall,direct,all,592,1.0949296
+reference_s0,Reference CNN,red_wall,direct,clear,68,0.62270606
+reference_s0,Reference CNN,green_maze,rollout,all,740,3.122109
+reference_s0,Reference CNN,green_maze,rollout,clear,59,3.5186896
+reference_s0,Reference CNN,green_maze,observed_future,all,740,1.1693002
+reference_s0,Reference CNN,green_maze,observed_future,clear,59,1.222728
+reference_s0,Reference CNN,green_maze,direct,all,740,3.036542
+reference_s0,Reference CNN,green_maze,direct,clear,59,3.480598
+reference_s1,Reference CNN,red_wall,rollout,all,592,1.7092928
+reference_s1,Reference CNN,red_wall,rollout,clear,68,1.8873293
+reference_s1,Reference CNN,red_wall,observed_future,all,592,1.7545847
+reference_s1,Reference CNN,red_wall,observed_future,clear,68,2.0237205
+reference_s1,Reference CNN,red_wall,direct,all,592,1.1496547
+reference_s1,Reference CNN,red_wall,direct,clear,68,0.66780216
+reference_s1,Reference CNN,green_maze,rollout,all,740,3.2088711
+reference_s1,Reference CNN,green_maze,rollout,clear,59,3.805571
+reference_s1,Reference CNN,green_maze,observed_future,all,740,1.2588478
+reference_s1,Reference CNN,green_maze,observed_future,clear,59,1.2587461
+reference_s1,Reference CNN,green_maze,direct,all,740,3.0930722
+reference_s1,Reference CNN,green_maze,direct,clear,59,3.5247245
+strong,Strong CNN,red_wall,rollout,all,592,1.3665038
+strong,Strong CNN,red_wall,rollout,clear,68,1.392386
+strong,Strong CNN,red_wall,observed_future,all,592,1.3810307
+strong,Strong CNN,red_wall,observed_future,clear,68,1.3590782
+strong,Strong CNN,red_wall,direct,all,592,1.2210705
+strong,Strong CNN,red_wall,direct,clear,68,0.7289766
+strong,Strong CNN,green_maze,rollout,all,740,3.2674222
+strong,Strong CNN,green_maze,rollout,clear,59,3.822772
+strong,Strong CNN,green_maze,observed_future,all,740,1.352607
+strong,Strong CNN,green_maze,observed_future,clear,59,1.239898
+strong,Strong CNN,green_maze,direct,all,740,3.213854
+strong,Strong CNN,green_maze,direct,clear,59,3.7975934
+perframe,Per-frame ViT z0,red_wall,rollout,all,592,2.1956184
+perframe,Per-frame ViT z0,red_wall,rollout,clear,68,2.1726995
+perframe,Per-frame ViT z0,red_wall,observed_future,all,592,0.9083117
+perframe,Per-frame ViT z0,red_wall,observed_future,clear,68,1.1744976
+perframe,Per-frame ViT z0,red_wall,direct,all,592,0.8771784
+perframe,Per-frame ViT z0,red_wall,direct,clear,68,0.34748617
+perframe,Per-frame ViT z0,green_maze,rollout,all,740,3.113049
+perframe,Per-frame ViT z0,green_maze,rollout,clear,59,3.6749792
+perframe,Per-frame ViT z0,green_maze,observed_future,all,740,0.43981224
+perframe,Per-frame ViT z0,green_maze,observed_future,clear,59,0.43775737
+perframe,Per-frame ViT z0,green_maze,direct,all,740,5.5864787
+perframe,Per-frame ViT z0,green_maze,direct,clear,59,5.804904
+motion_s0,Reference + motion head,red_wall,rollout,all,592,1.6757272
+motion_s0,Reference + motion head,red_wall,rollout,clear,68,1.7414886
+motion_s0,Reference + motion head,red_wall,observed_future,all,592,1.6447586
+motion_s0,Reference + motion head,red_wall,observed_future,clear,68,1.5856717
+motion_s0,Reference + motion head,red_wall,direct,all,592,1.1577882
+motion_s0,Reference + motion head,red_wall,direct,clear,68,0.69538903
+motion_s0,Reference + motion head,green_maze,rollout,all,740,3.1433823
+motion_s0,Reference + motion head,green_maze,rollout,clear,59,3.5578284
+motion_s0,Reference + motion head,green_maze,observed_future,all,740,1.0906678
+motion_s0,Reference + motion head,green_maze,observed_future,clear,59,1.1162059
+motion_s0,Reference + motion head,green_maze,direct,all,740,3.0632792
+motion_s0,Reference + motion head,green_maze,direct,clear,59,3.505833
+motion_s1,Reference + motion head,red_wall,rollout,all,592,1.6796409
+motion_s1,Reference + motion head,red_wall,rollout,clear,68,1.6494683
+motion_s1,Reference + motion head,red_wall,observed_future,all,592,1.7462139
+motion_s1,Reference + motion head,red_wall,observed_future,clear,68,1.8659793
+motion_s1,Reference + motion head,red_wall,direct,all,592,1.1330049
+motion_s1,Reference + motion head,red_wall,direct,clear,68,0.67282826
+motion_s1,Reference + motion head,green_maze,rollout,all,740,3.1129417
+motion_s1,Reference + motion head,green_maze,rollout,clear,59,3.696191
+motion_s1,Reference + motion head,green_maze,observed_future,all,740,1.0840412
+motion_s1,Reference + motion head,green_maze,observed_future,clear,59,1.0464633
+motion_s1,Reference + motion head,green_maze,direct,all,740,3.0480163
+motion_s1,Reference + motion head,green_maze,direct,clear,59,3.5362709
+strong_motion,Strong + motion head,red_wall,rollout,all,592,1.3475292
+strong_motion,Strong + motion head,red_wall,rollout,clear,68,1.3081762
+strong_motion,Strong + motion head,red_wall,observed_future,all,592,1.4126536
+strong_motion,Strong + motion head,red_wall,observed_future,clear,68,1.30518
+strong_motion,Strong + motion head,red_wall,direct,all,592,1.2377743
+strong_motion,Strong + motion head,red_wall,direct,clear,68,0.6102926
+strong_motion,Strong + motion head,green_maze,rollout,all,740,3.3080468
+strong_motion,Strong + motion head,green_maze,rollout,clear,59,4.0267463
+strong_motion,Strong + motion head,green_maze,observed_future,all,740,1.3264929
+strong_motion,Strong + motion head,green_maze,observed_future,clear,59,1.5398884
+strong_motion,Strong + motion head,green_maze,direct,all,740,3.1404393
+strong_motion,Strong + motion head,green_maze,direct,clear,59,3.797266

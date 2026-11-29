@@ -1,0 +1,22 @@
+[
+  {
+    "scene": "red_wall",
+    "task": "direct",
+    "ridge_alpha": [
+      1.0
+    ],
+    "mlp_epoch": [
+      48
+    ]
+  },
+  {
+    "scene": "green_maze",
+    "task": "direct",
+    "ridge_alpha": [
+      0.01
+    ],
+    "mlp_epoch": [
+      48
+    ]
+  }
+]

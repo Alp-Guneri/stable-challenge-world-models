@@ -1,0 +1,7 @@
+{
+  "path": "strong.onnx",
+  "sha256": "871b946567b93b2ae7d2a24b4f0e32e69a125b3e425e37b90ec8b25de7502000",
+  "provider": "CPUExecutionProvider",
+  "dimension": 512,
+  "unique_clips": 31004
+}

@@ -1,0 +1,7 @@
+{
+  "path": "corpus/experiments/20261120-cnn-ablations/motion.onnx",
+  "sha256": "5811ba8b21fcd2a4de24e467e0c6d207ca68960a5f544366368b44e6123f6996",
+  "provider": "CPUExecutionProvider",
+  "dimension": 256,
+  "unique_clips": 31004
+}

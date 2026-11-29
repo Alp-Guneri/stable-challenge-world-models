@@ -1,0 +1,20 @@
+{
+  "split_starts": [0, 2666, 2999],
+  "windows_per_episode": [8, 8, 4],
+  "window_seeds": [31, 32, 0],
+  "ridge_alpha": [0.01, 1, 30, 300],
+  "probe_seed": 47,
+  "mlp_width": 96,
+  "mlp_epochs": [4, 8, 16, 32, 48],
+  "bootstrap_seed": 23,
+  "bootstrap_draws": 2000,
+  "models": {
+    "reference_s0": "corpus/experiments/20261120-cnn-ablations/reference.onnx",
+    "reference_s1": "corpus/experiments/20261120-motion-lewm/reference-s1.onnx",
+    "strong": "strong.onnx",
+    "perframe": "lewm_long.onnx",
+    "motion_s0": "corpus/experiments/20261120-cnn-ablations/motion.onnx",
+    "motion_s1": "corpus/experiments/20261120-motion-lewm/motion-s1.onnx",
+    "strong_motion": "corpus/experiments/20261120-motion-lewm/strong-motion.onnx"
+  }
+}

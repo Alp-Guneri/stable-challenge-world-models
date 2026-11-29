@@ -1,0 +1,7 @@
+{
+  "path": "corpus/experiments/20261120-cnn-ablations/reference.onnx",
+  "sha256": "b3c0ccf1392228c036b5051525bd0352ada5bc60c3dbeee28fbf0400b93c2267",
+  "provider": "CPUExecutionProvider",
+  "dimension": 256,
+  "unique_clips": 31004
+}

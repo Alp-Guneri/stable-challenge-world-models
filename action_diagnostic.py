@@ -9,6 +9,17 @@ import evaluate
 from proxy_eval import normalize, retrieval_hits, windows
 
 
+def reorder_controls(actions):
+    blocks = actions.reshape(len(actions), evaluate.HORIZON, evaluate.SKIP, evaluate.ACTION_DIM)
+    return blocks[:, :, [2, 0, 4, 1, 3]].reshape(actions.shape)
+
+
+def action_rank(prediction, target, alternatives):
+    true_score = np.sum(prediction * target, axis=-1)
+    alternative_scores = np.stack([np.sum(z * target, axis=-1) for z in alternatives])
+    return 1 + np.sum(alternative_scores >= true_score, axis=0), true_score
+
+
 def score_model(path, frames, actions, episodes, shifts):
     session = evaluate.load_model(str(path))
     start = frames[:, :evaluate.HIST]
@@ -18,19 +29,16 @@ def score_model(path, frames, actions, episodes, shifts):
         for shift in shifts
     ]
     # Keep the same five action vectors in each block and change only their order.
-    reordered = actions.reshape(len(actions), evaluate.HORIZON, evaluate.SKIP, evaluate.ACTION_DIM)
-    reordered = reordered[:, :, [2, 0, 4, 1, 3]].reshape(actions.shape)
+    reordered = reorder_controls(actions)
     reordered_pred = normalize(evaluate.run_batches(session, start, reordered))
     rows = {}
     for step in (4, 5):
         final = frames[:, step:step + evaluate.HIST]
         target = normalize(evaluate.run_batches(session, final, actions)[:, 0])
         retrieved = retrieval_hits(prediction[:, step], target, episodes)
-        true_score = np.sum(prediction[:, step] * target, axis=-1)
-        alternative_scores = np.stack([np.sum(z[:, step] * target, axis=-1) for z in alternatives])
-        action_rank = 1 + np.sum(alternative_scores >= true_score, axis=0)
+        rank, true_score = action_rank(prediction[:, step], target, [z[:, step] for z in alternatives])
         reordered_score = np.sum(reordered_pred[:, step] * target, axis=-1)
-        rows[step] = (retrieved, action_rank, true_score > reordered_score)
+        rows[step] = (retrieved, rank, true_score > reordered_score)
     return rows
 
 

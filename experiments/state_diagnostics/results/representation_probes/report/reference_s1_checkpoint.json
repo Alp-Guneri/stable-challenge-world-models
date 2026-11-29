@@ -1,0 +1,7 @@
+{
+  "path": "corpus/experiments/20261120-motion-lewm/reference-s1.onnx",
+  "sha256": "a35b48c6bb4c786e2d94ddc6fd0d04756e6046501a2618f60cfda1fbc39c9515",
+  "provider": "CPUExecutionProvider",
+  "dimension": 256,
+  "unique_clips": 31004
+}

@@ -1,0 +1,7 @@
+{
+  "path": "lewm_long.onnx",
+  "sha256": "1b7d2931e34ad15b45a7edbc668723abc59f86ed03c66298c8806e5b069eb191",
+  "provider": "CPUExecutionProvider",
+  "dimension": 96,
+  "unique_clips": 31004
+}

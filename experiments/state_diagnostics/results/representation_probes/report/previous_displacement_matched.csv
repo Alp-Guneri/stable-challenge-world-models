@@ -1,0 +1,13 @@
+scene,paths,source,windows,rmse_2d
+green_maze,all,mlp_frames,740,2.8914407655407897
+green_maze,all,mlp_extra,740,0.9027705208157897
+green_maze,clear,mlp_frames,59,3.0924878078798193
+green_maze,clear,mlp_extra,59,0.7246311236319616
+green_maze,clear,linear_frames,59,3.4626838837561587
+green_maze,clear,linear_extra,59,0.36472754168227867
+red_wall,all,mlp_frames,592,2.029964505160441
+red_wall,all,mlp_extra,592,1.9014875139176124
+red_wall,clear,mlp_frames,68,1.4718663087987172
+red_wall,clear,mlp_extra,68,1.3733106998612647
+red_wall,clear,linear_frames,68,0.006937402258277338
+red_wall,clear,linear_extra,68,0.00591121755597802

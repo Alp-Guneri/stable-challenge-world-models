@@ -1,0 +1,58 @@
+[
+  {
+    "scene": "red_wall",
+    "task": "state",
+    "ridge_alpha": [
+      0.01,
+      300.0,
+      30.0,
+      300.0,
+      1.0
+    ],
+    "mlp_epoch": [
+      48,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "scene": "red_wall",
+    "task": "direct",
+    "ridge_alpha": [
+      1.0
+    ],
+    "mlp_epoch": [
+      48
+    ]
+  },
+  {
+    "scene": "green_maze",
+    "task": "state",
+    "ridge_alpha": [
+      0.01,
+      30.0,
+      30.0,
+      300.0,
+      1.0
+    ],
+    "mlp_epoch": [
+      48,
+      4,
+      8,
+      4,
+      32
+    ]
+  },
+  {
+    "scene": "green_maze",
+    "task": "direct",
+    "ridge_alpha": [
+      300.0
+    ],
+    "mlp_epoch": [
+      4
+    ]
+  }
+]

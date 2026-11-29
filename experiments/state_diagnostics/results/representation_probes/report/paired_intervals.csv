@@ -1,0 +1,183 @@
+scene,paths,task,target,horizon,a,b,rmse_difference,ci_low,ci_high,episodes,windows
+red_wall,all,state,position,0,Reference CNN,Three positions,1.258010450493125,1.19591617011105,1.321247461940097,148,592
+red_wall,all,state,position,0,Strong CNN,Three positions,0.9972700759204915,0.9427579813161707,1.0594888736170383,148,592
+red_wall,all,state,position,0,Strong CNN,Reference CNN,-0.26074037457263355,-0.3318252990976772,-0.1857079245253904,148,592
+red_wall,all,state,position,0,Reference CNN,Per-frame ViT z0,0.6214225985032856,0.552458787570472,0.6939204228362567,148,592
+red_wall,all,state,position,0,Reference CNN,Per-frame ViT history,0.48669076366286557,0.41534680117041684,0.5548234546389901,148,592
+red_wall,all,state,position,0,Per-frame ViT history,Three positions,0.7713196868302595,0.7251505908694231,0.8198054107198106,148,592
+red_wall,all,state,position,0,Per-frame ViT history,Per-frame ViT z0,0.13473183484042006,0.09556159394463103,0.17377622979584453,148,592
+red_wall,all,state,position,0,Reference + motion head,Reference CNN,-0.04670056600460537,-0.11679986325826186,0.022674685019068143,148,592
+red_wall,all,state,position,0,Strong + motion head,Strong CNN,0.03147586093395405,-0.041717044074913126,0.10598610639641963,148,592
+red_wall,all,probe type,position,0,Three positions MLP,Three positions ridge,0.004206362723573169,0.003958264452941691,0.004449880666504883,148,592
+red_wall,all,probe type,position,0,Reference CNN MLP,Reference CNN ridge,-0.04902357079968844,-0.07490558642893964,-0.022641453407073808,148,592
+red_wall,all,probe type,position,0,Strong CNN MLP,Strong CNN ridge,-0.007186688832185872,-0.030548877338877876,0.016611797579458288,148,592
+red_wall,all,probe type,position,0,Per-frame ViT z0 MLP,Per-frame ViT z0 ridge,-0.2171253676750049,-0.25756461851595874,-0.1751345146873001,148,592
+red_wall,all,probe type,position,0,Per-frame ViT history MLP,Per-frame ViT history ridge,-0.05290238265271541,-0.0776646514566256,-0.02825715458804251,148,592
+red_wall,all,probe type,position,0,Reference + motion head MLP,Reference + motion head ridge,-0.023650223128449444,-0.04918510134616225,0.004171377199047001,148,592
+red_wall,all,probe type,position,0,Strong + motion head MLP,Strong + motion head ridge,0.00027696598651671955,-0.022626115508044914,0.02506885552179645,148,592
+red_wall,all,state,instant_velocity,0,Reference CNN,Three positions,0.03210007744714083,0.007692436817802998,0.055250170425882685,148,592
+red_wall,all,state,instant_velocity,0,Strong CNN,Three positions,0.025636889561309495,-0.0007276933231442572,0.052807967849722165,148,592
+red_wall,all,state,instant_velocity,0,Strong CNN,Reference CNN,-0.006463187885831334,-0.026901778048216987,0.015877560614944254,148,592
+red_wall,all,state,instant_velocity,0,Reference CNN,Per-frame ViT z0,-0.580357328454428,-0.652985631645441,-0.5091175258940583,148,592
+red_wall,all,state,instant_velocity,0,Reference CNN,Per-frame ViT history,0.010445260138422618,-0.014231448002559275,0.03327942123468363,148,592
+red_wall,all,state,instant_velocity,0,Per-frame ViT history,Three positions,0.02165481730871821,0.0006343958010916112,0.04313837143351547,148,592
+red_wall,all,state,instant_velocity,0,Per-frame ViT history,Per-frame ViT z0,-0.5908025885928506,-0.6634250818218391,-0.5186116901647483,148,592
+red_wall,all,state,instant_velocity,0,Reference + motion head,Reference CNN,0.0028063376837295095,-0.011879890958405062,0.018280218334430495,148,592
+red_wall,all,state,instant_velocity,0,Strong + motion head,Strong CNN,0.015440495524679299,-0.005635747570987739,0.03470279739650193,148,592
+red_wall,all,probe type,instant_velocity,0,Three positions MLP,Three positions ridge,-0.010041119103871177,-0.015436473348250369,-0.004545872117142037,148,592
+red_wall,all,probe type,instant_velocity,0,Reference CNN MLP,Reference CNN ridge,-0.051822578546483755,-0.07187310654467059,-0.03273976322604296,148,592
+red_wall,all,probe type,instant_velocity,0,Strong CNN MLP,Strong CNN ridge,-0.018319783078689866,-0.03491437186594679,-0.0005628615375973436,148,592
+red_wall,all,probe type,instant_velocity,0,Per-frame ViT z0 MLP,Per-frame ViT z0 ridge,-0.0022628277156504506,-0.007815703157459936,0.003942224803971791,148,592
+red_wall,all,probe type,instant_velocity,0,Per-frame ViT history MLP,Per-frame ViT history ridge,-0.028209549474095708,-0.04231105934894497,-0.015383594864686044,148,592
+red_wall,all,probe type,instant_velocity,0,Reference + motion head MLP,Reference + motion head ridge,-0.043006468050330704,-0.06007342073279122,-0.028232397212851746,148,592
+red_wall,all,probe type,instant_velocity,0,Strong + motion head MLP,Strong + motion head ridge,-0.007867906212201792,-0.01624391292347157,-0.0005096626508317485,148,592
+red_wall,all,rollout gap,position,5,Reference CNN rollout,Reference CNN encoded future,0.511996530778851,0.3993576032955439,0.626614581359525,148,592
+red_wall,all,rollout gap,instant_velocity,5,Reference CNN rollout,Reference CNN encoded future,0.04790588706738985,0.028189429673076007,0.06742575574751239,148,592
+red_wall,all,rollout gap,position,25,Reference CNN rollout,Reference CNN encoded future,1.6242175029168506,1.3949291747621744,1.8648673449635005,148,592
+red_wall,all,rollout gap,instant_velocity,25,Reference CNN rollout,Reference CNN encoded future,0.11638561118366131,0.09223925604059029,0.14038141066013082,148,592
+red_wall,all,rollout gap,position,5,Strong CNN rollout,Strong CNN encoded future,0.4624976619159398,0.3482180573065974,0.600772620782207,148,592
+red_wall,all,rollout gap,instant_velocity,5,Strong CNN rollout,Strong CNN encoded future,0.03356335693220469,0.013454883172551627,0.05406061281461679,148,592
+red_wall,all,rollout gap,position,25,Strong CNN rollout,Strong CNN encoded future,1.4166606365929564,1.1549464825383164,1.6910516334873802,148,592
+red_wall,all,rollout gap,instant_velocity,25,Strong CNN rollout,Strong CNN encoded future,0.0890224793277351,0.062436068356455945,0.11650999543747774,148,592
+red_wall,all,rollout gap,position,5,Per-frame ViT z0 rollout,Per-frame ViT z0 encoded future,1.463821631596006,1.3375358256108785,1.5946585022820388,148,592
+red_wall,all,rollout gap,instant_velocity,5,Per-frame ViT z0 rollout,Per-frame ViT z0 encoded future,-0.0001345069932616738,-0.003390268575609562,0.003051509506620562,148,592
+red_wall,all,rollout gap,position,25,Per-frame ViT z0 rollout,Per-frame ViT z0 encoded future,1.9128866492109138,1.6912200817640737,2.156405311228511,148,592
+red_wall,all,rollout gap,instant_velocity,25,Per-frame ViT z0 rollout,Per-frame ViT z0 encoded future,0.006734755385569002,-0.0004477066322369993,0.01474040915897554,148,592
+red_wall,all,rollout gap,position,5,Reference + motion head rollout,Reference + motion head encoded future,0.5191549294738815,0.4312439465853761,0.6118349564461532,148,592
+red_wall,all,rollout gap,instant_velocity,5,Reference + motion head rollout,Reference + motion head encoded future,0.04216440534054866,0.023517612580750996,0.061125559613485834,148,592
+red_wall,all,rollout gap,position,25,Reference + motion head rollout,Reference + motion head encoded future,1.5801646260416247,1.3163422004484422,1.8897700967833655,148,592
+red_wall,all,rollout gap,instant_velocity,25,Reference + motion head rollout,Reference + motion head encoded future,0.09800522213283036,0.07446782227979769,0.12425619748018213,148,592
+red_wall,all,rollout gap,position,5,Strong + motion head rollout,Strong + motion head encoded future,0.40920862706116856,0.29458242762218434,0.5395029792283201,148,592
+red_wall,all,rollout gap,instant_velocity,5,Strong + motion head rollout,Strong + motion head encoded future,0.01041389203010401,-0.008614102468484926,0.029656633399747247,148,592
+red_wall,all,rollout gap,position,25,Strong + motion head rollout,Strong + motion head encoded future,1.778876593878233,1.3398841099374628,2.2576022317042503,148,592
+red_wall,all,rollout gap,instant_velocity,25,Strong + motion head rollout,Strong + motion head encoded future,0.08294146299332195,0.05151829607498663,0.1146892783637314,148,592
+red_wall,all,direct,displacement,5,Reference CNN,Three positions,-0.36693076068807895,-0.49716619413823004,-0.23820443049573709,148,592
+red_wall,all,direct,displacement,5,Strong CNN,Three positions,-0.26815239616652087,-0.4034901152908571,-0.1318238484763204,148,592
+red_wall,all,direct,displacement,5,Per-frame ViT z0,Three positions,-0.6120445950155811,-0.7535880803405074,-0.4625864958419438,148,592
+red_wall,all,direct,displacement,5,Per-frame ViT history,Three positions,-0.5316695719896651,-0.671612029217031,-0.3939889254413653,148,592
+red_wall,all,direct,displacement,5,Reference + motion head,Three positions,-0.343826407660508,-0.4829811936497182,-0.2086352189888221,148,592
+red_wall,all,direct,displacement,5,Strong + motion head,Three positions,-0.25144869259747105,-0.3524685581081352,-0.13652778975766344,148,592
+red_wall,all,direct,displacement,5,Privileged,Three positions,-0.017183825869875546,-0.09654589015748169,0.057920715863860946,148,592
+red_wall,clear,state,position,0,Reference CNN,Three positions,1.258844546785321,1.1431935038299657,1.3744293040601419,58,134
+red_wall,clear,state,position,0,Strong CNN,Three positions,0.9587086824583776,0.8544270664643596,1.0689623151703,58,134
+red_wall,clear,state,position,0,Strong CNN,Reference CNN,-0.3001358643269435,-0.43531251823054734,-0.17479599328108358,58,134
+red_wall,clear,state,position,0,Reference CNN,Per-frame ViT z0,0.5203421232708318,0.3745598551825248,0.667834170986885,58,134
+red_wall,clear,state,position,0,Reference CNN,Per-frame ViT history,0.3950337480196475,0.27164344236899257,0.5260439326821625,58,134
+red_wall,clear,state,position,0,Per-frame ViT history,Three positions,0.8638107987656736,0.7808992131759869,0.9444153142889715,58,134
+red_wall,clear,state,position,0,Per-frame ViT history,Per-frame ViT z0,0.12530837525118432,0.037940278388608244,0.2079718696700508,58,134
+red_wall,clear,state,position,0,Reference + motion head,Reference CNN,0.05701230650500211,-0.10191871441784445,0.20460643159712322,58,134
+red_wall,clear,state,position,0,Strong + motion head,Strong CNN,0.08380770685218175,-0.09057621678962922,0.27996334752171365,58,134
+red_wall,clear,probe type,position,0,Three positions MLP,Three positions ridge,0.003972050808201555,0.00356369603091014,0.00439151906386377,58,134
+red_wall,clear,probe type,position,0,Reference CNN MLP,Reference CNN ridge,-0.03872213208303443,-0.0978478823600644,0.020035440146983424,58,134
+red_wall,clear,probe type,position,0,Strong CNN MLP,Strong CNN ridge,-0.015202199148737328,-0.06178460971756036,0.032098035660559576,58,134
+red_wall,clear,probe type,position,0,Per-frame ViT z0 MLP,Per-frame ViT z0 ridge,-0.18937824400110848,-0.2582329868168487,-0.12567100899570602,58,134
+red_wall,clear,probe type,position,0,Per-frame ViT history MLP,Per-frame ViT history ridge,-0.02597232692049678,-0.0778747378967557,0.021102036528078676,58,134
+red_wall,clear,probe type,position,0,Reference + motion head MLP,Reference + motion head ridge,0.05030847526297322,0.001040518486325676,0.10918310410493014,58,134
+red_wall,clear,probe type,position,0,Strong + motion head MLP,Strong + motion head ridge,0.015808113236179144,-0.04306824262002611,0.07536849211605144,58,134
+red_wall,clear,state,instant_velocity,0,Reference CNN,Three positions,0.07480112752962609,0.03403791687366371,0.11727634513972178,58,134
+red_wall,clear,state,instant_velocity,0,Strong CNN,Three positions,0.04990838301360645,3.5639650922608744e-05,0.10314588475553665,58,134
+red_wall,clear,state,instant_velocity,0,Strong CNN,Reference CNN,-0.024892744516019638,-0.06585050439667475,0.013014724454820313,58,134
+red_wall,clear,state,instant_velocity,0,Reference CNN,Per-frame ViT z0,-0.8334857511747964,-0.9713476681779053,-0.6875964851481293,58,134
+red_wall,clear,state,instant_velocity,0,Reference CNN,Per-frame ViT history,0.04075204882090122,-0.0060595889845302614,0.08814997903904755,58,134
+red_wall,clear,state,instant_velocity,0,Per-frame ViT history,Three positions,0.03404907870872487,-0.006307364023366152,0.07512804997908784,58,134
+red_wall,clear,state,instant_velocity,0,Per-frame ViT history,Per-frame ViT z0,-0.8742377999956976,-1.0095554151431188,-0.7384337764238331,58,134
+red_wall,clear,state,instant_velocity,0,Reference + motion head,Reference CNN,-0.009081039150915737,-0.040040549025904607,0.022125991472072986,58,134
+red_wall,clear,state,instant_velocity,0,Strong + motion head,Strong CNN,0.02182973216090267,-0.02094739257516583,0.0665589326246178,58,134
+red_wall,clear,probe type,instant_velocity,0,Three positions MLP,Three positions ridge,-0.009866758397883313,-0.019960472855535667,0.0004022105530974255,58,134
+red_wall,clear,probe type,instant_velocity,0,Reference CNN MLP,Reference CNN ridge,-0.03624436362307493,-0.06945423979093718,-0.004999436007918101,58,134
+red_wall,clear,probe type,instant_velocity,0,Strong CNN MLP,Strong CNN ridge,0.004477560228161037,-0.030077130382535712,0.0375110767887471,58,134
+red_wall,clear,probe type,instant_velocity,0,Per-frame ViT z0 MLP,Per-frame ViT z0 ridge,-0.0011751070464591784,-0.010973712759942883,0.009474006776760706,58,134
+red_wall,clear,probe type,instant_velocity,0,Per-frame ViT history MLP,Per-frame ViT history ridge,-0.022843678293371195,-0.04356487750882829,-0.0011984194146769601,58,134
+red_wall,clear,probe type,instant_velocity,0,Reference + motion head MLP,Reference + motion head ridge,-0.030920667308606653,-0.06140769851643764,-0.0019242956572500054,58,134
+red_wall,clear,probe type,instant_velocity,0,Strong + motion head MLP,Strong + motion head ridge,0.0065535965818726005,-0.009789451830909845,0.023821985401108428,58,134
+green_maze,all,state,position,0,Reference CNN,Three positions,0.8821983750672615,0.8529788614743686,0.9106906077788975,185,740
+green_maze,all,state,position,0,Strong CNN,Three positions,0.9768080460472288,0.9369006330755043,1.0169756592601134,185,740
+green_maze,all,state,position,0,Strong CNN,Reference CNN,0.09460967097996731,0.04771633790352528,0.14282602996560503,185,740
+green_maze,all,state,position,0,Reference CNN,Per-frame ViT z0,0.5729484421298956,0.5422352844548388,0.6025398791511628,185,740
+green_maze,all,state,position,0,Reference CNN,Per-frame ViT history,0.5632679087731158,0.5335680603084652,0.5926155413120281,185,740
+green_maze,all,state,position,0,Per-frame ViT history,Three positions,0.3189304662941457,0.3073225087095419,0.33097160303399437,185,740
+green_maze,all,state,position,0,Per-frame ViT history,Per-frame ViT z0,0.009680533356779708,0.0037318679128105674,0.015091850450684854,185,740
+green_maze,all,state,position,0,Reference + motion head,Reference CNN,-0.08241129153275828,-0.11573035324084502,-0.047914417243053176,185,740
+green_maze,all,state,position,0,Strong + motion head,Strong CNN,-0.0011603010387379875,-0.058354035216949846,0.05724511049968239,185,740
+green_maze,all,probe type,position,0,Three positions MLP,Three positions ridge,0.0008975786319088318,0.0008383474559433976,0.0009616831024769776,185,740
+green_maze,all,probe type,position,0,Reference CNN MLP,Reference CNN ridge,-0.03554812918323902,-0.0516104986618498,-0.019467328888897455,185,740
+green_maze,all,probe type,position,0,Strong CNN MLP,Strong CNN ridge,-0.013858732917385597,-0.03024294983710426,0.0014317184636313909,185,740
+green_maze,all,probe type,position,0,Per-frame ViT z0 MLP,Per-frame ViT z0 ridge,-0.0017260634410051212,-0.005945299410325717,0.002881109567501641,185,740
+green_maze,all,probe type,position,0,Per-frame ViT history MLP,Per-frame ViT history ridge,0.005655415293670196,0.0025412900260531612,0.008788182206259335,185,740
+green_maze,all,probe type,position,0,Reference + motion head MLP,Reference + motion head ridge,-0.03561562940750185,-0.05025849598604341,-0.02136561098789863,185,740
+green_maze,all,probe type,position,0,Strong + motion head MLP,Strong + motion head ridge,-0.032395866223247416,-0.059914122367366617,-0.007155457727702277,185,740
+green_maze,all,state,instant_velocity,0,Reference CNN,Three positions,0.002084905171269913,-0.012056113211750314,0.017625311357508274,185,740
+green_maze,all,state,instant_velocity,0,Strong CNN,Three positions,0.018323323803324465,8.714582584137875e-06,0.03719130514790516,185,740
+green_maze,all,state,instant_velocity,0,Strong CNN,Reference CNN,0.016238418632054552,0.0015030377984948857,0.03117883089069763,185,740
+green_maze,all,state,instant_velocity,0,Reference CNN,Per-frame ViT z0,-0.7622289947691143,-0.8201991562898476,-0.704641489098461,185,740
+green_maze,all,state,instant_velocity,0,Reference CNN,Per-frame ViT history,0.02464954239179229,0.010306906328078434,0.040600893895320296,185,740
+green_maze,all,state,instant_velocity,0,Per-frame ViT history,Three positions,-0.022564637220522377,-0.03745928873396761,-0.0069041092503554025,185,740
+green_maze,all,state,instant_velocity,0,Per-frame ViT history,Per-frame ViT z0,-0.7868785371609066,-0.85106795206606,-0.7276138215175373,185,740
+green_maze,all,state,instant_velocity,0,Reference + motion head,Reference CNN,0.0020639104049218204,-0.008831669779290174,0.012240824258442482,185,740
+green_maze,all,state,instant_velocity,0,Strong + motion head,Strong CNN,-0.02137999943572333,-0.03724455663885466,-0.0064421891299120855,185,740
+green_maze,all,probe type,instant_velocity,0,Three positions MLP,Three positions ridge,-0.040705325391892644,-0.052858557656605985,-0.028256812577122693,185,740
+green_maze,all,probe type,instant_velocity,0,Reference CNN MLP,Reference CNN ridge,-0.003655469445596804,-0.007986376485425287,0.0008343004846721487,185,740
+green_maze,all,probe type,instant_velocity,0,Strong CNN MLP,Strong CNN ridge,-0.0020689627582749504,-0.007184742128995538,0.0029093812429354855,185,740
+green_maze,all,probe type,instant_velocity,0,Per-frame ViT z0 MLP,Per-frame ViT z0 ridge,-0.00044309011637744256,-0.0011614685674619651,0.00023429317892121224,185,740
+green_maze,all,probe type,instant_velocity,0,Per-frame ViT history MLP,Per-frame ViT history ridge,-0.03755968746559002,-0.05234341409453277,-0.023798231383795432,185,740
+green_maze,all,probe type,instant_velocity,0,Reference + motion head MLP,Reference + motion head ridge,-0.002598983480032624,-0.009436851036512433,0.004354088433798661,185,740
+green_maze,all,probe type,instant_velocity,0,Strong + motion head MLP,Strong + motion head ridge,-0.000766661855953199,-0.00630912377708519,0.00456748249121857,185,740
+green_maze,all,rollout gap,position,5,Reference CNN rollout,Reference CNN encoded future,2.306568551356732,2.1708857795706606,2.4445631305757423,185,740
+green_maze,all,rollout gap,instant_velocity,5,Reference CNN rollout,Reference CNN encoded future,0.13109843268734678,0.10027702815098474,0.16176103081155874,185,740
+green_maze,all,rollout gap,position,25,Reference CNN rollout,Reference CNN encoded future,7.148688548934707,6.662945269469779,7.662360653812461,185,740
+green_maze,all,rollout gap,instant_velocity,25,Reference CNN rollout,Reference CNN encoded future,0.3338776874203986,0.2891406734071072,0.3825014420092131,185,740
+green_maze,all,rollout gap,position,5,Strong CNN rollout,Strong CNN encoded future,2.3414708569576117,2.187900175215127,2.5000147734104075,185,740
+green_maze,all,rollout gap,instant_velocity,5,Strong CNN rollout,Strong CNN encoded future,0.13182464114812897,0.10099088678530801,0.16439064417014762,185,740
+green_maze,all,rollout gap,position,25,Strong CNN rollout,Strong CNN encoded future,7.466910289032116,6.886836363109944,8.049105608872043,185,740
+green_maze,all,rollout gap,instant_velocity,25,Strong CNN rollout,Strong CNN encoded future,0.30876260574312275,0.2512973102919465,0.3686494413128292,185,740
+green_maze,all,rollout gap,position,5,Per-frame ViT z0 rollout,Per-frame ViT z0 encoded future,2.793117461763475,2.6768635327249903,2.9144244553743555,185,740
+green_maze,all,rollout gap,instant_velocity,5,Per-frame ViT z0 rollout,Per-frame ViT z0 encoded future,-0.0039042150234631645,-0.009284701793121302,0.0016214349144176984,185,740
+green_maze,all,rollout gap,position,25,Per-frame ViT z0 rollout,Per-frame ViT z0 encoded future,7.68981084558728,6.948074007274141,8.451516842512092,185,740
+green_maze,all,rollout gap,instant_velocity,25,Per-frame ViT z0 rollout,Per-frame ViT z0 encoded future,-0.01913200503391521,-0.026448944591459807,-0.011827738620987072,185,740
+green_maze,all,rollout gap,position,5,Reference + motion head rollout,Reference + motion head encoded future,2.358195732761236,2.2243834563526614,2.4932375996819176,185,740
+green_maze,all,rollout gap,instant_velocity,5,Reference + motion head rollout,Reference + motion head encoded future,0.1362141039004331,0.10619798726064734,0.16718567472444498,185,740
+green_maze,all,rollout gap,position,25,Reference + motion head rollout,Reference + motion head encoded future,7.284952295753405,6.799203315562784,7.7809255877310495,185,740
+green_maze,all,rollout gap,instant_velocity,25,Reference + motion head rollout,Reference + motion head encoded future,0.3458827913474254,0.2966853842292227,0.39359836177243634,185,740
+green_maze,all,rollout gap,position,5,Strong + motion head rollout,Strong + motion head encoded future,2.375019501703005,2.216473262480052,2.5363485411774773,185,740
+green_maze,all,rollout gap,instant_velocity,5,Strong + motion head rollout,Strong + motion head encoded future,0.13534226870225963,0.10087924013740085,0.17041419563717297,185,740
+green_maze,all,rollout gap,position,25,Strong + motion head rollout,Strong + motion head encoded future,7.5010847962749025,6.935891267924421,8.079738865751455,185,740
+green_maze,all,rollout gap,instant_velocity,25,Strong + motion head rollout,Strong + motion head encoded future,0.31139160716577174,0.25809208935180955,0.36729584136964033,185,740
+green_maze,all,direct,displacement,5,Reference CNN,Three positions,-0.00037263017261635056,-0.08649788454346843,0.08608481233578663,185,740
+green_maze,all,direct,displacement,5,Strong CNN,Three positions,0.14867428756218137,0.035386896924517595,0.2639052706997158,185,740
+green_maze,all,direct,displacement,5,Per-frame ViT z0,Three positions,2.521299258879578,2.2598080986708404,2.80408007329159,185,740
+green_maze,all,direct,displacement,5,Per-frame ViT history,Three positions,-0.1310360765104801,-0.20934432335428296,-0.05593997571627045,185,740
+green_maze,all,direct,displacement,5,Reference + motion head,Three positions,-0.009531873932808299,-0.09789775897814372,0.07477217543802038,185,740
+green_maze,all,direct,displacement,5,Strong + motion head,Three positions,0.07525943780029998,-0.02997154020515643,0.1823970493402629,185,740
+green_maze,all,direct,displacement,5,Privileged,Three positions,-2.0414714863394288,-2.1753167758125627,-1.9060968177309534,185,740
+green_maze,clear,state,position,0,Reference CNN,Three positions,0.8793112641623048,0.818058900246649,0.938097539575782,124,183
+green_maze,clear,state,position,0,Strong CNN,Three positions,0.9945003317279411,0.9183974343071654,1.0704569742890002,124,183
+green_maze,clear,state,position,0,Strong CNN,Reference CNN,0.1151890675656363,0.022590268984247937,0.20890542160015343,124,183
+green_maze,clear,state,position,0,Reference CNN,Per-frame ViT z0,0.5814929319842284,0.51424192829583,0.6468814097266344,124,183
+green_maze,clear,state,position,0,Reference CNN,Per-frame ViT history,0.5553565604508014,0.4895379527027115,0.6209784148747785,124,183
+green_maze,clear,state,position,0,Per-frame ViT history,Three positions,0.3239547037115033,0.29836590298089727,0.3484266201709395,124,183
+green_maze,clear,state,position,0,Per-frame ViT history,Per-frame ViT z0,0.026136371533427016,0.015589736631132552,0.036251353231376765,124,183
+green_maze,clear,state,position,0,Reference + motion head,Reference CNN,-0.04053159679503271,-0.11710995696130053,0.03687719900313051,124,183
+green_maze,clear,state,position,0,Strong + motion head,Strong CNN,0.017008986213314925,-0.0919448874847221,0.13033736736294693,124,183
+green_maze,clear,probe type,position,0,Three positions MLP,Three positions ridge,0.0007282224555527827,0.0006509317177252761,0.0008076876135204769,124,183
+green_maze,clear,probe type,position,0,Reference CNN MLP,Reference CNN ridge,-0.02219147692590473,-0.05090447745279404,0.007778794741595945,124,183
+green_maze,clear,probe type,position,0,Strong CNN MLP,Strong CNN ridge,-0.008028825299391862,-0.039662563246954954,0.025140834246691408,124,183
+green_maze,clear,probe type,position,0,Per-frame ViT z0 MLP,Per-frame ViT z0 ridge,-0.011543861793958943,-0.016812763337082873,-0.006150912598869877,124,183
+green_maze,clear,probe type,position,0,Per-frame ViT history MLP,Per-frame ViT history ridge,0.006816991697073005,-0.000799319616901381,0.014438930591325904,124,183
+green_maze,clear,probe type,position,0,Reference + motion head MLP,Reference + motion head ridge,-0.03749331618952878,-0.0696269244363921,-0.0056951424247188845,124,183
+green_maze,clear,probe type,position,0,Strong + motion head MLP,Strong + motion head ridge,-0.04197217987364632,-0.08684293985908119,5.9009731945438e-05,124,183
+green_maze,clear,state,instant_velocity,0,Reference CNN,Three positions,0.05305618168366555,0.02992108942636663,0.07466838667720614,124,183
+green_maze,clear,state,instant_velocity,0,Strong CNN,Three positions,0.08113262291273149,0.04805353515848848,0.1124279235534588,124,183
+green_maze,clear,state,instant_velocity,0,Strong CNN,Reference CNN,0.02807644122906594,0.00028341991891221176,0.05500063783052148,124,183
+green_maze,clear,state,instant_velocity,0,Reference CNN,Per-frame ViT z0,-0.9576114257616309,-1.0697742623161017,-0.8472753874678797,124,183
+green_maze,clear,state,instant_velocity,0,Reference CNN,Per-frame ViT history,0.03048919536737804,0.006980381298175168,0.05198705098169498,124,183
+green_maze,clear,state,instant_velocity,0,Per-frame ViT history,Three positions,0.022566986316287507,0.00013710480744693064,0.04477269018025201,124,183
+green_maze,clear,state,instant_velocity,0,Per-frame ViT history,Per-frame ViT z0,-0.988100621129009,-1.104586580617623,-0.8737472524422036,124,183
+green_maze,clear,state,instant_velocity,0,Reference + motion head,Reference CNN,-0.00621097816618188,-0.02500260759257584,0.013034339916053322,124,183
+green_maze,clear,state,instant_velocity,0,Strong + motion head,Strong CNN,-0.036195366365293746,-0.06934768445839751,-0.0035646256950099577,124,183
+green_maze,clear,probe type,instant_velocity,0,Three positions MLP,Three positions ridge,-0.012053545843045965,-0.030242100969820482,0.0066833291254168765,124,183
+green_maze,clear,probe type,instant_velocity,0,Reference CNN MLP,Reference CNN ridge,0.0024868251320743218,-0.004287895530359645,0.009924677012717762,124,183
+green_maze,clear,probe type,instant_velocity,0,Strong CNN MLP,Strong CNN ridge,-0.000580257360807801,-0.010647426835993424,0.009335673400188224,124,183
+green_maze,clear,probe type,instant_velocity,0,Per-frame ViT z0 MLP,Per-frame ViT z0 ridge,0.00014743297272090672,-0.0009433834477108827,0.0012054515856015243,124,183
+green_maze,clear,probe type,instant_velocity,0,Per-frame ViT history MLP,Per-frame ViT history ridge,0.000552747631335726,-0.021462669783376454,0.021342931606427664,124,183
+green_maze,clear,probe type,instant_velocity,0,Reference + motion head MLP,Reference + motion head ridge,-0.0013776628940859181,-0.012480666230115667,0.010314874760988302,124,183
+green_maze,clear,probe type,instant_velocity,0,Strong + motion head MLP,Strong + motion head ridge,0.003700566265338212,-0.005330727326514709,0.012618918512817828,124,183
