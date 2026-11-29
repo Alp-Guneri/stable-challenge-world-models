@@ -197,3 +197,7 @@ slurm/                       job logs;  jobs.json  the submitted job ids
   and the action diagnostic, which are scale-free.
 - **Three seeds.** Seed-to-seed spread for the reference is about ±1.6 points of top-1; differences of that size are
   noise. The plotted bands are min to max because a standard deviation from 3 values is unreliable.
+
+## Historical early runs
+
+The [early workflow archive](historical/README.md) includes launch commands, original action-ranking conventions and the aggregate results for the reference, Strong CNN, motion and LeWM runs. The [physics-informed campaign](../physics_informed/README.md) reuses this trainer for matched reference controls and end-to-end candidates.
