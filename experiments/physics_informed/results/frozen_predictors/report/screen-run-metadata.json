@@ -1,0 +1,326 @@
+[
+  {
+    "model": "P0_04096",
+    "checkpoint": "corpus/experiments/campaign-stages23/training/P0/seed0/step_04096/model.onnx",
+    "sha256": "cd66f3fe285aa11f997d8af67d3ffca1d1a8099f25535efeeacab799baebb2b5",
+    "split": "screen",
+    "device": "CPU",
+    "threads": 6,
+    "cached_latents": true,
+    "extraction_seconds": 0.3512198757380247,
+    "motion_seconds": 3.4656324852257967,
+    "action_seconds": 2.3593123089522123,
+    "probe_seconds": 11.000236416701227,
+    "elapsed_seconds": 17.429289935156703,
+    "probe_selections": {
+      "red_wall": {
+        "ridge_alpha": [
+          0.01,
+          1.0
+        ],
+        "mlp_epoch": [
+          16,
+          8
+        ]
+      },
+      "green_maze": {
+        "ridge_alpha": [
+          0.01,
+          0.01
+        ],
+        "mlp_epoch": [
+          16,
+          16
+        ]
+      }
+    }
+  },
+  {
+    "model": "P0_08192",
+    "checkpoint": "corpus/experiments/campaign-stages23/training/P0/seed0/step_08192/model.onnx",
+    "sha256": "fe77fd51b0babb8b693717e0bd77f3186f549cc28aadd662b01b2f67edf1dad5",
+    "split": "screen",
+    "device": "CPU",
+    "threads": 6,
+    "cached_latents": true,
+    "extraction_seconds": 0.36160672828555107,
+    "motion_seconds": 3.435360034927726,
+    "action_seconds": 2.359676329884678,
+    "probe_seconds": 12.065393010154366,
+    "elapsed_seconds": 18.45147885987535,
+    "probe_selections": {
+      "red_wall": {
+        "ridge_alpha": [
+          0.01,
+          1.0
+        ],
+        "mlp_epoch": [
+          16,
+          8
+        ]
+      },
+      "green_maze": {
+        "ridge_alpha": [
+          0.01,
+          0.01
+        ],
+        "mlp_epoch": [
+          16,
+          16
+        ]
+      }
+    }
+  },
+  {
+    "model": "P1_04096",
+    "checkpoint": "corpus/experiments/campaign-stages23/training/P1/seed0/step_04096/model.onnx",
+    "sha256": "e3f8d7b140998eec1e7eb1c78f6064068cb83df5b0eb0795658ae49010f36484",
+    "split": "screen",
+    "device": "CPU",
+    "threads": 6,
+    "cached_latents": true,
+    "extraction_seconds": 0.6094734650105238,
+    "motion_seconds": 3.8606767398305237,
+    "action_seconds": 2.896506591234356,
+    "probe_seconds": 10.621057061944157,
+    "elapsed_seconds": 18.270298232790083,
+    "probe_selections": {
+      "red_wall": {
+        "ridge_alpha": [
+          0.01,
+          1.0
+        ],
+        "mlp_epoch": [
+          16,
+          8
+        ]
+      },
+      "green_maze": {
+        "ridge_alpha": [
+          0.01,
+          0.01
+        ],
+        "mlp_epoch": [
+          16,
+          16
+        ]
+      }
+    }
+  },
+  {
+    "model": "P2_04096",
+    "checkpoint": "corpus/experiments/campaign-stages23/training/P2/seed0/step_04096/model.onnx",
+    "sha256": "2fcab047b397420ec655d9d143868f7b7e2e99ffecce3a42d9ba84a2f08d16b0",
+    "split": "screen",
+    "device": "CPU",
+    "threads": 6,
+    "cached_latents": true,
+    "extraction_seconds": 0.4165509818121791,
+    "motion_seconds": 3.7016039229929447,
+    "action_seconds": 2.799890480004251,
+    "probe_seconds": 11.481715542264283,
+    "elapsed_seconds": 18.63960683485493,
+    "probe_selections": {
+      "red_wall": {
+        "ridge_alpha": [
+          0.01,
+          1.0
+        ],
+        "mlp_epoch": [
+          16,
+          8
+        ]
+      },
+      "green_maze": {
+        "ridge_alpha": [
+          0.01,
+          0.01
+        ],
+        "mlp_epoch": [
+          16,
+          16
+        ]
+      }
+    }
+  },
+  {
+    "model": "P2_08192",
+    "checkpoint": "corpus/experiments/campaign-stages23/training/P2/seed0/step_08192/model.onnx",
+    "sha256": "365be2965691fadbecb8594a0dc282400611bade8d17a8150d0892059efaf738",
+    "split": "screen",
+    "device": "CPU",
+    "threads": 6,
+    "cached_latents": true,
+    "extraction_seconds": 0.41193294804543257,
+    "motion_seconds": 3.6103429747745395,
+    "action_seconds": 2.765187126584351,
+    "probe_seconds": 11.672289052978158,
+    "elapsed_seconds": 18.69455188093707,
+    "probe_selections": {
+      "red_wall": {
+        "ridge_alpha": [
+          0.01,
+          1.0
+        ],
+        "mlp_epoch": [
+          16,
+          8
+        ]
+      },
+      "green_maze": {
+        "ridge_alpha": [
+          0.01,
+          0.01
+        ],
+        "mlp_epoch": [
+          16,
+          16
+        ]
+      }
+    }
+  },
+  {
+    "model": "P3_04096",
+    "checkpoint": "corpus/experiments/campaign-stages23/training/P3/seed0/step_04096/model.onnx",
+    "sha256": "ac1f85e4800b164fe042335c191dcb6835611ac3c5b8f01eccfaae6590acf1ff",
+    "split": "screen",
+    "device": "CPU",
+    "threads": 6,
+    "cached_latents": true,
+    "extraction_seconds": 0.6918997853063047,
+    "motion_seconds": 5.783334092702717,
+    "action_seconds": 5.5147201009094715,
+    "probe_seconds": 15.256989223882556,
+    "elapsed_seconds": 27.59464430110529,
+    "probe_selections": {
+      "red_wall": {
+        "ridge_alpha": [
+          0.01,
+          1.0
+        ],
+        "mlp_epoch": [
+          16,
+          8
+        ]
+      },
+      "green_maze": {
+        "ridge_alpha": [
+          0.01,
+          0.01
+        ],
+        "mlp_epoch": [
+          16,
+          16
+        ]
+      }
+    }
+  },
+  {
+    "model": "P4_04096",
+    "checkpoint": "corpus/experiments/campaign-stages23/training/P4/seed0/step_04096/model.onnx",
+    "sha256": "47e7444159f6cb99325ece4a5b060ca9eb88815eb394f12c7f0aab0be1479828",
+    "split": "screen",
+    "device": "CPU",
+    "threads": 6,
+    "cached_latents": true,
+    "extraction_seconds": 0.36145306564867496,
+    "motion_seconds": 3.442970398347825,
+    "action_seconds": 2.432710356079042,
+    "probe_seconds": 10.872687542811036,
+    "elapsed_seconds": 17.359673904255033,
+    "probe_selections": {
+      "red_wall": {
+        "ridge_alpha": [
+          0.01,
+          1.0
+        ],
+        "mlp_epoch": [
+          16,
+          8
+        ]
+      },
+      "green_maze": {
+        "ridge_alpha": [
+          0.01,
+          0.01
+        ],
+        "mlp_epoch": [
+          16,
+          16
+        ]
+      }
+    }
+  },
+  {
+    "model": "P5_04096",
+    "checkpoint": "corpus/experiments/campaign-stages23/training/P5/seed0/step_04096/model.onnx",
+    "sha256": "9900378970f4ee1cd2e733ce5efedebe9b950ca0e82ee5ba4db32eed5984e7f6",
+    "split": "screen",
+    "device": "CPU",
+    "threads": 6,
+    "cached_latents": true,
+    "extraction_seconds": 0.38144561694934964,
+    "motion_seconds": 3.4343467941507697,
+    "action_seconds": 2.3896901602856815,
+    "probe_seconds": 11.415783651173115,
+    "elapsed_seconds": 17.877887544222176,
+    "probe_selections": {
+      "red_wall": {
+        "ridge_alpha": [
+          0.01,
+          1.0
+        ],
+        "mlp_epoch": [
+          16,
+          8
+        ]
+      },
+      "green_maze": {
+        "ridge_alpha": [
+          0.01,
+          0.01
+        ],
+        "mlp_epoch": [
+          16,
+          16
+        ]
+      }
+    }
+  },
+  {
+    "model": "R24",
+    "checkpoint": "corpus/experiments/20261120-cnn-ablations/reference.onnx",
+    "sha256": "b3c0ccf1392228c036b5051525bd0352ada5bc60c3dbeee28fbf0400b93c2267",
+    "split": "screen",
+    "device": "CPU",
+    "threads": 6,
+    "cached_latents": true,
+    "extraction_seconds": 0.05575074488297105,
+    "motion_seconds": 3.3656828100793064,
+    "action_seconds": 2.288293480873108,
+    "probe_seconds": 11.522986768279225,
+    "elapsed_seconds": 17.45733370166272,
+    "probe_selections": {
+      "red_wall": {
+        "ridge_alpha": [
+          0.01,
+          1.0
+        ],
+        "mlp_epoch": [
+          16,
+          8
+        ]
+      },
+      "green_maze": {
+        "ridge_alpha": [
+          0.01,
+          0.01
+        ],
+        "mlp_epoch": [
+          16,
+          16
+        ]
+      }
+    }
+  }
+]

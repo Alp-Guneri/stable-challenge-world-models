@@ -1,0 +1,151 @@
+{
+  "exports": 13,
+  "max_onnx_mib": 7.746512413024902,
+  "confirmation_scored": false,
+  "review_gate_untriggered": true,
+  "checks": [
+    {
+      "model": "A0_04096",
+      "onnx_mib": 5.702054023742676,
+      "graph_valid": true,
+      "input_names": [
+        "frames",
+        "actions"
+      ],
+      "action_prefix_causal": true,
+      "training_only_head_exported": false
+    },
+    {
+      "model": "A0_04096_seed1",
+      "onnx_mib": 5.702054023742676,
+      "graph_valid": true,
+      "input_names": [
+        "frames",
+        "actions"
+      ],
+      "action_prefix_causal": true,
+      "training_only_head_exported": false
+    },
+    {
+      "model": "A0_08192",
+      "onnx_mib": 5.702054023742676,
+      "graph_valid": true,
+      "input_names": [
+        "frames",
+        "actions"
+      ],
+      "action_prefix_causal": true,
+      "training_only_head_exported": false
+    },
+    {
+      "model": "A1_04096",
+      "onnx_mib": 5.702054023742676,
+      "graph_valid": true,
+      "input_names": [
+        "frames",
+        "actions"
+      ],
+      "action_prefix_causal": true,
+      "training_only_head_exported": false
+    },
+    {
+      "model": "A1_04096_seed1",
+      "onnx_mib": 5.702054023742676,
+      "graph_valid": true,
+      "input_names": [
+        "frames",
+        "actions"
+      ],
+      "action_prefix_causal": true,
+      "training_only_head_exported": false
+    },
+    {
+      "model": "A1_08192",
+      "onnx_mib": 5.702054023742676,
+      "graph_valid": true,
+      "input_names": [
+        "frames",
+        "actions"
+      ],
+      "action_prefix_causal": true,
+      "training_only_head_exported": false
+    },
+    {
+      "model": "A2_04096",
+      "onnx_mib": 5.702054023742676,
+      "graph_valid": true,
+      "input_names": [
+        "frames",
+        "actions"
+      ],
+      "action_prefix_causal": true,
+      "training_only_head_exported": false
+    },
+    {
+      "model": "A3_04096",
+      "onnx_mib": 5.702054023742676,
+      "graph_valid": true,
+      "input_names": [
+        "frames",
+        "actions"
+      ],
+      "action_prefix_causal": true,
+      "training_only_head_exported": false
+    },
+    {
+      "model": "D1_04096",
+      "onnx_mib": 5.719267845153809,
+      "graph_valid": true,
+      "input_names": [
+        "frames",
+        "actions"
+      ],
+      "action_prefix_causal": true,
+      "training_only_head_exported": false
+    },
+    {
+      "model": "D2_04096",
+      "onnx_mib": 5.710010528564453,
+      "graph_valid": true,
+      "input_names": [
+        "frames",
+        "actions"
+      ],
+      "action_prefix_causal": true,
+      "training_only_head_exported": false
+    },
+    {
+      "model": "D3_04096",
+      "onnx_mib": 7.746512413024902,
+      "graph_valid": true,
+      "input_names": [
+        "frames",
+        "actions"
+      ],
+      "action_prefix_causal": true,
+      "training_only_head_exported": false
+    },
+    {
+      "model": "D3_04096_seed1",
+      "onnx_mib": 7.746512413024902,
+      "graph_valid": true,
+      "input_names": [
+        "frames",
+        "actions"
+      ],
+      "action_prefix_causal": true,
+      "training_only_head_exported": false
+    },
+    {
+      "model": "D3_08192",
+      "onnx_mib": 7.746512413024902,
+      "graph_valid": true,
+      "input_names": [
+        "frames",
+        "actions"
+      ],
+      "action_prefix_causal": true,
+      "training_only_head_exported": false
+    }
+  ]
+}

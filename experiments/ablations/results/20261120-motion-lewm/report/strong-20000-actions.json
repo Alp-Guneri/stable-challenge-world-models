@@ -21,7 +21,7 @@
       "recorded_order_beats_reordered": 0.6824324324324325
     }
   },
-  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-motion-lewm/strong-motion-snapshots/strong_s20000.onnx": {
+  "corpus/experiments/20261120-motion-lewm/strong-motion-snapshots/strong_s20000.onnx": {
     "20": {
       "retrieval_top1": 0.6576576576576577,
       "retrieval_delta_interval_95": [

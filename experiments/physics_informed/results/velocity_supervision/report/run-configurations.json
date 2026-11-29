@@ -1,0 +1,367 @@
+{
+  "corpus/experiments/campaign-stages45/training/A0/seed0/step_04096/training.json": {
+    "variant": "A0",
+    "seed": 0,
+    "steps": 4096,
+    "start_step": 0,
+    "schedule_steps": 32768,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "precision": "fp32 (TF32 disabled)",
+    "fit_episodes": [
+      0,
+      2998
+    ],
+    "host": "gpu1901",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "gpu_total_mib": 10835.3125,
+    "visible_devices": "7",
+    "microbatch_encoder": 0,
+    "parameters": 1486880,
+    "cache_sha256": null,
+    "target_steps": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "initial_checkpoint": "corpus/experiments/campaign-stage1/reference/cnn-mlp-ref/seed0/step_08192/training.ckpt",
+    "initial_sha256": "62b8ee41db4df7343629070f58c6255ac7d4569e962c585289ebf869a86282df",
+    "initial_step": 8192,
+    "optimizer_initialized": "fresh AdamW for all parameters; restore state for extensions",
+    "velocity_stats": null,
+    "velocity_head_parameters": 0,
+    "velocity_weight": 0,
+    "seconds": 184.25627426384017,
+    "steps_per_second": 22.22990786264818,
+    "peak_allocated_mib": 827.91064453125,
+    "peak_reserved_mib": 870.0
+  },
+  "corpus/experiments/campaign-stages45/training/A0/seed0/step_08192/training.json": {
+    "variant": "A0",
+    "seed": 0,
+    "steps": 8192,
+    "start_step": 4096,
+    "schedule_steps": 32768,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "precision": "fp32 (TF32 disabled)",
+    "fit_episodes": [
+      0,
+      2998
+    ],
+    "host": "gpu1901",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "gpu_total_mib": 10835.3125,
+    "visible_devices": "7",
+    "microbatch_encoder": 0,
+    "parameters": 1486880,
+    "cache_sha256": null,
+    "target_steps": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "initial_checkpoint": "corpus/experiments/campaign-stage1/reference/cnn-mlp-ref/seed0/step_08192/training.ckpt",
+    "initial_sha256": "62b8ee41db4df7343629070f58c6255ac7d4569e962c585289ebf869a86282df",
+    "initial_step": 8192,
+    "optimizer_initialized": "fresh AdamW for all parameters; restore state for extensions",
+    "velocity_stats": null,
+    "velocity_head_parameters": 0,
+    "velocity_weight": 0,
+    "seconds": 182.49338691402227,
+    "steps_per_second": 22.44464892270173,
+    "peak_allocated_mib": 827.91064453125,
+    "peak_reserved_mib": 870.0
+  },
+  "corpus/experiments/campaign-stages45/training/A0/seed1/step_04096/training.json": {
+    "variant": "A0",
+    "seed": 1,
+    "steps": 4096,
+    "start_step": 0,
+    "schedule_steps": 32768,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "precision": "fp32 (TF32 disabled)",
+    "fit_episodes": [
+      0,
+      2998
+    ],
+    "host": "gpu2002",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "gpu_total_mib": 10835.3125,
+    "visible_devices": "7",
+    "microbatch_encoder": 0,
+    "parameters": 1486880,
+    "cache_sha256": null,
+    "target_steps": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "initial_checkpoint": "corpus/experiments/campaign-stage1/reference/cnn-mlp-ref/seed0/step_08192/training.ckpt",
+    "initial_sha256": "62b8ee41db4df7343629070f58c6255ac7d4569e962c585289ebf869a86282df",
+    "initial_step": 8192,
+    "optimizer_initialized": "fresh AdamW for all parameters; restore state for extensions",
+    "velocity_stats": null,
+    "velocity_head_parameters": 0,
+    "velocity_weight": 0,
+    "seconds": 190.99880682001822,
+    "steps_per_second": 21.445160146260694,
+    "peak_allocated_mib": 827.91064453125,
+    "peak_reserved_mib": 870.0
+  },
+  "corpus/experiments/campaign-stages45/training/A1/seed0/step_04096/training.json": {
+    "variant": "A1",
+    "seed": 0,
+    "steps": 4096,
+    "start_step": 0,
+    "schedule_steps": 32768,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "precision": "fp32 (TF32 disabled)",
+    "fit_episodes": [
+      0,
+      2998
+    ],
+    "host": "gpu1902",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "gpu_total_mib": 10835.3125,
+    "visible_devices": "5",
+    "microbatch_encoder": 0,
+    "parameters": 1486880,
+    "cache_sha256": null,
+    "target_steps": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "initial_checkpoint": "corpus/experiments/campaign-stage1/reference/cnn-mlp-ref/seed0/step_08192/training.ckpt",
+    "initial_sha256": "62b8ee41db4df7343629070f58c6255ac7d4569e962c585289ebf869a86282df",
+    "initial_step": 8192,
+    "optimizer_initialized": "fresh AdamW for all parameters; restore state for extensions",
+    "velocity_stats": [
+      [
+        0.0037779936101287603,
+        0.028806714341044426
+      ],
+      [
+        0.8022591471672058,
+        0.969226062297821
+      ]
+    ],
+    "velocity_head_parameters": 33154,
+    "velocity_weight": 0.25,
+    "seconds": 253.73621843312867,
+    "steps_per_second": 16.142748659586754,
+    "peak_allocated_mib": 830.146484375,
+    "peak_reserved_mib": 872.0
+  },
+  "corpus/experiments/campaign-stages45/training/A1/seed0/step_08192/training.json": {
+    "variant": "A1",
+    "seed": 0,
+    "steps": 8192,
+    "start_step": 4096,
+    "schedule_steps": 32768,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "precision": "fp32 (TF32 disabled)",
+    "fit_episodes": [
+      0,
+      2998
+    ],
+    "host": "gpu1902",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "gpu_total_mib": 10835.3125,
+    "visible_devices": "5",
+    "microbatch_encoder": 0,
+    "parameters": 1486880,
+    "cache_sha256": null,
+    "target_steps": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "initial_checkpoint": "corpus/experiments/campaign-stage1/reference/cnn-mlp-ref/seed0/step_08192/training.ckpt",
+    "initial_sha256": "62b8ee41db4df7343629070f58c6255ac7d4569e962c585289ebf869a86282df",
+    "initial_step": 8192,
+    "optimizer_initialized": "fresh AdamW for all parameters; restore state for extensions",
+    "velocity_stats": [
+      [
+        0.0037779936101287603,
+        0.028806714341044426
+      ],
+      [
+        0.8022591471672058,
+        0.969226062297821
+      ]
+    ],
+    "velocity_head_parameters": 33154,
+    "velocity_weight": 0.25,
+    "seconds": 211.3630347251892,
+    "steps_per_second": 19.378979892702397,
+    "peak_allocated_mib": 830.146484375,
+    "peak_reserved_mib": 872.0
+  },
+  "corpus/experiments/campaign-stages45/training/A1/seed1/step_04096/training.json": {
+    "variant": "A1",
+    "seed": 1,
+    "steps": 4096,
+    "start_step": 0,
+    "schedule_steps": 32768,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "precision": "fp32 (TF32 disabled)",
+    "fit_episodes": [
+      0,
+      2998
+    ],
+    "host": "braves",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "gpu_total_mib": 7797.875,
+    "visible_devices": null,
+    "microbatch_encoder": 0,
+    "parameters": 1486880,
+    "cache_sha256": null,
+    "target_steps": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "initial_checkpoint": "corpus/experiments/campaign-stage1/reference/cnn-mlp-ref/seed0/step_08192/training.ckpt",
+    "initial_sha256": "62b8ee41db4df7343629070f58c6255ac7d4569e962c585289ebf869a86282df",
+    "initial_step": 8192,
+    "optimizer_initialized": "fresh AdamW for all parameters; restore state for extensions",
+    "velocity_stats": [
+      [
+        0.0037779936101287603,
+        0.028806714341044426
+      ],
+      [
+        0.8022591471672058,
+        0.969226062297821
+      ]
+    ],
+    "velocity_head_parameters": 33154,
+    "velocity_weight": 0.25,
+    "seconds": 164.58208847930655,
+    "steps_per_second": 24.887276846745102,
+    "peak_allocated_mib": 877.896484375,
+    "peak_reserved_mib": 912.0
+  },
+  "corpus/experiments/campaign-stages45/training/A2/seed0/step_04096/training.json": {
+    "variant": "A2",
+    "seed": 0,
+    "steps": 4096,
+    "start_step": 0,
+    "schedule_steps": 32768,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "precision": "fp32 (TF32 disabled)",
+    "fit_episodes": [
+      0,
+      2998
+    ],
+    "host": "gpu1904",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "gpu_total_mib": 10835.3125,
+    "visible_devices": "7",
+    "microbatch_encoder": 0,
+    "parameters": 1486880,
+    "cache_sha256": null,
+    "target_steps": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "initial_checkpoint": "corpus/experiments/campaign-stage1/reference/cnn-mlp-ref/seed0/step_08192/training.ckpt",
+    "initial_sha256": "62b8ee41db4df7343629070f58c6255ac7d4569e962c585289ebf869a86282df",
+    "initial_step": 8192,
+    "optimizer_initialized": "fresh AdamW for all parameters; restore state for extensions",
+    "velocity_stats": [
+      [
+        0.003270378801971674,
+        0.026971621438860893
+      ],
+      [
+        0.9120689034461975,
+        1.0720551013946533
+      ]
+    ],
+    "velocity_head_parameters": 33154,
+    "velocity_weight": 0.25,
+    "seconds": 189.1126653039828,
+    "steps_per_second": 21.65904643888352,
+    "peak_allocated_mib": 830.146484375,
+    "peak_reserved_mib": 872.0
+  },
+  "corpus/experiments/campaign-stages45/training/A3/seed0/step_04096/training.json": {
+    "variant": "A3",
+    "seed": 0,
+    "steps": 4096,
+    "start_step": 0,
+    "schedule_steps": 32768,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "precision": "fp32 (TF32 disabled)",
+    "fit_episodes": [
+      0,
+      2998
+    ],
+    "host": "gpu1901",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "gpu_total_mib": 10835.3125,
+    "visible_devices": "7",
+    "microbatch_encoder": 0,
+    "parameters": 1486880,
+    "cache_sha256": null,
+    "target_steps": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "initial_checkpoint": "corpus/experiments/campaign-stage1/reference/cnn-mlp-ref/seed0/step_08192/training.ckpt",
+    "initial_sha256": "62b8ee41db4df7343629070f58c6255ac7d4569e962c585289ebf869a86282df",
+    "initial_step": 8192,
+    "optimizer_initialized": "fresh AdamW for all parameters; restore state for extensions",
+    "velocity_stats": [
+      [
+        0.0037779936101287603,
+        0.028806714341044426
+      ],
+      [
+        0.8022591471672058,
+        0.969226062297821
+      ]
+    ],
+    "velocity_head_parameters": 33154,
+    "velocity_weight": 0.25,
+    "seconds": 199.00130792497657,
+    "steps_per_second": 20.58277929280842,
+    "peak_allocated_mib": 830.15185546875,
+    "peak_reserved_mib": 872.0
+  }
+}

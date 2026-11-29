@@ -1,0 +1,66 @@
+{
+  "episodes": 2999,
+  "rows": 195710,
+  "possible_rollout_starts": 120735,
+  "sha256": "b3c0ccf1392228c036b5051525bd0352ada5bc60c3dbeee28fbf0400b93c2267",
+  "shards": [
+    {
+      "checkpoint": "corpus/experiments/20261120-cnn-ablations/reference.onnx",
+      "sha256": "b3c0ccf1392228c036b5051525bd0352ada5bc60c3dbeee28fbf0400b93c2267",
+      "episode_range": [
+        0,
+        999
+      ],
+      "rows": 65100,
+      "dimension": 256,
+      "host": "gpu1901",
+      "device": "NVIDIA GeForce RTX 2080 Ti",
+      "verification_samples": 64,
+      "max_absolute_export_error": 3.933906555175781e-06,
+      "encoding_seconds": 25.33257111092098,
+      "rows_per_second": 2569.814161971704,
+      "total_seconds": 27.76732082501985,
+      "peak_allocated_mib": 79.8134765625,
+      "peak_reserved_mib": 84.0
+    },
+    {
+      "checkpoint": "corpus/experiments/20261120-cnn-ablations/reference.onnx",
+      "sha256": "b3c0ccf1392228c036b5051525bd0352ada5bc60c3dbeee28fbf0400b93c2267",
+      "episode_range": [
+        1000,
+        1999
+      ],
+      "rows": 66050,
+      "dimension": 256,
+      "host": "gpu1902",
+      "device": "NVIDIA GeForce RTX 2080 Ti",
+      "verification_samples": 64,
+      "max_absolute_export_error": 3.635883331298828e-06,
+      "encoding_seconds": 26.84034741204232,
+      "rows_per_second": 2460.8474318914996,
+      "total_seconds": 29.389676393009722,
+      "peak_allocated_mib": 79.8134765625,
+      "peak_reserved_mib": 84.0
+    },
+    {
+      "checkpoint": "corpus/experiments/20261120-cnn-ablations/reference.onnx",
+      "sha256": "b3c0ccf1392228c036b5051525bd0352ada5bc60c3dbeee28fbf0400b93c2267",
+      "episode_range": [
+        2000,
+        2998
+      ],
+      "rows": 64560,
+      "dimension": 256,
+      "host": "braves",
+      "device": "NVIDIA GeForce RTX 5060 Ti",
+      "verification_samples": 64,
+      "max_absolute_export_error": 6.198883056640625e-06,
+      "encoding_seconds": 6.091374252922833,
+      "rows_per_second": 10598.593571725145,
+      "total_seconds": 7.468036459758878,
+      "peak_allocated_mib": 103.6884765625,
+      "peak_reserved_mib": 124.0
+    }
+  ],
+  "max_absolute_export_error": 6.198883056640625e-06
+}

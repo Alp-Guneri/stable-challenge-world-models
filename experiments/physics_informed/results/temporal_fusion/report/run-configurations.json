@@ -1,0 +1,167 @@
+{
+  "corpus/experiments/campaign-stages23/training/E1/seed0/step_04096/training.json": {
+    "variant": "E1",
+    "seed": 0,
+    "steps": 4096,
+    "start_step": 0,
+    "schedule_steps": 32768,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "precision": "fp32 (TF32 disabled)",
+    "fit_episodes": [
+      0,
+      2998
+    ],
+    "host": "gpu1904",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "gpu_total_mib": 10835.3125,
+    "visible_devices": "7",
+    "microbatch_encoder": 0,
+    "parameters": 1365504,
+    "cache_sha256": null,
+    "target_steps": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "seconds": 307.6659589188639,
+    "steps_per_second": 13.313140050960842,
+    "peak_allocated_mib": 846.67529296875,
+    "peak_reserved_mib": 918.0
+  },
+  "corpus/experiments/campaign-stages23/training/E2/seed0/step_04096/training.json": {
+    "variant": "E2",
+    "seed": 0,
+    "steps": 4096,
+    "start_step": 0,
+    "schedule_steps": 32768,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "precision": "fp32 (TF32 disabled)",
+    "fit_episodes": [
+      0,
+      2998
+    ],
+    "host": "gpu2002",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "gpu_total_mib": 10835.3125,
+    "visible_devices": "7",
+    "microbatch_encoder": 0,
+    "parameters": 1365532,
+    "cache_sha256": null,
+    "target_steps": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "seconds": 213.57868321007118,
+    "steps_per_second": 19.177943877345037,
+    "peak_allocated_mib": 846.67724609375,
+    "peak_reserved_mib": 918.0
+  },
+  "corpus/experiments/campaign-stages23/training/E2/seed0/step_08192/training.json": {
+    "variant": "E2",
+    "seed": 0,
+    "steps": 8192,
+    "start_step": 4096,
+    "schedule_steps": 32768,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "precision": "fp32 (TF32 disabled)",
+    "fit_episodes": [
+      0,
+      2998
+    ],
+    "host": "gpu1904",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "gpu_total_mib": 10835.3125,
+    "visible_devices": "7",
+    "microbatch_encoder": 0,
+    "parameters": 1365532,
+    "cache_sha256": null,
+    "target_steps": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "seconds": 217.0145313278772,
+    "steps_per_second": 18.87431212526291,
+    "peak_allocated_mib": 846.67724609375,
+    "peak_reserved_mib": 918.0
+  },
+  "corpus/experiments/campaign-stages23/training/E3/seed0/step_04096/training.json": {
+    "variant": "E3",
+    "seed": 0,
+    "steps": 4096,
+    "start_step": 0,
+    "schedule_steps": 32768,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "precision": "fp32 (TF32 disabled)",
+    "fit_episodes": [
+      0,
+      2998
+    ],
+    "host": "braves",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "gpu_total_mib": 7797.875,
+    "visible_devices": null,
+    "microbatch_encoder": 0,
+    "parameters": 1211488,
+    "cache_sha256": null,
+    "target_steps": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "seconds": 349.96884053200483,
+    "steps_per_second": 11.703899106484648,
+    "peak_allocated_mib": 1875.8740234375,
+    "peak_reserved_mib": 1980.0
+  },
+  "corpus/experiments/campaign-stages23/training/E4/seed0/step_04096/training.json": {
+    "variant": "E4",
+    "seed": 0,
+    "steps": 4096,
+    "start_step": 0,
+    "schedule_steps": 32768,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "precision": "fp32 (TF32 disabled)",
+    "fit_episodes": [
+      0,
+      2998
+    ],
+    "host": "gpu1901",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "gpu_total_mib": 10835.3125,
+    "visible_devices": "7",
+    "microbatch_encoder": 0,
+    "parameters": 1211516,
+    "cache_sha256": null,
+    "target_steps": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "seconds": 369.5262558790855,
+    "steps_per_second": 11.084462700101808,
+    "peak_allocated_mib": 1829.4384765625,
+    "peak_reserved_mib": 1922.0
+  }
+}

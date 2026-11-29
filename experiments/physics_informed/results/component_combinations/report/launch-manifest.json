@@ -1,0 +1,96 @@
+{
+  "git_head": "b1db0cd7de3993d7b4bf7a708719c0a3bfca3d11",
+  "source_sha256": {
+    "experiments/campaign/run_final.sh": "5e38bccbdfd05db5119ca208f9dbd6f10b3ad5fbcea57e1e51843f5b0135cc5a",
+    "experiments/campaign/stage7_config.py": "3dcde1a4390d5bc8493d55a7cec69ddd14759b60295c3348bd92d364569e70fd",
+    "experiments/campaign/stage7_screen.py": "87caacffeedd9cd5f1196721751f198143efea7d66e2894476619ccd09e5e9f9",
+    "experiments/campaign/stage7_report.py": "e9268f3f6c48b501d065909070e2e8174305e5db87842447f54f149e2dbf497a",
+    "experiments/campaign/film_variants.py": "02dadcd757fa72b673963723cecf835a78de5987141cefc0b4127f9cc799c469",
+    "experiments/campaign/final_candidates.py": "b3a9fec1e9993318ee473443a8eefa152a0ed2fd0d5f17efe98832f05fc703ab",
+    "experiments/campaign/final_screen.py": "7c84f4fd9c95afcf59e27c30251f08f2b8f08fb7ccc6a35954163e9e979ee9a7",
+    "experiments/campaign/final_utilization.py": "0505e81a8163d52388e4df2f12b4523e0805295fb4bd41265d8cd0680744d19c",
+    "experiments/campaign/paired.py": "ff613415487cb97095c1cc438d5635a424a791b7255b40346a400b8551b240c2",
+    "experiments/campaign/evaluate_stage.py": "01f6c0c1420b8aa0b81bb1d09871bfe2af00146b0b9611f3d7290d78424143b8",
+    "experiments/ablations/models.py": "42334ecaffd4324c502e5fd83e3be0d1235272024d47ef9583712aa498e50e89",
+    "experiments/ablations/train.py": "42ae6ceba28dc56a4552e5143260ac336a148d205ecd2b639a58327b2dfa6d2a",
+    "example_train.py": "7fe23c2173ba7b413604024a86e252e7b140cf2ebdaa6400b20cf7b5600d801b"
+  },
+  "screen_job": "245956",
+  "screen_episodes": 167,
+  "checkpoints": [
+    4096,
+    8192,
+    16384,
+    24576
+  ],
+  "launches": {
+    "G1": {
+      "seed": 0,
+      "node": "gpu1902",
+      "allocation": "245508_3",
+      "command": "srun --jobid=245508_3 --exact --immediate=30 -N1 -n1 -c6 --mem=48G --gres=gpu:geforce_gtx_2080_ti:1 --output=corpus/experiments/campaign-stage7/logs/G1.log bash experiments/campaign/run_final.sh G1 6 0 corpus/experiments/campaign-stage7",
+      "training": "corpus/experiments/campaign-stage7/training/G1/cnn-mlp-ref_nce8x/seed0"
+    },
+    "G2": {
+      "seed": 1,
+      "node": "gpu2301",
+      "allocation": "245607",
+      "command": "srun --jobid=245607 --exact --immediate=30 -N1 -n1 -c8 --mem=48G --gres=gpu:nvidia_l40:1 --output=corpus/experiments/campaign-stage7/logs/G2.log bash experiments/campaign/run_final.sh G2 6 1 corpus/experiments/campaign-stage7",
+      "training": "corpus/experiments/campaign-stage7/training/G2/cnn-mlp-ref_nce8x/seed1"
+    },
+    "G3": {
+      "seed": 1,
+      "node": "gpu1904",
+      "allocation": "245609",
+      "command": "srun --jobid=245609 --exact --immediate=30 -N1 -n1 -c6 --mem=48G --gres=gpu:geforce_gtx_2080_ti:1 --output=corpus/experiments/campaign-stage7/logs/G3.log bash experiments/campaign/run_final.sh G3 6 1 corpus/experiments/campaign-stage7",
+      "training": "corpus/experiments/campaign-stage7/training/G3/cnn-mlp-ref_nce8x/seed1"
+    },
+    "G4": {
+      "seed": 1,
+      "node": "gpu1901",
+      "allocation": "245511",
+      "command": "srun --jobid=245511 --exact --immediate=30 -N1 -n1 -c6 --mem=48G --gres=gpu:geforce_gtx_2080_ti:1 --output=corpus/experiments/campaign-stage7/logs/G4.log bash experiments/campaign/run_final.sh G4 6 1 corpus/experiments/campaign-stage7",
+      "training": "corpus/experiments/campaign-stage7/training/G4/cnn-mlp-ref_nce8x/seed1"
+    },
+    "G5": {
+      "seed": 0,
+      "node": "gpu2002",
+      "allocation": "245611",
+      "command": "srun --jobid=245611 --exact --immediate=30 -N1 -n1 -c6 --mem=48G --gres=gpu:geforce_gtx_2080_ti:1 --output=corpus/experiments/campaign-stage7/logs/G5.log bash experiments/campaign/run_final.sh G5 6 0 corpus/experiments/campaign-stage7",
+      "training": "corpus/experiments/campaign-stage7/training/G5/cnn-mlp-ref_nce8x/seed0"
+    },
+    "G6": {
+      "seed": 0,
+      "node": "gpu2003",
+      "allocation": "245510",
+      "command": "srun --jobid=245510 --exact --immediate=30 -N1 -n1 -c6 --mem=48G --gres=gpu:geforce_gtx_2080_ti:1 --output=corpus/experiments/campaign-stage7/logs/G6.log bash experiments/campaign/run_final.sh G6 6 0 corpus/experiments/campaign-stage7",
+      "training": "corpus/experiments/campaign-stage7/training/G6/cnn-mlp-ref_nce8x/seed0"
+    },
+    "G7": {
+      "seed": 0,
+      "node": "braves",
+      "allocation": null,
+      "command": "CUDA_VISIBLE_DEVICES=0 bash experiments/campaign/run_final.sh G7 6 0 corpus/experiments/campaign-stage7 > corpus/experiments/campaign-stage7/logs/G7.log 2>&1",
+      "training": "corpus/experiments/campaign-stage7/training/G7/cnn-mlp-ref_nce8x/seed0"
+    }
+  },
+  "screen_command": ".venv/bin/python -u experiments/campaign/stage7_screen.py",
+  "report_command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python experiments/campaign/stage7_screen.py --report",
+  "telemetry_command": "python3 experiments/campaign/final_utilization.py --stage7 --seconds 122",
+  "training_split": {
+    "first_episode": 0,
+    "last_episode": 2998
+  },
+  "initialization_audit": {
+    "G2_exact_same_seed_state": "F5",
+    "G3_exact_same_seed_state": "F2",
+    "G1_initial_inference_state_at_seed_0": "F5",
+    "G5_G6_G7_initial_outputs_exactly_match": "F4",
+    "G5_G6_G7_prefix_causality_checked_after_nonzero_modulation": true,
+    "film_extra_predictor_parameters": {
+      "G5": 25152,
+      "G6": 4096,
+      "G7": 17280
+    }
+  }
+}

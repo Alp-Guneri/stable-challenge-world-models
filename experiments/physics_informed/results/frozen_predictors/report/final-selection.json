@@ -1,0 +1,16 @@
+{
+  "selection": {
+    "P": {
+      "variant": "P0",
+      "steps": 8192,
+      "green_displacement": 6.364545307105251
+    },
+    "E": {
+      "variant": "E0",
+      "steps": 8192,
+      "green_displacement": 6.388603564815214
+    }
+  },
+  "extensions": [],
+  "rule": "Mean green MLP displacement RMSE over five horizons, >=max(0.10px,2%) improvement and paired 95% CI below zero. Pooled retrieval and action ranking within 3 percentage points and red displacement within 5% of matched control."
+}

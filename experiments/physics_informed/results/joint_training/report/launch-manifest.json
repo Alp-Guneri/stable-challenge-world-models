@@ -1,0 +1,70 @@
+{
+  "recorded_local": "2026-11-28T17:30:43.103604-05:00",
+  "git_head": "b1db0cd7de3993d7b4bf7a708719c0a3bfca3d11",
+  "source_sha256": {
+    "experiments/ablations/models.py": "42334ecaffd4324c502e5fd83e3be0d1235272024d47ef9583712aa498e50e89",
+    "experiments/ablations/train.py": "ae4aa4cab0a15bb222270a1277d121b0aaaa871f554287f5b97cc06161f995ac",
+    "experiments/campaign/final_candidates.py": "578a3706ae2ae5573d3b0507468d7925b6f24156fdbf5b44ae82157df1153cff",
+    "experiments/campaign/run_final.sh": "f96b4c1d8dffef5bf5c8b6769154866ed597161a88bc93540e30bfe8968bd620",
+    "experiments/campaign/final_screen.py": "943c9aa1c27f99edc8247353224d343828a37bea43734814fdc04905da6ee7c5",
+    "experiments/campaign/checkpoints.py": "d1e6d55e1c2a199e1b936aa253f9484790f53e53870ab0f6f8ac6d5a84f02c17",
+    "experiments/campaign/evaluate_stage.py": "01f6c0c1420b8aa0b81bb1d09871bfe2af00146b0b9611f3d7290d78424143b8",
+    "experiments/campaign/final_utilization.py": "841c86717e1cd7f2fc325962577f549ae2a8171499ab567ab05ed414fa521163",
+    "experiments/campaign/variants.py": "7713c2ec7fdc947af74eb115e45ac2b130705e42b4c13f4b89c06df7ba68b4eb",
+    "experiments/campaign/warm_variants.py": "4a1ec88cd680dbb632200fb3424df0bf0ff1b6efdc3e4168bfec2ecf9d3e5668",
+    "example_train.py": "7fe23c2173ba7b413604024a86e252e7b140cf2ebdaa6400b20cf7b5600d801b"
+  },
+  "candidates": {
+    "F1": {
+      "node": "gpu1902",
+      "slurm_step": "245508_3.18",
+      "targets_per_window": 25,
+      "supervision": "Mean MSE and InfoNCE over all 25 single steps. VCReg uses current and five endpoints."
+    },
+    "F2": {
+      "node": "gpu1904",
+      "slurm_step": "245608_1.13",
+      "velocity": "0.25 times the mean of encoded and predicted signed five-step velocity MSE."
+    },
+    "F3": {
+      "node": "braves",
+      "pid": 1221798,
+      "velocity": "Same as F2",
+      "film": "D2"
+    },
+    "F4": {
+      "node": "gpu2301",
+      "slurm_step": "245607.8",
+      "pinned_cpus": [
+        6,
+        7
+      ],
+      "film": "D2"
+    },
+    "F5": {
+      "node": "gpu2301",
+      "slurm_step": "245607.9",
+      "pinned_cpus": [
+        8,
+        9
+      ],
+      "action_encoder": "P1"
+    }
+  },
+  "controls": {
+    "reference_s0": "245508_1.10",
+    "nce8_s1": "245508_2.18",
+    "ref_s1": "245611.9",
+    "nce8_s0": "245607.3"
+  },
+  "checkpoints": [
+    4096,
+    8192,
+    16384,
+    24576
+  ],
+  "milestone_watcher": 245811,
+  "evaluation_split": "Stage 1 screen, 167 episodes",
+  "velocity_target_source": "corpus/experiments/campaign-stages45/velocity-targets.npz",
+  "velocity_and_routing_audit": "corpus/experiments/campaign-stages45/data-audit.json"
+}

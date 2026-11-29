@@ -1,5 +1,5 @@
 {
-  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-motion-lewm/reference-s1.onnx": {
+  "corpus/experiments/20261120-motion-lewm/reference-s1.onnx": {
     "20": {
       "retrieval_top1": 0.6448948948948949,
       "retrieval_delta_interval_95": [
@@ -21,7 +21,7 @@
       "recorded_order_beats_reordered": 0.6951951951951952
     }
   },
-  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-motion-lewm/motion-s1.onnx": {
+  "corpus/experiments/20261120-motion-lewm/motion-s1.onnx": {
     "20": {
       "retrieval_top1": 0.6471471471471472,
       "retrieval_delta_interval_95": [

@@ -68,7 +68,7 @@
     },
     "blend": 1.0183041722945636
   },
-  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-motion-lewm/strong-motion.onnx": {
+  "corpus/experiments/20261120-motion-lewm/strong-motion.onnx": {
     "top1": 0.7294294294294295,
     "nmse": 0.07468509152531624,
     "encoder_only": 0.012912912912912914,
@@ -137,7 +137,7 @@
     },
     "blend": 1.009352200549412
   },
-  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-motion-lewm/../20261120-cnn-ablations/motion.onnx": {
+  "corpus/experiments/20261120-motion-lewm/../20261120-cnn-ablations/motion.onnx": {
     "top1": 0.7301801801801802,
     "nmse": 0.06726590506732463,
     "encoder_only": 0.01081081081081081,
@@ -206,7 +206,7 @@
     },
     "blend": 1.0193005345162778
   },
-  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-motion-lewm/motion-s1.onnx": {
+  "corpus/experiments/20261120-motion-lewm/motion-s1.onnx": {
     "top1": 0.7298798798798799,
     "nmse": 0.06422378867864609,
     "encoder_only": 0.011861861861861863,

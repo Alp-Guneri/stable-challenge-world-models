@@ -1,0 +1,6 @@
+{
+  "select": {},
+  "reference": "A0/D0",
+  "stage6": "Retain original architecture and objective",
+  "selection_rule": "Blend gain >=0.005, green displacement gain >=max(0.10px,2%) with 95% paired upper bound below zero, red displacement increase <=5% and action top-1 loss <=3pp. Require consistent direction on seed 1."
+}

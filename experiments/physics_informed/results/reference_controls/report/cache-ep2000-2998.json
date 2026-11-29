@@ -1,0 +1,19 @@
+{
+  "checkpoint": "corpus/experiments/20261120-cnn-ablations/reference.onnx",
+  "sha256": "b3c0ccf1392228c036b5051525bd0352ada5bc60c3dbeee28fbf0400b93c2267",
+  "episode_range": [
+    2000,
+    2998
+  ],
+  "rows": 64560,
+  "dimension": 256,
+  "host": "braves",
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "verification_samples": 64,
+  "max_absolute_export_error": 6.198883056640625e-06,
+  "encoding_seconds": 6.091374252922833,
+  "rows_per_second": 10598.593571725145,
+  "total_seconds": 7.468036459758878,
+  "peak_allocated_mib": 103.6884765625,
+  "peak_reserved_mib": 124.0
+}

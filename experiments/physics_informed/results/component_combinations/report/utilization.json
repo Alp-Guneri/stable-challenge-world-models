@@ -1,0 +1,339 @@
+{
+  "gpu1902": {
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "samples": 62,
+    "duration_s": 122.0,
+    "gpu_utilization_pct": {
+      "mean": 24.44,
+      "peak": 29
+    },
+    "gpu_vram_mib": {
+      "mean": 1094,
+      "peak": 1094
+    },
+    "capacity_mib": 11264,
+    "training_cpu_cores_active": 1.01,
+    "training_cpu_cores_available": 6,
+    "training_cpu_utilization_pct": 16.83,
+    "monitor_cpu_utilization_pct": {
+      "busy": 50.63,
+      "iowait": 1.1
+    },
+    "aggregate_updates_per_s": 6.331,
+    "processes": {
+      "G1": {
+        "start_update": 645,
+        "last_update": 1423,
+        "updates_per_s": 6.331,
+        "progress_span_s": 122.88,
+        "seconds_left": 3657,
+        "estimated_end_local": "2026-11-28T20:49:30.089163-05:00",
+        "cpu_cores_active": 1.01,
+        "worker_cpu_cores_active": 0.31,
+        "cpu_affinity": [
+          4,
+          5,
+          6,
+          8,
+          9,
+          10
+        ],
+        "gpu_vram_mib": {
+          "mean": 1090,
+          "peak": 1090
+        },
+        "between_batches_pct": 43.79
+      }
+    }
+  },
+  "gpu2301": {
+    "gpu": "NVIDIA L40",
+    "samples": 62,
+    "duration_s": 122.0,
+    "gpu_utilization_pct": {
+      "mean": 14.95,
+      "peak": 19
+    },
+    "gpu_vram_mib": {
+      "mean": 1417,
+      "peak": 1417
+    },
+    "capacity_mib": 46068,
+    "training_cpu_cores_active": 0.82,
+    "training_cpu_cores_available": 8,
+    "training_cpu_utilization_pct": 10.25,
+    "monitor_cpu_utilization_pct": {
+      "busy": 6.41,
+      "iowait": 0.07
+    },
+    "aggregate_updates_per_s": 8.662,
+    "processes": {
+      "G2": {
+        "start_update": 1022,
+        "last_update": 2075,
+        "updates_per_s": 8.662,
+        "progress_span_s": 121.56,
+        "seconds_left": 2598,
+        "estimated_end_local": "2026-11-28T20:31:50.671486-05:00",
+        "cpu_cores_active": 0.82,
+        "worker_cpu_cores_active": 0.22,
+        "cpu_affinity": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "gpu_vram_mib": {
+          "mean": 1408,
+          "peak": 1408
+        },
+        "between_batches_pct": 51.16
+      }
+    }
+  },
+  "gpu1904": {
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "samples": 62,
+    "duration_s": 122.0,
+    "gpu_utilization_pct": {
+      "mean": 25.74,
+      "peak": 29
+    },
+    "gpu_vram_mib": {
+      "mean": 1090,
+      "peak": 1090
+    },
+    "capacity_mib": 11264,
+    "training_cpu_cores_active": 1.02,
+    "training_cpu_cores_available": 6,
+    "training_cpu_utilization_pct": 17.0,
+    "monitor_cpu_utilization_pct": {
+      "busy": 56.39,
+      "iowait": 1.54
+    },
+    "aggregate_updates_per_s": 6.863,
+    "processes": {
+      "G3": {
+        "start_update": 636,
+        "last_update": 1461,
+        "updates_per_s": 6.863,
+        "progress_span_s": 120.22,
+        "seconds_left": 3368,
+        "estimated_end_local": "2026-11-28T20:44:41.444945-05:00",
+        "cpu_cores_active": 1.02,
+        "worker_cpu_cores_active": 0.32,
+        "cpu_affinity": [
+          4,
+          5,
+          6,
+          8,
+          9,
+          10
+        ],
+        "gpu_vram_mib": {
+          "mean": 1086,
+          "peak": 1086
+        },
+        "between_batches_pct": 42.54
+      }
+    }
+  },
+  "gpu1901": {
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "samples": 62,
+    "duration_s": 122.0,
+    "gpu_utilization_pct": {
+      "mean": 24.31,
+      "peak": 27
+    },
+    "gpu_vram_mib": {
+      "mean": 1094,
+      "peak": 1094
+    },
+    "capacity_mib": 11264,
+    "training_cpu_cores_active": 1.07,
+    "training_cpu_cores_available": 6,
+    "training_cpu_utilization_pct": 17.83,
+    "monitor_cpu_utilization_pct": {
+      "busy": 29.08,
+      "iowait": 0.36
+    },
+    "aggregate_updates_per_s": 6.205,
+    "processes": {
+      "G4": {
+        "start_update": 636,
+        "last_update": 1400,
+        "updates_per_s": 6.205,
+        "progress_span_s": 123.13,
+        "seconds_left": 3735,
+        "estimated_end_local": "2026-11-28T20:50:48.170048-05:00",
+        "cpu_cores_active": 1.07,
+        "worker_cpu_cores_active": 0.31,
+        "cpu_affinity": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "gpu_vram_mib": {
+          "mean": 1090,
+          "peak": 1090
+        },
+        "between_batches_pct": 39.74
+      }
+    }
+  },
+  "gpu2002": {
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "samples": 62,
+    "duration_s": 122.08,
+    "gpu_utilization_pct": {
+      "mean": 23.4,
+      "peak": 27
+    },
+    "gpu_vram_mib": {
+      "mean": 1090,
+      "peak": 1090
+    },
+    "capacity_mib": 11264,
+    "training_cpu_cores_active": 1.05,
+    "training_cpu_cores_available": 6,
+    "training_cpu_utilization_pct": 17.5,
+    "monitor_cpu_utilization_pct": {
+      "busy": 40.87,
+      "iowait": 0.45
+    },
+    "aggregate_updates_per_s": 6.16,
+    "processes": {
+      "G5": {
+        "start_update": 270,
+        "last_update": 1010,
+        "updates_per_s": 6.16,
+        "progress_span_s": 120.14,
+        "seconds_left": 3826,
+        "estimated_end_local": "2026-11-28T20:52:19.035629-05:00",
+        "cpu_cores_active": 1.05,
+        "worker_cpu_cores_active": 0.31,
+        "cpu_affinity": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "gpu_vram_mib": {
+          "mean": 1086,
+          "peak": 1086
+        },
+        "between_batches_pct": 40.58
+      }
+    }
+  },
+  "gpu2003": {
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "samples": 62,
+    "duration_s": 122.0,
+    "gpu_utilization_pct": {
+      "mean": 23.5,
+      "peak": 27
+    },
+    "gpu_vram_mib": {
+      "mean": 1094,
+      "peak": 1094
+    },
+    "capacity_mib": 11264,
+    "training_cpu_cores_active": 1.04,
+    "training_cpu_cores_available": 6,
+    "training_cpu_utilization_pct": 17.33,
+    "monitor_cpu_utilization_pct": {
+      "busy": 40.91,
+      "iowait": 0.52
+    },
+    "aggregate_updates_per_s": 6.112,
+    "processes": {
+      "G6": {
+        "start_update": 333,
+        "last_update": 1070,
+        "updates_per_s": 6.112,
+        "progress_span_s": 120.58,
+        "seconds_left": 3846,
+        "estimated_end_local": "2026-11-28T20:52:39.055989-05:00",
+        "cpu_cores_active": 1.04,
+        "worker_cpu_cores_active": 0.31,
+        "cpu_affinity": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "gpu_vram_mib": {
+          "mean": 1090,
+          "peak": 1090
+        },
+        "between_batches_pct": 41.72
+      }
+    }
+  },
+  "braves": {
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "samples": 62,
+    "duration_s": 122.0,
+    "gpu_utilization_pct": {
+      "mean": 34.61,
+      "peak": 47
+    },
+    "gpu_vram_mib": {
+      "mean": 1176,
+      "peak": 1176
+    },
+    "capacity_mib": 8151,
+    "training_cpu_cores_active": 0.86,
+    "training_cpu_cores_available": 12,
+    "training_cpu_utilization_pct": 7.17,
+    "monitor_cpu_utilization_pct": {
+      "busy": 31.65,
+      "iowait": 0.49
+    },
+    "aggregate_updates_per_s": 10.74,
+    "processes": {
+      "G7": {
+        "start_update": 846,
+        "last_update": 2155,
+        "updates_per_s": 10.74,
+        "progress_span_s": 121.89,
+        "seconds_left": 2088,
+        "estimated_end_local": "2026-11-28T20:23:20.833925-05:00",
+        "cpu_cores_active": 0.86,
+        "worker_cpu_cores_active": 0.23,
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "gpu_vram_mib": {
+          "mean": 1144,
+          "peak": 1144
+        },
+        "between_batches_pct": 47.84
+      }
+    }
+  }
+}

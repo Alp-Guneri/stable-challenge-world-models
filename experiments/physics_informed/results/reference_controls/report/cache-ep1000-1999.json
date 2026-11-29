@@ -1,0 +1,19 @@
+{
+  "checkpoint": "corpus/experiments/20261120-cnn-ablations/reference.onnx",
+  "sha256": "b3c0ccf1392228c036b5051525bd0352ada5bc60c3dbeee28fbf0400b93c2267",
+  "episode_range": [
+    1000,
+    1999
+  ],
+  "rows": 66050,
+  "dimension": 256,
+  "host": "gpu1902",
+  "device": "NVIDIA GeForce RTX 2080 Ti",
+  "verification_samples": 64,
+  "max_absolute_export_error": 3.635883331298828e-06,
+  "encoding_seconds": 26.84034741204232,
+  "rows_per_second": 2460.8474318914996,
+  "total_seconds": 29.389676393009722,
+  "peak_allocated_mib": 79.8134765625,
+  "peak_reserved_mib": 84.0
+}

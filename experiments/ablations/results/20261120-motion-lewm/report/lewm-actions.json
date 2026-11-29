@@ -1,5 +1,5 @@
 {
-  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-motion-lewm/lewm-b128.onnx": {
+  "corpus/experiments/20261120-motion-lewm/lewm-b128.onnx": {
     "20": {
       "retrieval_top1": 0.13513513513513514,
       "retrieval_delta_interval_95": [
@@ -21,7 +21,7 @@
       "recorded_order_beats_reordered": 0.5180180180180181
     }
   },
-  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-motion-lewm/lewm-b256.onnx": {
+  "corpus/experiments/20261120-motion-lewm/lewm-b256.onnx": {
     "20": {
       "retrieval_top1": 0.09234234234234234,
       "retrieval_delta_interval_95": [
@@ -43,7 +43,7 @@
       "recorded_order_beats_reordered": 0.5180180180180181
     }
   },
-  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-motion-lewm/lewm-b512.onnx": {
+  "corpus/experiments/20261120-motion-lewm/lewm-b512.onnx": {
     "20": {
       "retrieval_top1": 0.02027027027027027,
       "retrieval_delta_interval_95": [

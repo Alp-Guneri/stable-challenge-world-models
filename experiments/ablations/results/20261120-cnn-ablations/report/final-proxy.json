@@ -1,5 +1,5 @@
 {
-  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-cnn-ablations/reference.onnx": {
+  "corpus/experiments/20261120-cnn-ablations/reference.onnx": {
     "top1": 0.7183183183183183,
     "nmse": 0.06523981466889381,
     "encoder_only": 0.011711711711711714,
@@ -68,7 +68,7 @@
     },
     "blend": 1.0122608482970543
   },
-  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-cnn-ablations/actions.onnx": {
+  "corpus/experiments/20261120-cnn-ablations/actions.onnx": {
     "top1": 0.7235735735735735,
     "nmse": 0.062107641249895096,
     "encoder_only": 0.01006006006006006,
@@ -137,7 +137,7 @@
     },
     "blend": 1.011174860373887
   },
-  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-cnn-ablations/motion.onnx": {
+  "corpus/experiments/20261120-cnn-ablations/motion.onnx": {
     "top1": 0.7301801801801802,
     "nmse": 0.06726590506732463,
     "encoder_only": 0.01081081081081081,

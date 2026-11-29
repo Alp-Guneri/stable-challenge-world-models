@@ -1,5 +1,5 @@
 {
-  "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/20261120-cnn-ablations/combined.onnx": {
+  "corpus/experiments/20261120-cnn-ablations/combined.onnx": {
     "top1": 0.7316816816816818,
     "nmse": 0.05961378626525402,
     "encoder_only": 0.011411411411411412,

@@ -1,0 +1,79 @@
+{
+  "fit_episode_range": [
+    0,
+    2998
+  ],
+  "velocity_labels": 195710,
+  "velocity_normalization": {
+    "mean": [
+      [
+        0.0037779936101287603,
+        0.028806714341044426
+      ],
+      [
+        0.8022591471672058,
+        0.969226062297821
+      ]
+    ],
+    "one": [
+      [
+        0.003270378801971674,
+        0.026971621438860893
+      ],
+      [
+        0.9120689034461975,
+        1.0720551013946533
+      ]
+    ]
+  },
+  "normalization_rows": [
+    "mean_xy",
+    "standard_deviation_xy"
+  ],
+  "routing": {
+    "development": {
+      "windows": 195710,
+      "accuracy": 1.0,
+      "confusion_rows_true_cols_pred_red_green": [
+        [
+          59360,
+          0
+        ],
+        [
+          0,
+          136350
+        ]
+      ],
+      "red_chroma_votes_min_max": [
+        0,
+        1
+      ],
+      "green_chroma_votes_min_max": [
+        64,
+        64
+      ]
+    },
+    "screen": {
+      "windows": 668,
+      "accuracy": 1.0,
+      "confusion_rows_true_cols_pred_red_green": [
+        [
+          296,
+          0
+        ],
+        [
+          0,
+          372
+        ]
+      ],
+      "red_chroma_votes_min_max": [
+        0,
+        1
+      ],
+      "green_chroma_votes_min_max": [
+        64,
+        64
+      ]
+    }
+  }
+}
