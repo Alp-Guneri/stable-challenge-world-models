@@ -1,0 +1,29 @@
+{
+  "base": "Y7",
+  "seed": 0,
+  "optimizer_updates": 24576,
+  "batch_size": 128,
+  "precision": "32-true",
+  "disable_tf32": true,
+  "training_episodes": [0, 2998],
+  "held_out_episodes": {"screen": 167, "confirm": 166},
+  "schedule": {"type": "cosine", "updates": 24576},
+  "milestones": [4096, 8192, 16384, 24576],
+  "recovery_interval": 2048,
+  "loss": {
+    "mse": 25,
+    "infonce": 8,
+    "temperature": 0.1,
+    "local_spatial_mse": 7.1619625717800846,
+    "spatial_motion": 0.25,
+    "embedding_motion": 0.25,
+    "motion_target_weights": [1, 1, 1],
+    "huber_delta": 1
+  },
+  "variants": {
+    "Z1": {"state": [32, 8, 8], "causal_prefix_correction": 256, "feeds_back": false},
+    "Z2": {"static": [16, 8, 8], "dynamic": [16, 8, 8], "copy_static": true},
+    "Z3": {"state": [32, 8, 8], "backward_bilinear_warp": true, "max_cells_per_axis": 4, "align_corners": false, "padding": "border"},
+    "Z4": {"state": [32, 16, 16], "motion_target_resolution": [8, 8], "motion_prediction_pool": [2, 2]}
+  }
+}

@@ -14,18 +14,22 @@ loss has no optimizer settings of its own.
 from __future__ import annotations
 
 import argparse
+import fcntl
 import itertools
 import json
 import os
 import platform
+import random
 import shutil
 import socket
 import subprocess
 import sys
 import time
+from contextlib import nullcontext
 from functools import partial
 from pathlib import Path
 
+import numpy as np
 import lightning as pl
 import torch
 from lightning.pytorch.loggers import CSVLogger
@@ -43,6 +47,7 @@ import lewm  # noqa: E402
 from train_lewm import action_stats  # noqa: E402
 
 RESULTS = HERE / "results"
+TRANSITION = tuple(f"T{i}" for i in range(1, 7))
 
 
 def combo_name(encoder, predictor, loss):
@@ -55,12 +60,12 @@ def scheduler(kind, steps):
     return {"type": "LinearWarmupCosineAnnealingLR", "warmup_steps": max(1, steps // 20), "max_steps": steps}
 
 
-def optim_config(encoder, predictor, steps):
+def optim_config(encoder, predictor, steps, restart_lr=None):
     cfg = {}
     for group, kind in (("encoder", encoder), ("predictor", predictor)):
         o = models.OPTIM[kind]
         cfg[group] = {"modules": rf"backbone\.{group}$",
-                      "optimizer": {"type": "AdamW", "lr": o["lr"], "weight_decay": o["weight_decay"]},
+                      "optimizer": {"type": "AdamW", "lr": restart_lr if restart_lr is not None else o["lr"], "weight_decay": o["weight_decay"]},
                       "scheduler": scheduler(o["schedule"], steps), "interval": "step", "frequency": 1}
     return cfg
 
@@ -98,12 +103,32 @@ class Diagnostics(pl.Callback):
 class Milestones(pl.Callback):
     """Publish full training checkpoints for independent CPU export and evaluation."""
 
-    def __init__(self, directory, steps, start_step=0):
+    def __init__(self, directory, steps, start_step=0, recovery_interval=None):
         self.directory = directory
         self.steps = set(steps)
         self.start = time.monotonic()
         self.start_step = start_step
+        self.recovery_interval = recovery_interval
         self.saved = set()
+
+    def on_save_checkpoint(self, trainer, module, checkpoint):
+        checkpoint["campaign_rng"] = {
+            "python": random.getstate(), "numpy": np.random.get_state(),
+            "torch": torch.get_rng_state(),
+            "cuda": torch.cuda.get_rng_state_all() if torch.cuda.is_available() else [],
+        }
+
+    def on_load_checkpoint(self, trainer, module, checkpoint):
+        self.resume_rng = checkpoint.get("campaign_rng")
+
+    def on_train_start(self, trainer, module):
+        state = getattr(self, "resume_rng", None)
+        if state is not None:
+            random.setstate(state["python"])
+            np.random.set_state(state["numpy"])
+            torch.set_rng_state(state["torch"].cpu())
+            if state["cuda"]:
+                torch.cuda.set_rng_state_all([value.cpu() for value in state["cuda"]])
 
     def on_train_batch_end(self, trainer, module, outputs, batch, batch_idx):
         step = trainer.global_step
@@ -116,6 +141,12 @@ class Milestones(pl.Callback):
                     "peak_reserved_mib": torch.cuda.max_memory_reserved() / 2**20}
             with (self.directory / "throughput.jsonl").open("a") as file:
                 file.write(json.dumps(info) + "\n")
+        if (self.recovery_interval and step > self.start_step
+                and step % self.recovery_interval == 0 and step not in self.steps):
+            target = self.directory / "recovery.ckpt"
+            temporary = target.with_suffix(".partial")
+            trainer.save_checkpoint(temporary, weights_only=False)
+            os.replace(temporary, target)
         if step not in self.steps or step in self.saved:
             return
         target = self.directory / f"step_{step:05d}"
@@ -195,16 +226,26 @@ def train_seed(args, seed, run_dir, corpus, train_eps):
     forward_fn = ablation_forward
     if args.candidate:
         sys.path.insert(0, str(ROOT / "experiments/physics_informed"))
-        from final_candidates import CandidateModel, CandidateWindows, training_forward
-        model = CandidateModel(args.candidate)
+        from final_candidates import CandidateWindows, build_candidate, training_forward
+        model = build_candidate(args.candidate)
         data = CandidateWindows(corpus, train_eps, args.candidate)
         forward_fn = training_forward
-        (run_dir / "candidate-config.json").write_text(json.dumps(
-            {"candidate": args.candidate, "seed": seed, "steps": args.steps, "loss": models.LOSS_PRESETS[args.loss],
-             "nominal_schedule_steps": args.steps, "optimizer": models.REF_OPTIM,
-             "batch_size": args.batch_size, "precision": args.precision, "tf32_disabled": args.disable_tf32,
-             "train_episodes": [int(train_eps[0]), int(train_eps[-1])], "host": socket.gethostname(),
-             "dataloader_workers": args.workers, "pid": os.getpid()}, indent=2) + "\n")
+        candidate_config = {"candidate": args.candidate, "seed": seed, "steps": args.steps,
+                            "loss": models.LOSS_PRESETS[args.loss], "nominal_schedule_steps": args.steps,
+                            "optimizer": models.REF_OPTIM, "batch_size": args.batch_size,
+                            "precision": args.precision, "tf32_disabled": args.disable_tf32,
+                            "train_episodes": [int(train_eps[0]), int(train_eps[-1])], "host": socket.gethostname(),
+                            "dataloader_workers": args.workers, "pid": os.getpid()}
+        filename = "candidate-config.json"
+        if args.candidate in TRANSITION:
+            from transition_models import SETTINGS, weights
+            candidate_config.update(transition=SETTINGS["models"][args.candidate],
+                component_weights=dict(zip("pver",weights(args.candidate))), teacher_seed=SETTINGS["teacher_seed"],
+                teacher_probability=SETTINGS["teacher_probability"], mixed_weight=SETTINGS["mixed_weight"])
+            if args.resume_checkpoint:
+                filename = f"candidate-resume-{int(time.time())}.json"
+                candidate_config["resume_checkpoint"] = str(args.resume_checkpoint)
+        (run_dir / filename).write_text(json.dumps(candidate_config,indent=2)+"\n")
     else:
         model = models.WorldModel(args.encoder, args.predictor)
         data = example_train.Windows(corpus, train_eps)
@@ -220,7 +261,9 @@ def train_seed(args, seed, run_dir, corpus, train_eps):
                         vcreg=spt.losses.utils.VCRegLoss(std_coeff=25, cov_coeff=1),
                         sigreg=lewm.SIGReg(),
                         forward=partial(forward_fn, loss_name=args.loss),
-                        optim=optim_config(args.encoder, args.predictor, args.steps))
+                        optim=optim_config(args.encoder, args.predictor,
+                                           args.continuation_schedule_steps or args.steps,
+                                           args.continuation_lr))
     # Per-network gradient clipping (stable-pretraining reads these before falling back to the Trainer's value).
     # Note LeWM clips the norm of all its gradients together; here each network's gradients are clipped separately.
     for group, kind in (("encoder", args.encoder), ("predictor", args.predictor)):
@@ -234,8 +277,11 @@ def train_seed(args, seed, run_dir, corpus, train_eps):
         resume_step = checkpoint["global_step"]
         if not 0 < resume_step < args.steps:
             raise ValueError("resume checkpoint must be within the training budget")
+        if args.continuation_schedule_steps and args.continuation_schedule_steps != args.steps - resume_step:
+            raise ValueError("continuation schedule must span exactly the remaining updates")
         if len(checkpoint["optimizer_states"]) != 2 or any(
-            scheduler_state.get("T_max") != args.steps for scheduler_state in checkpoint["lr_schedulers"]
+            scheduler_state.get("T_max") != (args.continuation_schedule_steps or args.steps)
+            for scheduler_state in checkpoint["lr_schedulers"]
         ):
             raise ValueError("resume checkpoint does not match the reference optimizer and cosine schedule")
         del checkpoint
@@ -249,12 +295,17 @@ def train_seed(args, seed, run_dir, corpus, train_eps):
     # dir; point that into this run's folder so nothing lands in ~/.cache.
     step_id = os.environ.get("SLURM_STEP_ID", "local")
     spt.set(cache_dir=str(run_dir / (f"spt_resume_{resume_step:05d}_{step_id}" if resume_step else "spt")))
-    logger = CSVLogger(save_dir=str(run_dir), name="", version="logs", flush_logs_every_n_steps=500)
+    log_version = f"logs_resume_{resume_step:05d}_{step_id}" if resume_step and (args.candidate in TRANSITION or args.recovery_interval) else "logs"
+    logger = CSVLogger(save_dir=str(run_dir), name="", version=log_version, flush_logs_every_n_steps=500)
     callbacks = [Diagnostics(args.steps)]
     if args.candidate:
         callbacks.append(OnlineThroughput(run_dir))
     if args.milestones:
-        callbacks.append(Milestones(run_dir, args.milestones, resume_step))
+        recovery_interval = args.recovery_interval
+        if recovery_interval is None and args.candidate in TRANSITION:
+            from transition_models import SETTINGS
+            recovery_interval = SETTINGS["recovery_interval"]
+        callbacks.append(Milestones(run_dir, args.milestones, resume_step, recovery_interval))
     trainer = pl.Trainer(max_steps=args.steps, precision=precision, logger=logger, enable_checkpointing=False,
                          log_every_n_steps=args.log_every, enable_progress_bar=False,
                          callbacks=callbacks)
@@ -275,6 +326,8 @@ def train_seed(args, seed, run_dir, corpus, train_eps):
         "seed": seed, "steps": args.steps, "batch_size": args.batch_size, "val_frac": args.val_frac,
         "resume_step": resume_step,
         "resume_checkpoint": str(args.resume_checkpoint) if resume_step else None,
+        "continuation_lr": args.continuation_lr,
+        "continuation_schedule_steps": args.continuation_schedule_steps,
         "train_episodes": len(train_eps), "precision": precision, "loss_weights": models.LOSS_PRESETS[args.loss],
         "disable_tf32": args.disable_tf32,
         "encoder_config": models.encoder_config(args.encoder),
@@ -312,8 +365,13 @@ def main():
     p.add_argument("--first-seed", type=int, default=0)
     p.add_argument("--steps", type=int, default=32768)
     p.add_argument("--milestones", type=int, nargs="+", default=[], help="steps at which to retain full training checkpoints")
+    p.add_argument("--recovery-interval", type=int, default=None)
     p.add_argument("--resume-checkpoint", type=lambda p: Path(p).resolve(),
                    help="restore a same-schedule reference run and continue its deterministic sampled window stream")
+    p.add_argument("--continuation-lr", type=float, default=None,
+                   help="initial learning rate for a restarted continuation schedule")
+    p.add_argument("--continuation-schedule-steps", type=int, default=None,
+                   help="cosine duration after a continuation checkpoint")
     p.add_argument("--batch-size", type=int, default=128)
     p.add_argument("--val-frac", type=float, default=0.1, help="held-out episodes, as proxy_eval.py")
     p.add_argument("--workers", type=int, default=6)
@@ -321,7 +379,8 @@ def main():
                    help="float32 by default, the same on every GPU (ref_long and lewm_long used bf16-mixed)")
     p.add_argument("--disable-tf32", action="store_true",
                    help="use IEEE float32 kernels on GPUs that support TF32")
-    p.add_argument("--candidate", choices=("F1","F2","F3","F4","F5","G1","G2","G3","G4","G5","G6","G7"))
+    p.add_argument("--candidate", choices=("F1","F2","F3","F4","F5","G1","G2","G3","G4","G5","G6","G7",
+                                           "H1","H2","H3","H4","H5","S1","S2","S3","T1","T2","T3","T4","T5","T6",*(f"{prefix}{i}" for prefix in ("X", "Y") for i in range(1,9)), "Z1", "Z2", "Z3", "Z4", "W1"))
     p.add_argument("--log-every", type=int, default=1, help="log the training metrics every N steps")
     p.add_argument("--corpus", type=Path, default=ROOT / "corpus")
     p.add_argument("--name", default="default", help="results go to <results-root>/<name>/")
@@ -329,13 +388,21 @@ def main():
                    help="default experiments/ablations/results (experiments/predictor_history uses its own)")
     p.add_argument("--skip-eval", action="store_true", help="skip test_submission / proxy_eval / action_diagnostic")
     args = p.parse_args()
-    if args.candidate and ((args.encoder,args.predictor,args.loss)!=("cnn","mlp","ref_nce8x") or args.resume_checkpoint):
+    campaign = args.candidate in ("H1","H2","H3","H4","H5","S1","S2","S3","T1","T2","T3","T4","T5","T6")
+    candidate_loss = "ref_nce16x" if args.candidate == "H4" else "ref_nce8x"
+    if args.candidate and ((args.encoder,args.predictor,args.loss)!=("cnn","mlp",candidate_loss) or
+                           (args.resume_checkpoint and not (args.continuation_schedule_steps or campaign or args.recovery_interval))):
         p.error("final candidates use a scratch reference CNN with the ref_nce8x objective")
     if args.disable_tf32:
         torch.backends.cuda.matmul.allow_tf32 = False
         torch.backends.cudnn.allow_tf32 = False
-    if args.resume_checkpoint and ((args.encoder, args.predictor, args.loss) != ("cnn", "mlp", "ref") or args.seeds != 1):
+    if args.resume_checkpoint and (args.seeds != 1 or
+                                   (not args.candidate and (args.encoder, args.predictor, args.loss) != ("cnn", "mlp", "ref"))):
         p.error("--resume-checkpoint supports a single reference CNN run")
+    if (args.continuation_schedule_steps is None) != (args.continuation_lr is None):
+        p.error("continuation learning rate and schedule steps must be specified together")
+    if args.continuation_schedule_steps and not args.resume_checkpoint:
+        p.error("continuation requires a checkpoint")
     if any(not 1 <= step <= args.steps for step in args.milestones):
         p.error("milestones must fall within the training budget")
 
@@ -348,10 +415,16 @@ def main():
             print(f"[{combo_dir.name} seed {seed}] already done, skipping", file=sys.stderr)
             continue
         run_dir.mkdir(parents=True, exist_ok=True)
-        config = train_seed(args, seed, run_dir, corpus, train_eps)
-        codes = {} if args.skip_eval else evaluate_seed(args, run_dir)
-        (run_dir / "done.json").write_text(json.dumps({"eval_exit_codes": codes,
-                                                       "train_seconds": config["train_seconds"]}) + "\n")
+        context = (run_dir/"training.lock").open("a") if args.candidate in TRANSITION or args.recovery_interval else nullcontext()
+        with context as lock:
+            if lock is not None:
+                fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+                if (run_dir/"done.json").exists():
+                    continue
+            config = train_seed(args, seed, run_dir, corpus, train_eps)
+            codes = {} if args.skip_eval else evaluate_seed(args, run_dir)
+            (run_dir / "done.json").write_text(json.dumps({"eval_exit_codes": codes,
+                                                           "train_seconds": config["train_seconds"]}) + "\n")
 
     import report  # noqa: E402  (after training: matplotlib is not needed before)
     report.combo_report(combo_dir)

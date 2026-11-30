@@ -1,0 +1,26 @@
+{
+  "training": {
+    "seed": 0,
+    "batch_size": 128,
+    "precision": "32-true",
+    "disable_tf32": true,
+    "training_episode_range_inclusive": [0, 2998],
+    "val_frac": 0.1,
+    "optimizer_preset": {"encoder": "cnn", "predictor": "mlp"},
+    "loss_preset": "ref_nce8x",
+    "recovery_interval": 2048,
+    "prediction_horizons": [5, 10, 15, 20, 25],
+    "short_milestones": [4096, 8192, 16384, 24576],
+    "extended_milestones": [4096, 8192, 16384, 24576, 32768, 49152, 65536, 81920, 100000]
+  },
+  "models": {
+    "Y1": {"candidate": "X4", "base": "X4", "updates": 100000, "hard_k": 16, "hard_weight": 4},
+    "Y2": {"candidate": "Y2", "base": "X3", "updates": 24576, "hard_k": 16, "hard_weight": 4},
+    "Y3": {"candidate": "Y3", "base": "X4", "updates": 24576, "hard_k": 16, "hard_weight": 4, "corruption": "X8", "corruption_weight": 0.5},
+    "Y4": {"candidate": "Y4", "base": "X4", "updates": 24576, "hard_k": 16, "hard_weight": 8},
+    "Y5": {"candidate": "Y5", "base": "X4", "updates": 24576, "hard_k": 32, "hard_weight": 4},
+    "Y6": {"candidate": "Y6", "base": "X4", "updates": 24576, "hard_k": 32, "hard_weight": 8},
+    "Y7": {"candidate": "Y7", "base": "X3", "updates": 24576, "spatial_motion_weight": 0.25, "embedding_motion_weight": 0.25, "huber_delta": 1},
+    "Y8": {"candidate": "Y8", "base": "X4", "updates": 24576, "hard_k": 16, "hard_weight": 4, "correction": "X6"}
+  }
+}

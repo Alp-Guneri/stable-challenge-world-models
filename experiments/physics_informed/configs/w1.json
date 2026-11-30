@@ -1,0 +1,61 @@
+{
+  "model": "W1",
+  "encoder": "reference stacked-frame CNN",
+  "input_frames": [-10, -5, 0],
+  "latent_dimension": 256,
+  "action_history": {
+    "length": 5,
+    "channels": ["action_x", "action_y", "validity"],
+    "convolutions": [[3, 32, 3, 1], [32, 32, 3, 1]],
+    "activation": "GELU",
+    "projection": [160, 512],
+    "projection_initialization": "zero",
+    "padding": "invalid actions are zero and validity is zero"
+  },
+  "predictor": {
+    "layers": [258, 512, 512, 256],
+    "activation": "GELU",
+    "shared_single_steps": 25,
+    "residual_scale": 0.2,
+    "residual_base": "unmodulated latent"
+  },
+  "training": {
+    "seed": 0,
+    "batch_size": 128,
+    "precision": "32-true",
+    "tf32": false,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "schedule": "CosineAnnealingLR",
+    "updates": 24576,
+    "milestones": [2048, 4096, 8192, 12288, 16384, 20480, 22528, 24576],
+    "recovery_checkpoint_interval": 512,
+    "train_episode_range": [0, 2998],
+    "split_manifest": "episode_split.json"
+  },
+  "loss": {
+    "mse": 25,
+    "infonce": 8,
+    "temperature": 0.1,
+    "vcreg": 1,
+    "temporal_vcreg": 1,
+    "regularization_steps": [0, 5, 10, 15, 20, 25],
+    "main_supervised_steps": 25,
+    "recovery": {
+      "coefficient": 0.5,
+      "incoming_index": [1, 24],
+      "strength": "Uniform(0,1)",
+      "error_gradient": "detached",
+      "loss": "25 * MSE + 8 * InfoNCE",
+      "batch_candidates": "one sampled target per training window"
+    }
+  },
+  "inference_horizons": [0, 5, 10, 15, 20, 25],
+  "controls": {
+    "F1": 24576,
+    "P3": 4096,
+    "F5": 24576,
+    "X8": 24576
+  }
+}

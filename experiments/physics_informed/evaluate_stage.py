@@ -63,7 +63,7 @@ def load_cached(model_hash):
     return None
 
 
-def assess(path, name, split_name, output, frozen_source=None):
+def assess(path, name, split_name, output, frozen_source=None, proxy_diagnostics_only=False, inference=None):
     start = time.monotonic()
     split = create_split()
     episodes = np.concatenate([split["episodes_by_scene"][s][split_name] for s in SCENES])
@@ -82,12 +82,14 @@ def assess(path, name, split_name, output, frozen_source=None):
     opts = ort.SessionOptions()
     opts.intra_op_num_threads = threads
     opts.inter_op_num_threads = 1
-    full = ort.InferenceSession(str(path),opts,providers=["CPUExecutionProvider"])
+    full = ort.InferenceSession(str(path),opts,providers=["CPUExecutionProvider"]) if inference is None else None
     checksum = hashlib.sha256(path.read_bytes()).hexdigest()
     cached_path = load_cached(hashlib.sha256(frozen_source.read_bytes()).hexdigest() if frozen_source else checksum)
     extraction_start = time.monotonic()
 
     def rollout(rows, controls):
+        if inference is not None:
+            return inference(t[rows], controls)
         return infer_clips(full, frames, t[rows], controls)[0]
 
     if cached_path and cached_path.exists():
@@ -101,18 +103,21 @@ def assess(path, name, split_name, output, frozen_source=None):
             np.testing.assert_allclose(current,from_encoder[:,0],rtol=2e-4,atol=2e-4)
             pred = from_encoder[:,1:]
     else:
-        try:
-            enc = ort.InferenceSession(encoder_graph(onnx.load(path),False),opts,providers=["CPUExecutionProvider"])
-        except (AssertionError,ort.capi.onnxruntime_pybind11_state.Fail,
-                ort.capi.onnxruntime_pybind11_state.InvalidGraph):
-            enc = None
         times = np.r_[t[dev_rows], t[test_rows], (t[test_rows,None]+HORIZONS).ravel()]
         unique, inverse = np.unique(times,return_inverse=True)
-        if enc is None:
-            null_actions = np.zeros((len(unique),5,10),np.float32)
-            encoded = infer_clips(full,frames,unique,null_actions)[0][:,0]
+        if inference is not None:
+            encoded = inference(unique)
         else:
-            encoded = infer_clips(enc,frames,unique)[0][:,0]
+            try:
+                enc = ort.InferenceSession(encoder_graph(onnx.load(path),False),opts,providers=["CPUExecutionProvider"])
+            except (AssertionError,ort.capi.onnxruntime_pybind11_state.Fail,
+                    ort.capi.onnxruntime_pybind11_state.InvalidGraph):
+                enc = None
+            if enc is None:
+                null_actions = np.zeros((len(unique),5,10),np.float32)
+                encoded = infer_clips(full,frames,unique,null_actions)[0][:,0]
+            else:
+                encoded = infer_clips(enc,frames,unique)[0][:,0]
         encoded = encoded[inverse]
         current_dev = encoded[:len(dev_rows)]
         current, truth = np.split(encoded[len(dev_rows):],[len(test_rows)])
@@ -122,14 +127,6 @@ def assess(path, name, split_name, output, frozen_source=None):
         pred = full_pred[:,1:]
     assert all(np.isfinite(z).all() for z in (current_dev,current,truth,pred))
     extraction_seconds = time.monotonic()-extraction_start
-
-    # Use one deterministic, already sampled window per probe-fit episode for the historical motion target.
-    motion_fit = fit_rows[np.unique(tags[fit_rows,0],return_index=True)[1]]
-    motion_start = time.monotonic()
-    motion_fit_z = rollout(motion_fit,actions[motion_fit])[:,1:]
-    motion_target = motion_labels(frames,t[test_rows])
-    motion_pred = fit_motion(motion_fit_z,motion_labels(frames,t[motion_fit]),pred)
-    motion_seconds = time.monotonic()-motion_start
 
     action_start = time.monotonic()
     expected = normalize(truth)
@@ -141,6 +138,21 @@ def assess(path, name, split_name, output, frozen_source=None):
     shuffled = normalize(rollout(test_rows,reorder_controls(controls))[:,1:])
     beats_order = true_cosine > (shuffled*expected).sum(-1)
     action_seconds = time.monotonic()-action_start
+    if proxy_diagnostics_only:
+        from proxy_diagnostics import diagnose
+        output.mkdir(parents=True, exist_ok=True)
+        diagnose(output, checksum, split_name, current, pred, truth, ep_ids, scene,
+                 labels[test_rows], clear[test_rows,1:], controls, alternatives, shuffled,
+                 lambda actions: rollout(test_rows, actions)[:,1:])
+        return
+
+    # Use one deterministic, already sampled window per probe-fit episode for the historical motion target.
+    motion_fit = fit_rows[np.unique(tags[fit_rows,0],return_index=True)[1]]
+    motion_start = time.monotonic()
+    motion_fit_z = rollout(motion_fit,actions[motion_fit])[:,1:]
+    motion_target = motion_labels(frames,t[test_rows])
+    motion_pred = fit_motion(motion_fit_z,motion_labels(frames,t[motion_fit]),pred)
+    motion_seconds = time.monotonic()-motion_start
 
     probe_start = time.monotonic()
     state_dims = [0,3] # centroid (px) and instantaneous one-step velocity proxy (px/step)
@@ -162,11 +174,13 @@ def assess(path, name, split_name, output, frozen_source=None):
                 physical[method][key][loc] = decoded.reshape(loc.sum(),5,4)
     probe_seconds = time.monotonic()-probe_start
 
-    rows = []
+    rows, retrieval_by_horizon, within_by_horizon = [], [], []
     for k,horizon in enumerate(HORIZONS):
         u,v = normalized_pred[:,k],expected[:,k]
         mixed_hits = retrieval_hits(u,v,ep_ids)
         within_hits = retrieval_hits(u,v,ep_ids,candidate_group=scene)
+        retrieval_by_horizon.append(mixed_hits)
+        within_by_horizon.append(within_hits)
         own_sq = ((pred[:,k]-truth[:,k])**2).sum(1)
         target_now = labels[test_rows,0,0]
         targets = labels[test_rows,k+1]
@@ -212,6 +226,8 @@ def assess(path, name, split_name, output, frozen_source=None):
     encoded_position = physical["mlp"]["encoded"][:,:,:2]
     encoded_velocity = physical["mlp"]["encoded"][:,:,2:]
     np.savez_compressed(output/"details.npz",episode=ep_ids,scene=scene,clear=clear[test_rows,1:],
+                        retrieval_hits=np.stack(retrieval_by_horizon,axis=1),
+                        within_retrieval_hits=np.stack(within_by_horizon,axis=1),
                         position_squared_error=((decoded_position-actual_position)**2).sum(-1),
                         velocity_squared_error=((decoded_velocity-labels[test_rows,1:,3])**2).sum(-1),
                         displacement_squared_error=((predicted_displacement-actual_displacement)**2).sum(-1),
@@ -259,10 +275,11 @@ if __name__ == "__main__":
     parser.add_argument("--split",choices=["screen","confirm"],default="screen")
     parser.add_argument("--output-root",type=Path,default=STAGE/"evaluation")
     parser.add_argument("--frozen-source",type=Path)
+    parser.add_argument("--proxy-diagnostics-only", action="store_true")
     args = parser.parse_args()
     directory = args.output_root / args.split
     if args.name == "blend":
         add_blend(directory)
     else:
         model = Path(args.model).resolve() if args.model else ANCHORS[args.name]
-        assess(model,args.name,args.split,directory/args.name,args.frozen_source)
+        assess(model,args.name,args.split,directory/args.name,args.frozen_source,args.proxy_diagnostics_only)

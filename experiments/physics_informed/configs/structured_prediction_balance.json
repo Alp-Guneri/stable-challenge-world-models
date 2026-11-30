@@ -1,0 +1,114 @@
+{
+  "archived_checkpoint": "corpus/experiments/hybrid_structured/training/S3/cnn-mlp-ref_nce8x/seed0/step_24576/training.ckpt",
+  "sha256": "96b5c7406773500fbfd82aef93f2082c5a831a326224caca882958aedf134845",
+  "training_step": 24576,
+  "episodes": [
+    0,
+    2665
+  ],
+  "batch_size": 128,
+  "batches": 4,
+  "sampler_seed": 4913,
+  "variance_floor": 0.0001,
+  "variance": {
+    "p": 0.10413744092859176,
+    "v": 0.9220994981572408,
+    "e": 0.02517825311828807,
+    "r": 1.059182884244199
+  },
+  "s3_per_feature_mse": {
+    "p": 0.004648486734367907,
+    "v": 0.036631242372095585,
+    "e": 2.7167487132828683e-05,
+    "r": 0.03224580967798829
+  },
+  "scale": 0.6993681227173235,
+  "mse_weights": {
+    "p": 55.96515179691618,
+    "v": 6.320432557395449,
+    "e": 3.125,
+    "r": 5.5024186814251275
+  },
+  "t1_checks": [
+    {
+      "term": "dedicated_position",
+      "weighted_value": 0.1172688752412796,
+      "position_head_rms": 0.0028462763875722885
+    },
+    {
+      "term": "mse",
+      "weighted_value": 0.6606971025466919,
+      "position_head_rms": 0.0029004993848502636
+    },
+    {
+      "term": "infonce",
+      "weighted_value": 1.2816846370697021,
+      "position_head_rms": 0.008403940126299858
+    },
+    {
+      "term": "branch_balance",
+      "weighted_value": 0.019666064530611038,
+      "position_head_rms": 0.00017780539928935468
+    },
+    {
+      "term": "dedicated_position",
+      "weighted_value": 0.10919304192066193,
+      "position_head_rms": 0.0022467568051069975
+    },
+    {
+      "term": "mse",
+      "weighted_value": 0.7212460041046143,
+      "position_head_rms": 0.004310384392738342
+    },
+    {
+      "term": "infonce",
+      "weighted_value": 1.2119057178497314,
+      "position_head_rms": 0.007716369349509478
+    },
+    {
+      "term": "branch_balance",
+      "weighted_value": 0.021810032427310944,
+      "position_head_rms": 0.00013864813081454486
+    },
+    {
+      "term": "dedicated_position",
+      "weighted_value": 0.11373785138130188,
+      "position_head_rms": 0.002082659164443612
+    },
+    {
+      "term": "mse",
+      "weighted_value": 0.6516176462173462,
+      "position_head_rms": 0.003627436701208353
+    },
+    {
+      "term": "infonce",
+      "weighted_value": 1.311300277709961,
+      "position_head_rms": 0.008751927874982357
+    },
+    {
+      "term": "branch_balance",
+      "weighted_value": 0.020692842081189156,
+      "position_head_rms": 0.0001354026753688231
+    },
+    {
+      "term": "dedicated_position",
+      "weighted_value": 0.12464889883995056,
+      "position_head_rms": 0.002413834910839796
+    },
+    {
+      "term": "mse",
+      "weighted_value": 0.6432129740715027,
+      "position_head_rms": 0.002065156353637576
+    },
+    {
+      "term": "infonce",
+      "weighted_value": 1.6027005910873413,
+      "position_head_rms": 0.0069532934576272964
+    },
+    {
+      "term": "branch_balance",
+      "weighted_value": 0.020390518009662628,
+      "position_head_rms": 0.0001355548156425357
+    }
+  ]
+}

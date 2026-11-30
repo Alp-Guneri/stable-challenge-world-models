@@ -27,8 +27,8 @@ def export(run, step, candidate=None):
     if candidate is None:
         model = models.WorldModel("cnn", "mlp")
     else:
-        from final_candidates import CandidateModel
-        model = CandidateModel(candidate)
+        from final_candidates import build_candidate
+        model = build_candidate(candidate)
     state = {k.removeprefix("backbone."): v for k,v in checkpoint["state_dict"].items() if k.startswith("backbone.")}
     model.load_state_dict(state, strict=True)
     artifact = directory / "model.onnx"

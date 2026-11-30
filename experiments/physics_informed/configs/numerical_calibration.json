@@ -1,0 +1,14 @@
+{
+  "baseline_ols_recent_rmse": {"mean": 0.02573954, "ols_blend": 0.02731125, "ols_top1": 0.02972271},
+  "metrics": ["top1", "blend", "nmse", "action_top1", "predicted_velocity_mlp_rmse"],
+  "complements": ["nmse", "action_top1", "predicted_velocity_mlp_rmse"],
+  "ridge_strengths": [1, 8, 32],
+  "nested_rmse_tolerance": 0.002,
+  "weak_anchor_weight_each": 0.1,
+  "episode_bootstrap_draws": 3000,
+  "extra_window_seed": 27861,
+  "candidate_pool_seed": 99327,
+  "fixed_candidate_sizes": [32, 128, 665],
+  "competitive_score_floor": 1.07,
+  "interval_seed": 37241
+}

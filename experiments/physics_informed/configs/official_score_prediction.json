@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "exclude_primary": ["ref_long"],
+  "families": {
+    "conventional_vector": ["reference_nce8", "ref_long", "strong", "F2", "F3", "F5", "G1", "G5", "G6"],
+    "structured_vector": ["T1", "T4", "T5", "X4", "X6", "X8", "Y5", "Y8"],
+    "persistent_spatial_cnn": ["X1", "X3", "Y2", "Y7", "Z1", "Z2"]
+  },
+  "lineages": {
+    "reference_velocity": ["reference_nce8", "ref_long", "F2"],
+    "reference_action_encoder": ["F5", "G1"],
+    "reference_environment_film": ["F3", "G5", "G6"],
+    "strong_cnn": ["strong"],
+    "structured_position_loss": ["T1", "X4", "X6", "X8", "Y5", "Y8"],
+    "structured_transition_siblings": ["T4", "T5"],
+    "spatial_prediction_mse": ["X1", "X3", "Y2"],
+    "spatial_motion_supervision": ["Y7", "Z1", "Z2"]
+  },
+  "focal": {
+    "pred_temporal_ratio": "pooled__mean__temporal_variance_ratio__predicted",
+    "enc_temporal_ratio": "pooled__mean__temporal_variance_ratio__encoded",
+    "pred_temporal_rank": "pooled__mean__temporal_effective_rank__predicted",
+    "speed_rmse": "pooled__mean__speed_rmse__predicted__predicted_fit__mlp",
+    "velocity_rmse": "pooled__mean__velocity_rmse__predicted__predicted_fit__mlp",
+    "teacher_nmse": "pooled__mean__teacher_forced_target_variance_nmse",
+    "autoregressive_nmse": "pooled__mean__target_variance_nmse",
+    "historical_nmse": "pooled__mean__historical_rolled_target_nmse",
+    "displacement_rmse": "pooled__mean__displacement_rmse__predicted__encoded_fit__mlp",
+    "retrieval": "pooled__mean__cross_episode_top1"
+  },
+  "fixed_pairs": [
+    ["pred_temporal_ratio", "velocity_rmse"],
+    ["enc_temporal_ratio", "velocity_rmse"],
+    ["pred_temporal_ratio", "teacher_nmse"],
+    ["pred_temporal_ratio", "autoregressive_nmse"],
+    ["velocity_rmse", "teacher_nmse"],
+    ["speed_rmse", "autoregressive_nmse"]
+  ],
+  "fixed_triples": [
+    ["pred_temporal_ratio", "velocity_rmse", "teacher_nmse"],
+    ["enc_temporal_ratio", "speed_rmse", "autoregressive_nmse"]
+  ],
+  "positive_error_transforms": ["speed_rmse", "velocity_rmse", "teacher_nmse", "autoregressive_nmse", "historical_nmse", "displacement_rmse"],
+  "nonlinear_fixed_inputs": ["pred_temporal_ratio", "enc_temporal_ratio", "pred_temporal_rank", "velocity_rmse", "teacher_nmse", "autoregressive_nmse", "retrieval"],
+  "alpha": [0.001, 0.01, 0.1, 1, 10, 100],
+  "l1_ratios": [0.25, 0.5, 0.75],
+  "redundancy_abs_spearman": 0.85,
+  "broad_selector_pool": "Pooled all-horizon summaries only, no candidate or sample counts. At most one metric per category.",
+  "broad_selector_rank": "Absolute train-only Spearman after train-median imputation and constant removal, skip features whose absolute train Spearman with a chosen feature is at least 0.85. Deterministic ties use schema order.",
+  "outer_programs": ["lomo","lofo","lolo"],
+  "primary_selection": "Family-balanced LOFO RMSE. Within 0.005 of the best fixed linear model, prefer fewer terms and lower worst-family RMSE. Compare adaptive and nonlinear separately.",
+  "residual_summary": "Empirical OOF quantiles and delete-one refit variation only. No calibrated uncertainty intervals."
+}

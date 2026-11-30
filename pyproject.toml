@@ -18,6 +18,11 @@ dependencies = [
   "stable-pretraining>=0.1.8",
 ]
 
+[project.optional-dependencies]
+motion = [
+    "opencv-python-headless==5.0.0.93",
+]
+
 [tool.uv]
 package = false
 

@@ -3763,6 +3763,11 @@ dependencies = [
     { name = "torchvision", version = "0.29.2", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform != 'linux'" },
 ]
 
+[package.optional-dependencies]
+motion = [
+    { name = "opencv-python-headless" },
+]
+
 [package.metadata]
 requires-dist = [
     { name = "matplotlib" },
@@ -3770,6 +3775,7 @@ requires-dist = [
     { name = "onnx" },
     { name = "onnxruntime", marker = "sys_platform != 'linux'", specifier = "==1.22.*" },
     { name = "onnxruntime-gpu", marker = "sys_platform == 'linux'", specifier = "==1.22.*" },
+    { name = "opencv-python-headless", marker = "extra == 'motion'", specifier = "==5.0.0.93" },
     { name = "pandas" },
     { name = "scikit-learn" },
     { name = "scipy" },
@@ -3779,6 +3785,7 @@ requires-dist = [
     { name = "torchvision", marker = "sys_platform != 'linux'" },
     { name = "torchvision", marker = "sys_platform == 'linux'", index = "https://download.pytorch.org/whl/cu130" },
 ]
+provides-extras = ["motion"]
 
 [[package]]
 name = "stable-pretraining"

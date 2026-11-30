@@ -1,0 +1,32 @@
+{
+  "training": {"seed": 0, "steps": 24576, "batch_size": 128, "precision": "32-true", "disable_tf32": true, "val_frac": 0.1, "checkpoints": [4096,8192,16384,24576]},
+  "models": {
+    "H1": {"architecture":"F5 input action modulation then original G5 latent modulation", "loss":"ref_nce8x", "dim":256, "hidden":512},
+    "H2": {"architecture":"F5 input action modulation then original G6 input affine and both post-GELU hidden affines", "loss":"ref_nce8x", "dim":256, "hidden":512},
+    "H3": {"architecture":"F5 latent modulation; G5 state and scene affine after Linear 1 before GELU; G6 scene affine after GELU 2; raw actions and original-state residual", "loss":"ref_nce8x", "dim":256, "hidden":512},
+    "H4": {"architecture":"Exact F5", "loss":"ref_nce16x", "dim":256, "hidden":512},
+    "H5": {"architecture":"F5 with larger projection, predictor and action affine", "loss":"ref_nce8x", "dim":512, "hidden":768},
+    "S1": {"architecture":"Structured shared predictor", "loss":"ref_nce8x", "dim":256, "hidden":512},
+    "S2": {"architecture":"S1 plus F5 full-latent action modulation", "loss":"ref_nce8x", "dim":256, "hidden":512},
+    "S3": {"architecture":"S2 plus G5 state and scene modulation at predictor input", "loss":"ref_nce8x", "dim":256, "hidden":512}
+  },
+  "allocation": {
+    "gpu2301": {"job":"245607", "models":[["H4",2,1],["H5",2,1],["S2",4,3]]},
+    "gpu2003": {"job":"245510", "models":[["H1",6,4]]},
+    "gpu1901": {"job":"245511", "models":[["H2",6,4]]},
+    "gpu1902": {"job":"245508", "models":[["H3",6,4]]},
+    "gpu1904": {"job":"245609", "models":[["S1",6,4]]},
+    "braves": {"job":null, "models":[["S3",8,5]]}
+  },
+  "structured_loss": {
+    "position_global_std_floor":0.1, "position_temporal_std_floor":0.025,
+    "position_std_weight":25, "environment_std_floor":0.15,
+    "environment_std_weight":5, "environment_consistency_weight":1,
+    "dynamic_vcreg": "reference VCReg jointly on v and r, both global and time-centered",
+    "structured_balance_weight":1, "structured_balance": "mean of position and motion MSE from self-supervised encoded targets, with equal weight per group"
+  },
+  "ensemble": {
+    "E1":["F5","G5"], "E2":["F5","G6"], "E3":["F5","G5","G6"],
+    "E4":["F5","G2"], "E5":["G5","G6"], "E6":["F5","G2","G5"], "E7":["F5","G2","G6"]
+  }
+}

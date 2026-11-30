@@ -1,0 +1,25 @@
+{
+  "models": {
+    "T1": {"title":"Dedicated position loss","position_weight":25},
+    "T2": {"title":"Component-balanced MSE","balanced":true},
+    "T3": {"title":"Mixed rollout","mixed":true},
+    "T4": {"title":"Balanced MSE and mixed rollout","balanced":true,"mixed":true},
+    "T5": {"title":"Direct position prediction","direct":true},
+    "T6": {"title":"Direct position, balanced MSE and mixed rollout","direct":true,"balanced":true,"mixed":true}
+  },
+  "allocation": {
+    "gpu2301":{"job":"245607","models":[["T6",8,4]]},
+    "gpu2003":{"job":"245510","models":[["T1",6,4]]},
+    "gpu1901":{"job":"245511","models":[["T2",6,4]]},
+    "gpu1902":{"job":"245508","models":[["T3",6,4]]},
+    "gpu1904":{"job":"245609","models":[["T5",6,4]]},
+    "braves":{"job":null,"models":[["T4",8,5]]}
+  },
+  "teacher_probability":0.5,
+  "teacher_seed":83173,
+  "mixed_weight":0.5,
+  "variance_floor":0.0001,
+  "development_batches":4,
+  "development_seed":4913,
+  "recovery_interval":2048
+}

@@ -1,0 +1,35 @@
+{
+  "official_source": "User supplied submission results and model identities; two historical pairs are also recorded in the repository. No organizer file digest is available.",
+  "official": [
+    {"id": "F5_24576", "stage": "stage6-final", "official": 1.139752, "family": "action", "seed": 0, "updates": 24576, "setting": "InfoNCE x8, temporal action encoder"},
+    {"id": "G5_24576", "stage": "stage7", "official": 1.134159, "family": "film", "seed": 0, "updates": 24576, "setting": "InfoNCE x8, state-dependent FiLM"},
+    {"id": "G6_24576", "stage": "stage7", "official": 1.131183, "family": "film", "seed": 0, "updates": 24576, "setting": "InfoNCE x8, multilayer FiLM"},
+    {"id": "F3_24576", "stage": "stage6-final", "official": 1.128840, "family": "film", "seed": 0, "updates": 24576, "setting": "InfoNCE x8, signed mean velocity + FiLM"},
+    {"id": "nce8_s0_24576", "stage": "stage6", "official": 1.122923, "family": "reference", "seed": 0, "updates": 24576, "setting": "InfoNCE x8, unmodified reference architecture"},
+    {"id": "F2_24576", "stage": "stage6-final", "official": 1.108800, "family": "velocity", "seed": 0, "updates": 24576, "setting": "InfoNCE x8, signed mean velocity"},
+    {"id": "ref_long", "artifact": "ref_long.onnx", "official": 1.091212, "family": "reference", "seed": 0, "updates": 24000, "setting": "Original reference loss, full public corpus", "contaminated": true, "legacy": true, "legacy_blend": 1.0767847510188937},
+    {"id": "G1_24576", "stage": "stage7", "official": 1.070181, "family": "action", "seed": 0, "updates": 24576, "setting": "InfoNCE x8, signed mean velocity + temporal action encoder"},
+    {"id": "strong", "stage": "stage1", "official": 0.982441, "family": "strong", "seed": 0, "updates": 40000, "setting": "Residual CNN, frame differences, coordinate channels, weighted horizons", "legacy": true, "legacy_blend": 1.0183053633158021}
+  ],
+  "continuation_steps": [28000, 32768, 36000, 40000],
+  "archived_onnx": {
+    "ref_wide": "ref_wide.onnx",
+    "archive_actions": "corpus/experiments/20261120-cnn-ablations/actions.onnx",
+    "archive_combined": "corpus/experiments/20261120-cnn-ablations/combined.onnx"
+  },
+  "preliminary_metrics": ["top1", "predicted_velocity_mlp_rmse", "nmse", "blend", "action_top1", "predicted_displacement_mlp_rmse", "motion_r2"],
+  "benchmark": "F5_24576",
+  "proxies": {
+    "blend_50": {"top1": 0.5, "motion_r2": 0.5},
+    "retrieval_75_motion_25": {"top1": 0.75, "motion_r2": 0.25},
+    "retrieval": {"top1": 1},
+    "within_retrieval": {"top1_within": 1},
+    "late_retrieval": {"top1_late": 1},
+    "balanced_scene_retrieval": {"top1_green": 0.5, "top1_red": 0.5},
+    "retrieval_75_nmse_25": {"top1": 0.75, "nmse": 0.25},
+    "retrieval_75_action_25": {"top1": 0.75, "action_top1": 0.25},
+    "retrieval_75_velocity_25": {"top1": 0.75, "predicted_velocity_mlp_rmse": 0.25},
+    "retrieval_75_displacement_25": {"top1": 0.75, "predicted_displacement_mlp_rmse": 0.25},
+    "retrieval_70_nmse_15_action_15": {"top1": 0.7, "nmse": 0.15, "action_top1": 0.15}
+  }
+}
