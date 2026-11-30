@@ -1,0 +1,26 @@
+{
+  "Z1": {
+    "next_update_matches": true,
+    "next_loss": 86.44815063476562,
+    "schedule_epoch": 3,
+    "device": "CPU"
+  },
+  "Z2": {
+    "next_update_matches": true,
+    "next_loss": 59.35341262817383,
+    "schedule_epoch": 3,
+    "device": "CPU"
+  },
+  "Z3": {
+    "next_update_matches": true,
+    "next_loss": 61.37225341796875,
+    "schedule_epoch": 3,
+    "device": "CPU"
+  },
+  "Z4": {
+    "next_update_matches": true,
+    "next_loss": 2313.66845703125,
+    "schedule_epoch": 3,
+    "device": "CPU"
+  }
+}

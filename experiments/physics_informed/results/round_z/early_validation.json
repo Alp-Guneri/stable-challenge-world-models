@@ -1,0 +1,30 @@
+{
+  "Z1": {
+    "steps": 24576,
+    "parameters": 1593878,
+    "onnx_mib": 6.900139808654785,
+    "cpu_estimated_seconds": 30.83211678832117,
+    "contract_passed": true
+  },
+  "Z2": {
+    "steps": 24576,
+    "parameters": 1227286,
+    "onnx_mib": 3.4939956665039062,
+    "cpu_estimated_seconds": 31.52238805970149,
+    "contract_passed": true
+  },
+  "Z3": {
+    "steps": 24576,
+    "parameters": 1242824,
+    "onnx_mib": 3.5551633834838867,
+    "cpu_estimated_seconds": 32.90360272638754,
+    "contract_passed": true
+  },
+  "Z4": {
+    "steps": 24576,
+    "parameters": 2681030,
+    "onnx_mib": 9.036463737487793,
+    "cpu_estimated_seconds": 86.20408163265306,
+    "contract_passed": true
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "activity": 0.01123073756505285,
+  "signed": 0.01116469006061674,
+  "flow_pixels": 2.2621326301124247,
+  "samples": 6859,
+  "coverage": {
+    "red_wall": {
+      "active_cell_moving_coverage": 0.9728670485378353,
+      "active_cells": 3317,
+      "reliable_active_cells": 3227,
+      "mean_moving_confidence_mass": 0.04594390094280243,
+      "mean_stationary_confidence_mass": 0.9250877499580383
+    },
+    "green_maze": {
+      "active_cell_moving_coverage": 0.9991694352159468,
+      "active_cells": 1204,
+      "reliable_active_cells": 1203,
+      "mean_moving_confidence_mass": 0.02701348438858986,
+      "mean_stationary_confidence_mass": 0.9605068564414978
+    }
+  },
+  "training_episodes": [
+    0,
+    2998
+  ],
+  "shard_boundaries": [
+    0,
+    9150,
+    18300,
+    28000,
+    37000,
+    46300,
+    56050,
+    65550,
+    75100,
+    84800,
+    94100,
+    103450,
+    112900,
+    122850,
+    132500,
+    142100,
+    151150,
+    160200,
+    168950,
+    177850,
+    187200,
+    196550,
+    206500,
+    216200,
+    225700
+  ]
+}

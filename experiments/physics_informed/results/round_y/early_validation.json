@@ -1,0 +1,58 @@
+{
+  "Y1": {
+    "steps": 100000,
+    "parameters": 1561320,
+    "onnx_mib": 6.058246612548828,
+    "cpu_estimated_seconds": 48.48206599713056,
+    "contract_passed": true
+  },
+  "Y2": {
+    "steps": 24576,
+    "parameters": 903648,
+    "onnx_mib": 5.546579360961914,
+    "cpu_estimated_seconds": 61.55191256830601,
+    "contract_passed": true
+  },
+  "Y3": {
+    "steps": 24576,
+    "parameters": 1561320,
+    "onnx_mib": 6.058246612548828,
+    "cpu_estimated_seconds": 45.297587131367294,
+    "contract_passed": true
+  },
+  "Y4": {
+    "steps": 24576,
+    "parameters": 1561320,
+    "onnx_mib": 6.058246612548828,
+    "cpu_estimated_seconds": 45.91304347826087,
+    "contract_passed": true
+  },
+  "Y5": {
+    "steps": 24576,
+    "parameters": 1561320,
+    "onnx_mib": 6.058246612548828,
+    "cpu_estimated_seconds": 48.34334763948498,
+    "contract_passed": true
+  },
+  "Y6": {
+    "steps": 24576,
+    "parameters": 1561320,
+    "onnx_mib": 6.058246612548828,
+    "cpu_estimated_seconds": 48.69164265129683,
+    "contract_passed": true
+  },
+  "Y7": {
+    "steps": 24576,
+    "parameters": 1241670,
+    "onnx_mib": 5.546579360961914,
+    "cpu_estimated_seconds": 60.66786355475763,
+    "contract_passed": true
+  },
+  "Y8": {
+    "steps": 24576,
+    "parameters": 1905304,
+    "onnx_mib": 7.388405799865723,
+    "cpu_estimated_seconds": 50.36065573770492,
+    "contract_passed": true
+  }
+}

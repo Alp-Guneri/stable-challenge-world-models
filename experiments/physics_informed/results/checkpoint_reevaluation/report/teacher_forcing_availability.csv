@@ -1,0 +1,338 @@
+checkpoint_id,model,seed,updates,architecture_family,screen_teacher_nmse,confirm_teacher_nmse,teacher_status
+c459d24b7bbf9c755119,X1,0,24576.0,persistent_spatial_cnn,0.01809798553586006,0.019084858894348144,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+7dbdd459dab8eb36e3b3,X3,0,24576.0,persistent_spatial_cnn,0.01514299288392067,0.01613049115985632,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+53a66e1d5600f9818172,X4,0,24576.0,structured_vector,0.040743555128574374,0.038986942172050475,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+792227a0fb32bddb163f,X6,0,24576.0,structured_vector,0.05866759940981865,0.05544868856668472,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+6338a10580b32e204459,X8,0,24576.0,structured_vector,0.026897292584180832,0.025573622062802316,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+de7ff8ee55cc9e7d207d,reference_nce8,0,24576.0,conventional_vector,0.04674147367477417,0.04537284299731255,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+e3a6ec3987efa8675b32,F2,0,24576.0,conventional_vector,0.05133008509874344,0.050138771533966064,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+edee4ad388e1baa2effb,F3,0,24576.0,conventional_vector,0.044901715219020845,0.04356307983398437,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+de18cdc2d50d9747712f,F5,0,24576.0,conventional_vector,0.043176759779453275,0.04133585840463638,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+cfc4f895cd634b58322a,G1,0,24576.0,conventional_vector,0.04748135656118393,0.045440762490034106,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+988b6800c96d42f36432,G5,0,24576.0,conventional_vector,0.04484454318881035,0.043050508946180344,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+2f14113c0a52f4690a42,G6,0,24576.0,conventional_vector,0.04079003781080246,0.039232250303030014,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+eb79a93ae7f73fd162a8,ref_long,0,24000.0,conventional_vector,0.02770211175084114,0.027074432000517845,"{'screen': 'Matched free rollout and first transition of exact ONNX graph slices', 'confirm': 'Matched free rollout and first transition of exact ONNX graph slices'}"
+41e238e7ef8f9d06f9b1,strong,0,40000.0,conventional_vector,0.05527326464653015,0.05271587893366814,"{'screen': 'Matched free rollout and first transition of exact ONNX graph slices', 'confirm': 'Matched free rollout and first transition of exact ONNX graph slices'}"
+c06d7ead06ec0791c910,Y2,0,24576.0,persistent_spatial_cnn,0.018771134689450263,0.020165317878127097,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+98582c476db5026fcbf3,Y5,0,24576.0,structured_vector,0.04109627529978752,0.03939874023199082,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+ff7ffd1767dc6b35d0ea,Y7,0,24576.0,persistent_spatial_cnn,0.016389915719628334,0.017883286252617835,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+ce07d36339dd41468d3f,Y8,0,24576.0,structured_vector,0.061668387800455096,0.05881702974438667,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+93a6b57ed34ab1e89b0b,Z1,0,24576.0,persistent_spatial_cnn,0.01685560792684555,0.018684617057442666,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+59e9dc77d4ae8ed49952,Z2,0,24576.0,persistent_spatial_cnn,0.01647303756326437,0.016602487303316593,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+78419d089f67764cf702,T1,0,24576.0,structured_vector,0.04084246158599854,0.038799913972616194,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+45c84e811d1a8f775006,T4,0,24576.0,structured_vector,0.07532688975334167,0.07162486016750336,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+221e8c840a6d64244c65,T5,0,24576.0,structured_vector,0.04028182327747345,0.03874340057373047,"{'screen': 'Matched native free rollout and first teacher transition to ONNX', 'confirm': 'Matched native free rollout and first teacher transition to ONNX'}"
+7740a530902015387c9d,actions,0,6000.0,conventional_vector,0.0482894629240036,0.04691467061638832,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+461e2ba2fcabdcc32156,actions,0,12000.0,conventional_vector,0.041201088577508926,0.04014689475297928,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+f39a36fd9807f8f19407,actions,0,24000.0,conventional_vector,0.037402864545583725,0.0359954759478569,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+ab9b7bcc02ac536cdb77,combined,0,12000.0,conventional_vector,0.038589514791965485,0.03836362808942795,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+fbb36e47233e43ec3d2f,combined,0,24000.0,conventional_vector,0.034459106624126434,0.0337521918118,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+6b901b1dc331d529ec76,lewm_2080_batch512_probe,0,40.0,conventional_vector,,,No architecture-specific teacher-forced replay matching the exported recurrence: AssertionError: No recurrence through this exported state boundary
+a4d7f739ccb0ee9245e4,lewm_batch128_probe,0,40.0,conventional_vector,,,No architecture-specific teacher-forced replay matching the exported recurrence: AssertionError: No recurrence through this exported state boundary
+fd9d36c5cae5c1eaf239,lewm_batch256_probe,0,40.0,conventional_vector,,,No architecture-specific teacher-forced replay matching the exported recurrence: AssertionError: No recurrence through this exported state boundary
+c2ba68cb049ecf348bb0,motion,0,6000.0,conventional_vector,0.051369745284318924,0.05353015661239624,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+3737d9116907b7c622ae,motion,0,12000.0,conventional_vector,0.045330312103033066,0.04575793445110321,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+034469fcd2c83c40b1c4,motion,0,24000.0,conventional_vector,0.0388505756855011,0.03819283843040466,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+9217342328e5708c77ab,reference,0,6000.0,conventional_vector,0.050580959767103195,0.050852131098508835,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+76c9d22df19c64a6f2e1,reference,0,12000.0,conventional_vector,0.04323701187968254,0.0442999005317688,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+08aca86869e330fb3f40,reference,0,24000.0,conventional_vector,0.03622628375887871,0.03533945605158806,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+52c40f3e4993e9654e38,lewm-b128,0,8000.0,conventional_vector,,,No architecture-specific teacher-forced replay matching the exported recurrence: AssertionError: No recurrence through this exported state boundary
+63b46738a56a357cfc65,lewm-b256,0,4000.0,conventional_vector,,,No architecture-specific teacher-forced replay matching the exported recurrence: AssertionError: No recurrence through this exported state boundary
+7cb58fec503e9ed03730,lewm-b512,0,2000.0,conventional_vector,,,No architecture-specific teacher-forced replay matching the exported recurrence: AssertionError: No recurrence through this exported state boundary
+396f6559344eee1f7e27,motion-s1,1,6000.0,conventional_vector,0.05217907577753067,0.051860708743333817,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+d4c94a8a53f2ac1363c6,motion-s1,1,12000.0,conventional_vector,0.04361319541931152,0.04272250086069107,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+4207b762fb386c0e16eb,motion-s1,1,24000.0,conventional_vector,0.037235893309116364,0.036184053868055344,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+20296cf6b8efdbccbf38,reference-s1,1,6000.0,conventional_vector,0.053568772971630096,0.05349688604474068,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+19de55ec1bb64bf05901,reference-s1,1,12000.0,conventional_vector,0.04605337977409363,0.04517042636871338,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+213ce46fd9c313e1549c,reference-s1,1,24000.0,conventional_vector,0.03798174485564232,0.036772649735212326,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+f936b1db7fba0d1a7f02,strong-motion,0,10000.0,conventional_vector,0.06337296962738037,0.06222221255302429,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+7bc93bbf8a809d35f7da,strong-motion,0,20000.0,conventional_vector,0.056893885135650635,0.055677879601716995,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+d4fb715a43dcfe0a1ec8,strong-motion,0,30000.0,conventional_vector,0.055615734308958054,0.053020067512989044,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+a0018b8d869a3bec388b,strong-motion,0,40000.0,conventional_vector,0.05503324419260025,0.05237791687250137,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+a3298d0c51074a5d53aa,L1,0,4096.0,conventional_vector,0.06669487804174423,0.06760749220848083,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+f6b0ee8aced1e305230b,L1,0,8192.0,conventional_vector,0.06325831264257431,0.0634252279996872,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+f4faa1aa91fe4fcca4e3,L1,0,16384.0,conventional_vector,0.06027843803167343,0.05997239798307419,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+bd4e55198eee0d676111,L1,0,24576.0,conventional_vector,0.06210380047559738,0.06055722385644913,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+505864216381ea1ce4aa,L1,0,32768.0,conventional_vector,0.05945020914077759,0.05773240327835083,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+0c09b97a91c5627f3abf,L1,0,49152.0,conventional_vector,0.05850447341799736,0.056258052587509155,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+025b38a4e48b8035a4ed,L1,0,65536.0,conventional_vector,0.05898591876029968,0.05704333633184433,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+d95660d972184e4e78d2,L1,0,81920.0,conventional_vector,0.05928195267915726,0.05709599331021309,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+1a1b22fdd13ad1864c46,L1,0,100000.0,conventional_vector,0.0588524155318737,0.05700843408703804,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+80917150afd1dd33d35e,L2,0,4096.0,structured_vector,0.06587040424346924,0.06660604476928711,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+7b805c8d5540bfcd8186,L2,0,8192.0,structured_vector,0.05979364365339279,0.05988822132349014,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+7a91dd1a9fc90fc9fcd3,L2,0,16384.0,structured_vector,0.06019265577197075,0.06123686581850052,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+3fcc5010e3ab341c0448,L2,0,24576.0,structured_vector,0.05932920426130295,0.05866284295916557,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+b0b52b13acea5471c735,L2,0,32768.0,structured_vector,0.05668449401855469,0.055079925805330276,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+980d785f1682c934ef01,L2,0,49152.0,structured_vector,0.05547209829092026,0.053922735154628754,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+3c9e6a5498cf54938f05,L2,0,65536.0,structured_vector,0.05434529110789299,0.05198241397738457,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+cdb761abaaa38908374c,L2,0,81920.0,structured_vector,0.05329405143857002,0.05067138001322746,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+b375b38779a57fd74619,L2,0,90112.0,structured_vector,0.05299290269613266,0.05047709494829178,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+00cd55039c90271672a3,L3,0,4096.0,structured_vector,0.08735451847314835,0.08705785870552063,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+fa1c236900a3b0a201c3,L3,0,8192.0,structured_vector,0.0973832756280899,0.09541062265634537,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+24a7dd11da87dfec22b8,L3,0,16384.0,structured_vector,0.09806779772043228,0.09658265858888626,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+3564ed30ff2f4c149b6f,L3,0,24576.0,structured_vector,0.09526971727609634,0.0921599268913269,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+97de786778d6968db7cb,L3,0,32768.0,structured_vector,0.09364546090364456,0.09074526280164719,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+a4a96eb48584163e6a9e,L3,0,49152.0,structured_vector,0.09037266671657562,0.08741600066423416,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+6666ebe8522c6f1e242d,L3,0,65536.0,structured_vector,0.08715139329433441,0.0839632973074913,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+55a390a280e3b1bc25b6,L3,0,81920.0,structured_vector,0.08379016816616058,0.08063874393701553,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+7566b4ece6e591222f62,L3,0,94208.0,structured_vector,0.08179537951946259,0.07920912653207779,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+7677187e1ec8c1281f8d,L4,0,4096.0,structured_vector,0.05660669878125191,0.055757004767656326,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+93bc132894ec682cb735,L4,0,8192.0,structured_vector,0.05855904147028923,0.058946479111909866,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+e466b449dce5988ca441,L4,0,16384.0,structured_vector,0.053676456212997437,0.05149192735552788,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+a44003f4289a93fd5054,L4,0,24576.0,structured_vector,0.05089626833796501,0.04874732345342636,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+963b836d0213460bf147,L4,0,32768.0,structured_vector,0.04819297790527344,0.04598776623606682,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+44f81664137af94f46af,L4,0,49152.0,structured_vector,0.04613823443651199,0.04390805959701538,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+0b1c69cc62791a358b21,L4,0,65536.0,structured_vector,0.041889674961566925,0.039156317710876465,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+2f902d3fa7ab4f5cd86e,L4,0,81920.0,structured_vector,0.038865599781274796,0.03604656830430031,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+bb20f5a3b0f1ab856e67,L4,0,88064.0,structured_vector,0.03821820765733719,0.03563854098320007,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+f9ada4e7332c670864cf,X1,0,4096.0,persistent_spatial_cnn,0.04645461589097977,0.048467252403497696,Matched native teacher forcing against export and first transition
+74ed19406c191016b576,X1,0,8192.0,persistent_spatial_cnn,0.034621935337781906,0.03542322665452957,Matched native teacher forcing against export and first transition
+b401ab867b9e91664317,X1,0,16384.0,persistent_spatial_cnn,0.020700938999652863,0.021778523921966553,Matched native teacher forcing against export and first transition
+fe673881e04dee44c525,X2,0,4096.0,persistent_spatial_cnn,0.040433309972286224,0.04182063788175583,Matched native teacher forcing against export and first transition
+abd07d695fed5f95a668,X2,0,8192.0,persistent_spatial_cnn,0.19460687041282654,0.1857779175043106,Matched native teacher forcing against export and first transition
+c660f71b944dcc2ce7b9,X2,0,16384.0,persistent_spatial_cnn,0.0007651127525605261,0.0006922493921592832,Matched native teacher forcing against export and first transition
+3f96084775cfb0a92eea,X2,0,24576.0,persistent_spatial_cnn,0.000289469346171245,0.00028098083566874266,Matched native teacher forcing against export and first transition
+909e3cb57e4613c3bb30,X3,0,4096.0,persistent_spatial_cnn,0.03360562026500702,0.034337155520915985,Matched native teacher forcing against export and first transition
+47cc27765668cc7a2520,X3,0,8192.0,persistent_spatial_cnn,0.023204557597637177,0.024332381784915924,Matched native teacher forcing against export and first transition
+0a4ab50651288f1ca630,X3,0,16384.0,persistent_spatial_cnn,0.01715652272105217,0.01845709979534149,Matched native teacher forcing against export and first transition
+2b6ac2cbbb92c1c189c1,X4,0,4096.0,structured_vector,0.0514548122882843,0.05056551843881607,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+580df21abc5b5d643384,X4,0,8192.0,structured_vector,0.050958193838596344,0.05093131214380264,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+37acf9e722a0664f6d73,X4,0,16384.0,structured_vector,0.04457124322652817,0.04301360249519348,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+cad9e30120010ba194b0,X5,0,4096.0,conventional_vector,0.07208681106567383,0.07154033333063126,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+636b922012755704b9e7,X5,0,8192.0,conventional_vector,0.06331513822078705,0.06323739141225815,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+2659052c674e751399a5,X5,0,16384.0,conventional_vector,0.05657785385847092,0.054950226098299026,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+6b51d0f64c885d948012,X5,0,24576.0,conventional_vector,0.054356642067432404,0.05207860469818115,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+1f1379656c11d39f17f6,X6,0,4096.0,structured_vector,0.07866084575653076,0.07728990912437439,Matched native teacher forcing against export and first transition
+f443a27f3b13810c340c,X6,0,8192.0,structured_vector,0.07938115298748016,0.08077332377433777,Matched native teacher forcing against export and first transition
+c91c9e2f2749deac7af8,X6,0,16384.0,structured_vector,0.06377945095300674,0.06142519786953926,Matched native teacher forcing against export and first transition
+72157edc8f6b9d069fb4,X7,0,4096.0,structured_vector,0.052420370280742645,0.0515395887196064,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+76bb3dd8beaaafe822b3,X7,0,8192.0,structured_vector,0.05452202633023262,0.053571589291095734,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+31b4295688c7ab40b6cd,X7,0,16384.0,structured_vector,0.050167471170425415,0.04794258624315262,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+17beb6a981d697e76b11,X7,0,24576.0,structured_vector,0.047675516456365585,0.045069314539432526,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+700682cb1235fe105b9a,X8,0,4096.0,structured_vector,0.04433067515492439,0.04569529742002487,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+e0e44f871b3335aa3ea6,X8,0,8192.0,structured_vector,0.037863589823246,0.037771664559841156,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+c53c5492b4b8c59f85ec,X8,0,16384.0,structured_vector,0.03027721866965294,0.029326284304261208,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+1ffcb5fde10fe3754311,F2_continuation,0,28000.0,conventional_vector,0.05228237435221672,0.051070474088191986,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+2a7136cb187f2e00b3c9,F2_continuation,0,32768.0,conventional_vector,0.05157914012670517,0.05034346505999565,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+c501431f636f8c2dde1b,F2_continuation,0,36000.0,conventional_vector,0.051803477108478546,0.05018002912402153,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+d545389aab1574060ee1,F2_continuation,0,40000.0,conventional_vector,0.05158747360110283,0.050111282616853714,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+dc9bd77f3aa5de186711,reference_campaign,0,4096.0,conventional_vector,0.05465494841337204,0.05711677670478821,Matched native teacher forcing against export and first transition
+74da44e211cb3f55756b,reference_campaign,0,8192.0,conventional_vector,0.05074311047792435,0.05105986446142197,Matched native teacher forcing against export and first transition
+1d2e473b8c5c78b1ec20,reference_campaign,0,16384.0,conventional_vector,0.045782916247844696,0.045197851955890656,Matched native teacher forcing against export and first transition
+bdf1270cd717d129612c,reference_campaign,0,24576.0,conventional_vector,0.040604256093502045,0.03977515548467636,Matched native teacher forcing against export and first transition
+ebd7e3414b0013eee0b0,reference_campaign,0,32768.0,conventional_vector,0.03869056701660156,0.037784598767757416,Matched native teacher forcing against export and first transition
+a8aaa0347c44bbb58d97,nce8_s0,0,4096.0,conventional_vector,0.0650118887424469,0.06671465933322906,Matched native teacher forcing against export and first transition
+b60deae6fc6f0a959341,nce8_s0,0,8192.0,conventional_vector,0.06243860721588135,0.06308062374591827,Matched native teacher forcing against export and first transition
+a0af654ffa8155cc41db,nce8_s0,0,16384.0,conventional_vector,0.04978521168231964,0.04913892224431038,Matched native teacher forcing against export and first transition
+c472a530244d38dc0511,nce8_s1,1,4096.0,conventional_vector,0.06879836320877075,0.07142706215381622,Matched native teacher forcing against export and first transition
+41ffd88d937bc889dbff,nce8_s1,1,8192.0,conventional_vector,0.06117026135325432,0.05913291499018669,Matched native teacher forcing against export and first transition
+993a112b240794919808,nce8_s1,1,16384.0,conventional_vector,0.05263061448931694,0.05142860487103462,Matched native teacher forcing against export and first transition
+32e2ef1ef715cdc16126,nce8_s1,1,24576.0,conventional_vector,0.04806305468082428,0.046413764357566833,Matched native teacher forcing against export and first transition
+4474ad2512de98c3d262,ref_s1,1,4096.0,conventional_vector,0.05434372276067734,0.05471719056367874,Matched native teacher forcing against export and first transition
+2019d9da56414fc4f241,ref_s1,1,8192.0,conventional_vector,0.05082572624087334,0.0494990311563015,Matched native teacher forcing against export and first transition
+b0ebc933496d8f4ca54f,ref_s1,1,16384.0,conventional_vector,0.04206642508506775,0.041316814720630646,Matched native teacher forcing against export and first transition
+32faf3e386971f77f13a,ref_s1,1,24576.0,conventional_vector,0.03823110833764076,0.03735732659697533,Matched native teacher forcing against export and first transition
+feb9094d7a3efb3774e5,F1,0,4096.0,conventional_vector,0.07052706182003021,0.0722779855132103,Matched native teacher forcing against export and first transition
+18092f39df6ee45aee45,F1,0,8192.0,conventional_vector,0.06728304922580719,0.06636332720518112,Matched native teacher forcing against export and first transition
+555fb60c2a6a5579eaa5,F1,0,16384.0,conventional_vector,0.05894584581255913,0.055909644812345505,Matched native teacher forcing against export and first transition
+1caa39ead26f30d54fbf,F1,0,24576.0,conventional_vector,0.0563572533428669,0.05271874740719795,Matched native teacher forcing against export and first transition
+48b3f8b9268829db1a0c,F2,0,4096.0,conventional_vector,0.0664917379617691,0.0677461326122284,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+04d380e14f49c03a4d72,F2,0,8192.0,conventional_vector,0.06328354775905609,0.06480520218610764,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+178a47ff50c0796ad99f,F2,0,16384.0,conventional_vector,0.05374907702207565,0.05305899307131767,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+15574ba7577fc0e57f94,F3,0,4096.0,conventional_vector,0.06629474461078644,0.0659036934375763,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+c94f149fecc55e2e0e6c,F3,0,8192.0,conventional_vector,0.05604597181081772,0.0575740747153759,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+03ba76cbbfec5c227edf,F3,0,16384.0,conventional_vector,0.04832170158624649,0.04745584726333618,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+fd890bdcd5cea8fce963,F4,0,4096.0,conventional_vector,0.06046273559331894,0.061793725937604904,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+983c072c76da65434780,F4,0,8192.0,conventional_vector,0.05682804062962532,0.05668918043375015,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+e677cfe4e5975c2a0e49,F4,0,16384.0,conventional_vector,0.04765763133764267,0.04591602459549904,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+90004018c3ca11148daf,F4,0,24576.0,conventional_vector,0.04488606005907059,0.042574621737003326,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+e2b0d7f78480887db396,F5,0,4096.0,conventional_vector,0.05920318886637688,0.05945029854774475,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+aed2b8319a45ed65bd09,F5,0,8192.0,conventional_vector,0.054382115602493286,0.053963206708431244,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+e3ad810128d6a62fe06d,F5,0,16384.0,conventional_vector,0.04632249101996422,0.04471515864133835,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+476fe490ddd46cd7d5dc,G1,0,4096.0,conventional_vector,0.058292269706726074,0.05962987616658211,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+ed5fe64ce706019e8adf,G1,0,8192.0,conventional_vector,0.05699442699551582,0.057328544557094574,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+95ca8aa6fde2eff74a64,G1,0,16384.0,conventional_vector,0.04909354820847511,0.047513335943222046,Matched native teacher forcing against export and first transition
+006d13d9f369aeba3c56,G2,1,4096.0,conventional_vector,0.055099934339523315,0.054951440542936325,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+7c205c091ab508b01ad6,G2,1,8192.0,conventional_vector,0.05628296732902527,0.05466880276799202,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+b60fa8df7180c0641f46,G2,1,16384.0,conventional_vector,0.050170253962278366,0.04875314608216286,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+ae61d9bb746a0a3555ae,G2,1,24576.0,conventional_vector,0.04627788066864014,0.04486658051609993,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+90b7f8e86d77743c398b,G3,1,4096.0,conventional_vector,0.06759137660264969,0.06802303344011307,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+44a1898339d6a3c18b6b,G3,1,8192.0,conventional_vector,0.05987001582980156,0.05840956047177315,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+f0dc0a077b4607189cc9,G3,1,16384.0,conventional_vector,0.05348992347717285,0.05181087180972099,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+71be801bb2b64f7f2ea5,G3,1,24576.0,conventional_vector,0.04873114079236984,0.04663820564746857,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+40fcc4e38806ccd96e00,G4,1,4096.0,conventional_vector,0.057344742119312286,0.0575387105345726,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+d0ccff6611b8de22b4b8,G4,1,8192.0,conventional_vector,0.056818485260009766,0.05486810952425003,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+1da9b50f7c68aafbd200,G4,1,16384.0,conventional_vector,0.04824560880661011,0.046646613627672195,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+2f22f59a8109247aa476,G4,1,24576.0,conventional_vector,0.04519052430987358,0.04359564930200577,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+41c2a69f17c90eaca402,G5,0,4096.0,conventional_vector,0.06111986190080643,0.06176411360502243,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+d0c600e65d614c0cc0d6,G5,0,8192.0,conventional_vector,0.05974898487329483,0.06290973722934723,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+94f2dc5f69def9899c8a,G5,0,16384.0,conventional_vector,0.047701217234134674,0.046472493559122086,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+6f6d377e7159a31c549f,G6,0,4096.0,conventional_vector,0.059667956084012985,0.06065768003463745,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+fcdc7e5a610998e3246a,G6,0,8192.0,conventional_vector,0.05391324684023857,0.05545034259557724,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+50711c021f5143e8354a,G6,0,16384.0,conventional_vector,0.043561868369579315,0.042385779321193695,Matched native teacher forcing against export and first transition
+ce821d26fa7e84dc6239,G7,0,4096.0,conventional_vector,0.057552359998226166,0.057746727019548416,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+954c6733b9c3433696e1,G7,0,8192.0,conventional_vector,0.052407026290893555,0.05246717482805252,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+ef112ca92bd998786327,G7,0,16384.0,conventional_vector,0.044154148548841476,0.043606486171483994,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+2e9c4d98a47ccd8da94a,G7,0,24576.0,conventional_vector,0.041129253804683685,0.0398300364613533,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+eab9dfac5207219f2590,E1,0,4096.0,conventional_vector,0.05361337587237358,0.05703810602426529,Matched native teacher forcing against export and first transition
+5134f9ce23d1a9c613c7,E2,0,4096.0,conventional_vector,0.05717671662569046,0.06049838662147522,Matched native teacher forcing against export and first transition
+8f690b1ac87dabfd231b,E2,0,8192.0,conventional_vector,0.05080757662653923,0.05180593580007553,Matched native teacher forcing against export and first transition
+c9317b4a590f205978c7,E3,0,4096.0,conventional_vector,0.15510423481464386,0.166682630777359,Matched native teacher forcing against export and first transition
+53368b32e49d65c88c7a,E4,0,4096.0,conventional_vector,0.1579524576663971,0.15918031334877014,Matched native teacher forcing against export and first transition
+49bba3992b76b50f2563,P0,0,4096.0,conventional_vector,0.07380607724189758,0.07399999350309372,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+bfa67fef45814e4f1c9a,P0,0,8192.0,conventional_vector,0.059523649513721466,0.059443484991788864,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+677c723ad1bb8b397636,P1,0,4096.0,conventional_vector,0.07105716317892075,0.07104504853487015,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+2d44bd9fbbd73277cf5a,P2,0,4096.0,conventional_vector,0.06856422126293182,0.06875728070735931,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+b8487557da64b4a55469,P2,0,8192.0,conventional_vector,0.05484243109822273,0.05418636277318001,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+d57b33b153759e9afeb9,P3,0,4096.0,conventional_vector,0.08951318264007568,0.08785004913806915,Matched native teacher forcing against export and first transition
+6f6ea27da8f3b5c4a5db,P4,0,4096.0,conventional_vector,,,No architecture-specific teacher-forced replay matching the exported recurrence: AssertionError: There are no five explicit exported transition boundaries: ValueError: No validated one-transition adapter
+e05d128f85484cf69543,P5,0,4096.0,conventional_vector,,,No architecture-specific teacher-forced replay matching the exported recurrence: AssertionError: There are no five explicit exported transition boundaries: ValueError: No validated one-transition adapter
+14ee867a5bd43c4050f7,A0,0,4096.0,conventional_vector,0.04917251691222191,0.049532100558280945,Matched native teacher forcing against export and first transition
+576df4870eaf34f3902e,A0,0,8192.0,conventional_vector,0.04652974382042885,0.04523669555783272,Matched native teacher forcing against export and first transition
+c616d1287067d1495d93,A0,1,4096.0,conventional_vector,0.04831547662615776,0.04695368558168411,Matched native teacher forcing against export and first transition
+e0f962d84151a7f7bc6f,A1,0,4096.0,conventional_vector,0.048715442419052124,0.0490717850625515,Matched native teacher forcing against export and first transition
+ac2c098e6dd7a1d46fb3,A1,0,8192.0,conventional_vector,0.04644259065389633,0.045215755701065063,Matched native teacher forcing against export and first transition
+abbfc7006ed129cd0003,A1,1,4096.0,conventional_vector,0.04850813001394272,0.04708980768918991,Matched native teacher forcing against export and first transition
+88b956c7c4b6b5fa353b,A2,0,4096.0,conventional_vector,0.049849674105644226,0.050243131816387177,Matched native teacher forcing against export and first transition
+ee853ce4ffb7ea2bac00,A3,0,4096.0,conventional_vector,0.048305608332157135,0.0488826259970665,Matched native teacher forcing against export and first transition
+3234b1eb4450a8cf1d84,D1,0,4096.0,conventional_vector,0.05077493190765381,0.05187581852078438,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+e4f4e77565fb6894ac6c,D2,0,4096.0,conventional_vector,0.04674594849348068,0.047310929745435715,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+7cdb06e6675aaffd6605,D3,0,4096.0,conventional_vector,0.05089636519551277,0.05056969076395035,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+331283a2f8d85df54d57,D3,0,8192.0,conventional_vector,0.05155368894338608,0.04963471367955208,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+52630e8e1c790df95c23,D3,1,4096.0,conventional_vector,0.05029710382223129,0.04921968653798103,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+3113e9aacd40d587516a,lewm_a,0,10000.0,conventional_vector,,,No architecture-specific teacher-forced replay matching the exported recurrence: AssertionError: No recurrence through this exported state boundary
+5798a02dd52bb3292f11,lewm_b,0,10000.0,conventional_vector,,,No architecture-specific teacher-forced replay matching the exported recurrence: AssertionError: No recurrence through this exported state boundary
+0a596c459b41887c0c35,lewm_c3,0,10000.0,conventional_vector,,,No architecture-specific teacher-forced replay matching the exported recurrence: AssertionError: No recurrence through this exported state boundary
+5ffe4bf02772a66f25e5,lewm_long,0,40000.0,conventional_vector,,,No architecture-specific teacher-forced replay matching the exported recurrence: AssertionError: No recurrence through this exported state boundary
+9c1604396615ec8500e5,model,0,6000.0,conventional_vector,0.03194991499185562,0.03251669928431511,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+54ae8d6f35f37cba17d2,ref_holdout,0,6000.0,conventional_vector,0.03739006817340851,0.0377262644469738,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+11d802b7487e73815b5f,ref_wide,0,24000.0,conventional_vector,0.03233186528086662,0.03214641660451889,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+9da8a06741c46e741ea3,H1,0,4096.0,conventional_vector,0.06128924340009689,0.060411322861909866,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+1b7fabdb4e6b43b25ffd,H1,0,8192.0,conventional_vector,0.05535586550831795,0.05448421090841293,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+f736324c33b472af7466,H1,0,16384.0,conventional_vector,0.04581600800156593,0.04415397718548775,Matched native teacher forcing against export and first transition
+b4797f20281467138a48,H1,0,24576.0,conventional_vector,0.043144337832927704,0.041380129754543304,Matched native teacher forcing against export and first transition
+279b6cf9294a143852ac,H2,0,4096.0,conventional_vector,0.056838810443878174,0.05817952752113342,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+56ec976b6df4a2950410,H2,0,8192.0,conventional_vector,0.06153839826583862,0.060416121035814285,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+93fe210d33ab5c629bad,H2,0,16384.0,conventional_vector,0.051168687641620636,0.04908362030982971,Matched native teacher forcing against export and first transition
+f24f6e98ab3bbff70268,H2,0,24576.0,conventional_vector,0.049088090658187866,0.046611037105321884,Matched native teacher forcing against export and first transition
+c784f5eb3296590a419b,H3,0,4096.0,conventional_vector,0.058013636618852615,0.05930371209979057,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+662cad2b7bbbcbfb29be,H3,0,8192.0,conventional_vector,0.05463891476392746,0.05484185740351677,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+0e092a154cfdddd803f5,H3,0,16384.0,conventional_vector,0.0493050292134285,0.04783790558576584,Matched native teacher forcing against export and first transition
+1c27e2029da14617e58d,H3,0,24576.0,conventional_vector,0.04751252382993698,0.045446570962667465,Matched native teacher forcing against export and first transition
+bb68987f84c569795420,H4,0,4096.0,conventional_vector,0.07376296818256378,0.07248852401971817,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+356a6fd1895a3ef45d7b,H4,0,8192.0,conventional_vector,0.06940798461437225,0.06890539824962616,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+9cf1b9859151732c3bf3,H4,0,16384.0,conventional_vector,0.061588354408741,0.06014617532491684,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+b1e4c17b3126e599800b,H4,0,24576.0,conventional_vector,0.05872814729809761,0.05645258352160454,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+ef7887b93c0f376ee63b,H5,0,4096.0,conventional_vector,0.07678139954805374,0.07613211870193481,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+f5dba845bca29d148638,H5,0,8192.0,conventional_vector,0.07175765186548233,0.0698283463716507,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+ec65416b94b4395fee77,H5,0,16384.0,conventional_vector,0.06286633014678955,0.060262132436037064,Matched native teacher forcing against export and first transition
+d90cc17e9db87646471c,H5,0,24576.0,conventional_vector,0.05997360497713089,0.05680716782808304,Matched native teacher forcing against export and first transition
+313e7322daef15c13875,S1,0,4096.0,structured_vector,0.06437119096517563,0.06476257741451263,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+28a4e7b2fc78ba3e73e1,S1,0,8192.0,structured_vector,0.06446510553359985,0.06439055502414703,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+7682aeac3925e9db6237,S1,0,16384.0,structured_vector,0.05523048713803291,0.053788863122463226,Matched native teacher forcing against export and first transition
+143917bdb08df3ec966f,S1,0,24576.0,structured_vector,0.0520903579890728,0.04983728006482124,Matched native teacher forcing against export and first transition
+a95b19f240f0a05edcef,S2,0,4096.0,structured_vector,0.058003105223178864,0.05745035409927368,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+6243f306a3f3cc22da61,S2,0,8192.0,structured_vector,0.05570647865533829,0.055001311004161835,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+bf79ba83fabd4eef9fd7,S2,0,16384.0,structured_vector,0.04878808930516243,0.04807673767209053,Matched native teacher forcing against export and first transition
+1831ab38c21acd4b1406,S2,0,24576.0,structured_vector,0.04550773650407791,0.04430151358246803,Matched native teacher forcing against export and first transition
+c84da6d4ce3ef783163a,S3,0,4096.0,structured_vector,0.05505044385790825,0.05439190939068794,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+352a96d830a5a4c2ff40,S3,0,8192.0,structured_vector,0.05164544656872749,0.051009826362133026,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+9e01a1fcce01dba0c7c3,S3,0,16384.0,structured_vector,0.04439462348818779,0.04295579716563225,Matched native teacher forcing against export and first transition
+894178eafa00b19f4231,S3,0,24576.0,structured_vector,0.04066269472241402,0.038953058421611786,Matched native teacher forcing against export and first transition
+9370a2db854d61d3b949,Y1,0,4096.0,structured_vector,0.07213418930768967,0.07262745499610901,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+ee13f5792d6213283807,Y1,0,8192.0,structured_vector,0.0678783506155014,0.06846895813941956,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+3482c9d0f65fb8c74c54,Y1,0,16384.0,structured_vector,0.06988531351089478,0.06878818571567535,Matched native teacher forcing against export and first transition
+d211c29c4bcb20c0a368,Y1,0,24576.0,structured_vector,0.06403860449790955,0.062054526060819626,Matched native teacher forcing against export and first transition
+0cd50554bcacbd293881,Y1,0,32768.0,structured_vector,0.06148426607251167,0.05985558032989502,Matched native teacher forcing against export and first transition
+6e99f3573d6b0d674d48,Y1,0,45056.0,structured_vector,0.057774145156145096,0.05698913335800171,Matched native teacher forcing against export and first transition
+96b245c38809256d73fc,Y2,0,4096.0,persistent_spatial_cnn,0.04078485816717148,0.0426090806722641,Matched native teacher forcing against export and first transition
+428b17ad23f490bf30ba,Y2,0,8192.0,persistent_spatial_cnn,0.03251519054174423,0.03427373990416527,Matched native teacher forcing against export and first transition
+3bd6d9b21e96fd3e4753,Y2,0,16384.0,persistent_spatial_cnn,0.02129971608519554,0.022649964317679405,Matched native teacher forcing against export and first transition
+6f98cb930d409da4c229,Y3,0,4096.0,structured_vector,0.051033299416303635,0.04940240830183029,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+eecb7c64cc04d78b4228,Y3,0,8192.0,structured_vector,0.043555278331041336,0.04212178662419319,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+60d3414aa9999d26020b,Y3,0,16384.0,structured_vector,0.034743405878543854,0.03322652354836464,Matched native teacher forcing against export and first transition
+6ae1c3bf253bc1514190,Y3,0,24576.0,structured_vector,0.031025689095258713,0.02952272817492485,Matched native teacher forcing against export and first transition
+a8e2d6ce208fb4933601,Y4,0,4096.0,structured_vector,0.0553191713988781,0.05511125177145004,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+b479f024a0dddeab4081,Y4,0,8192.0,structured_vector,0.056532520800828934,0.055898167192935944,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+1fc7ec65bda112aae76b,Y4,0,16384.0,structured_vector,0.04841604828834534,0.047278013080358505,Matched native teacher forcing against export and first transition
+4695f46c882066a16a5c,Y4,0,24576.0,structured_vector,0.04514016583561897,0.04351288825273514,Matched native teacher forcing against export and first transition
+cf83a44458773e900b11,Y5,0,4096.0,structured_vector,0.05322977900505066,0.0537053719162941,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+6ce5595fb262137cf8b9,Y5,0,8192.0,structured_vector,0.056551504880189896,0.057419490069150925,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+2dcf49e2dbdeb8d4ce9d,Y5,0,16384.0,structured_vector,0.04447317123413086,0.043705228716135025,Matched native teacher forcing against export and first transition
+0715602b5cc6cf14893d,Y6,0,4096.0,structured_vector,0.05270227789878845,0.053102053701877594,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+01963ee3e58073a5ae53,Y6,0,8192.0,structured_vector,0.051009755581617355,0.052872203290462494,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+dca03eecb718b68f704e,Y6,0,16384.0,structured_vector,0.046041082590818405,0.044743940234184265,Matched native teacher forcing against export and first transition
+5821a522aeeed243f0f5,Y6,0,24576.0,structured_vector,0.042052410542964935,0.04089304059743881,Matched native teacher forcing against export and first transition
+06c3718858492117304d,Y7,0,4096.0,persistent_spatial_cnn,0.03502785414457321,0.03519835323095322,Matched native teacher forcing against export and first transition
+d2eb18425fc474477dda,Y7,0,8192.0,persistent_spatial_cnn,0.02381182461977005,0.024495869874954224,Matched native teacher forcing against export and first transition
+b63eed1fcc163a6734f7,Y7,0,16384.0,persistent_spatial_cnn,0.01777641475200653,0.01939617469906807,Matched native teacher forcing against export and first transition
+a02e5c89b0e9d03f47d4,Y8,0,4096.0,structured_vector,0.08047518134117126,0.07987869530916214,Matched native teacher forcing against export and first transition
+cefc05a2d2bd580f5bfe,Y8,0,8192.0,structured_vector,0.07713634520769119,0.0758797749876976,Matched native teacher forcing against export and first transition
+e3a09c8ec3574e12c7a5,Y8,0,16384.0,structured_vector,0.06645306944847107,0.06444595754146576,Matched native teacher forcing against export and first transition
+549ffd499aab43f10af9,Z1,0,4096.0,persistent_spatial_cnn,0.03748638182878494,0.03743094205856323,Matched native teacher forcing against export and first transition
+8adcc08f695e51cb3d4c,Z1,0,8192.0,persistent_spatial_cnn,0.024081509560346603,0.025499582290649414,Matched native teacher forcing against export and first transition
+0b0ac91f025d1a9c5e04,Z1,0,16384.0,persistent_spatial_cnn,0.018327977508306503,0.020690258592367172,Matched native teacher forcing against export and first transition
+8280aafa8738d52ce889,Z2,0,4096.0,persistent_spatial_cnn,0.036850690841674805,0.03762681782245636,Matched native teacher forcing against export and first transition
+539956ede96041eea029,Z2,0,8192.0,persistent_spatial_cnn,0.02665422298014164,0.026649435982108116,Matched native teacher forcing against export and first transition
+55d3637eaa53a8a4ed2d,Z2,0,16384.0,persistent_spatial_cnn,0.018094107508659363,0.018726706504821777,Matched native teacher forcing against export and first transition
+9198437ea36d0d934eba,Z3,0,4096.0,persistent_spatial_cnn,0.0659133717417717,0.06688454747200012,Matched native teacher forcing against export and first transition
+2fd4336c79430b4c9a5a,Z3,0,8192.0,persistent_spatial_cnn,0.051406413316726685,0.052283626049757004,Matched native teacher forcing against export and first transition
+2b93106b159f8da6ac35,Z3,0,16384.0,persistent_spatial_cnn,0.03772713616490364,0.03775181621313095,Matched native teacher forcing against export and first transition
+0a858aa55d9d7d5209dc,Z3,0,24576.0,persistent_spatial_cnn,0.03359232097864151,0.03324732929468155,Matched native teacher forcing against export and first transition
+caae166bfd4d6a7df246,Z4,0,4096.0,persistent_spatial_cnn,0.03094843029975891,0.030524369329214096,Matched native teacher forcing against export and first transition
+3d93522f12c3ca61b5c6,Z4,0,8192.0,persistent_spatial_cnn,0.02469639480113983,0.024189520627260208,Matched native teacher forcing against export and first transition
+7074a918f5af9e21eede,Z4,0,16384.0,persistent_spatial_cnn,0.016445128247141838,0.0162489116191864,Matched native teacher forcing against export and first transition
+7e88b4ed5c1016ca8c1d,Z4,0,24576.0,persistent_spatial_cnn,0.013692664913833141,0.01337509136646986,Matched native teacher forcing against export and first transition
+d8eb0ea81014f27c813b,T1,0,4096.0,structured_vector,0.05208972841501236,0.052665285766124725,Matched native teacher forcing against export and first transition
+31b81095e6c1705e30d0,T1,0,8192.0,structured_vector,0.051225751638412476,0.05045996978878975,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+f04090b31a1303403382,T1,0,16384.0,structured_vector,0.04449591785669327,0.04256747290492058,Matched native teacher forcing against export and first transition
+cae8256be950dfd0faf6,T2,0,4096.0,structured_vector,0.12724627554416656,0.12630614638328552,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+63c0d50705094818499d,T2,0,8192.0,structured_vector,0.11953818798065186,0.11687886714935303,Matched native teacher forcing against export and first transition
+4f183a54411cfe01a16e,T2,0,16384.0,structured_vector,0.10576367378234863,0.10299380868673325,Matched native teacher forcing against export and first transition
+608fb75225d821ac6069,T2,0,24576.0,structured_vector,0.10030939429998398,0.09789774566888809,Matched native teacher forcing against export and first transition
+e9739a807ecd63e61433,T3,0,4096.0,structured_vector,0.04635467007756233,0.04748568683862686,Matched native teacher forcing against export and first transition
+b532433021762d5d04a1,T3,0,8192.0,structured_vector,0.04355532303452492,0.043905239552259445,Matched native teacher forcing against export and first transition
+5f9b5efc67f6a68eecac,T3,0,16384.0,structured_vector,0.029011473059654236,0.02860168181359768,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+37c66de7134ae298e49d,T3,0,24576.0,structured_vector,0.025022324174642563,0.024622958153486252,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+20a5d84023f6028a021a,T4,0,4096.0,structured_vector,0.0866301879286766,0.08393681049346924,Matched native teacher forcing against export and first transition
+22aaad00482688b94d63,T4,0,8192.0,structured_vector,0.08373682200908661,0.08094138652086258,Matched native teacher forcing against export and first transition
+ca54c00ec7201bb90859,T4,0,16384.0,structured_vector,0.07899005711078644,0.07591622322797775,Matched native teacher forcing against export and first transition
+4d4894ed2a404def7a81,T5,0,4096.0,structured_vector,0.05455818027257919,0.054162412881851196,Matched native teacher forcing against export and first transition
+b354f7e078733f087413,T5,0,8192.0,structured_vector,0.0517304465174675,0.05230022594332695,Matched native teacher forcing against export and first transition
+15dc3d1a11162127eec2,T5,0,16384.0,structured_vector,0.04351302236318588,0.04257199913263321,Matched native teacher forcing against export and first transition
+1ca45983aa28a422545b,T6,0,4096.0,structured_vector,0.10321478545665741,0.1021493673324585,Matched native teacher forcing against export and first transition
+f62d8a373ce9c9bf3dab,T6,0,8192.0,structured_vector,0.09488245099782944,0.09429378062486649,Matched native teacher forcing against export and first transition
+fba6fb08d51135ea9cdb,T6,0,16384.0,structured_vector,0.08295273780822754,0.08046963065862656,Matched native teacher forcing against export and first transition
+0bfc9fdb7136ac0f9087,T6,0,24576.0,structured_vector,0.07769940048456192,0.07567574083805084,Matched native teacher forcing against export and first transition
+888ab4f0ef04ad1af15a,L1,0,98304.0,conventional_vector,0.058856211602687836,0.057008884847164154,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+1f631731b4af24baedcd,X1,0,22528.0,persistent_spatial_cnn,0.018212009221315384,0.019230825826525688,Matched native teacher forcing against export and first transition
+f9dbea64146cdbcfc892,X2,0,22528.0,persistent_spatial_cnn,0.00029936019564047456,0.00029080253443680704,Matched native teacher forcing against export and first transition
+c9ad0a50c046ba323593,X3,0,22528.0,persistent_spatial_cnn,0.015230153687298298,0.016213659197092056,Matched native teacher forcing against export and first transition
+76e00720d5c8b09bb7b8,X4,0,22528.0,structured_vector,0.040979884564876556,0.03921566531062126,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+beba65194ec9790a2373,X5,0,22528.0,conventional_vector,0.05452116206288338,0.05224493145942688,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+b06e958c1358af605d8a,X6,0,22528.0,structured_vector,0.05890830233693123,0.0555415078997612,Matched native teacher forcing against export and first transition
+40a1b642bcac83378430,X7,0,22528.0,structured_vector,0.047989100217819214,0.045318640768527985,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+dbfed3e217ea39e563f5,X8,0,22528.0,structured_vector,0.027078986167907715,0.025810912251472473,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+83474b8999711c102932,Y2,0,22528.0,persistent_spatial_cnn,0.018894173204898834,0.020325135439634323,Matched native teacher forcing against export and first transition
+a7d7d0446ab8bdb6043f,Y3,0,22528.0,structured_vector,0.031184758991003036,0.02970937453210354,Matched native teacher forcing against export and first transition
+1e786ee29006105ac120,Y4,0,22528.0,structured_vector,0.04534488916397095,0.04371485859155655,Matched native teacher forcing against export and first transition
+3b15804e5b4c57f4d1da,Y5,0,22528.0,structured_vector,0.04132065922021866,0.03960245102643967,Matched native teacher forcing against export and first transition
+ba785817fbaa5aae8514,Y6,0,22528.0,structured_vector,0.04233025759458542,0.04103782773017883,Matched native teacher forcing against export and first transition
+5f3a4f0f66d6dbfab62d,Y7,0,22528.0,persistent_spatial_cnn,0.016475871205329895,0.0180155411362648,Matched native teacher forcing against export and first transition
+88a4129db9cad6106061,Y8,0,22528.0,structured_vector,0.06196417659521103,0.05908907577395439,Matched native teacher forcing against export and first transition
+c67a9f387f2f159e73ce,Z1,0,22528.0,persistent_spatial_cnn,0.016960684210062027,0.018809806555509567,Matched native teacher forcing against export and first transition
+2ec21379cf1929b34cae,Z2,0,22528.0,persistent_spatial_cnn,0.01655501499772072,0.016687002032995224,Matched native teacher forcing against export and first transition
+d593fda8e166e8393eb0,Z3,0,22528.0,persistent_spatial_cnn,0.033733852207660675,0.03339897841215134,Matched native teacher forcing against export and first transition
+8792138989ddf059f78e,Z4,0,22528.0,persistent_spatial_cnn,0.013834690675139427,0.013514583930373192,Matched native teacher forcing against export and first transition
+83170794df9c9c958f71,T1,0,22528.0,structured_vector,0.041084736585617065,0.03906530514359474,Matched native teacher forcing against export and first transition
+45fbda34fd8395b69a31,T2,0,22528.0,structured_vector,0.10065902769565582,0.0981704443693161,Matched native teacher forcing against export and first transition
+365827baba88e6b3ec31,T3,0,22528.0,structured_vector,0.025166939944028854,0.024776730686426163,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+e3d0ee4fb750c8ceeb3d,T4,0,22528.0,structured_vector,0.07564721256494522,0.07193055003881454,Matched native teacher forcing against export and first transition
+5f298fc8cb0d0feac91b,T5,0,22528.0,structured_vector,0.04041522741317749,0.038856662809848785,Matched native teacher forcing against export and first transition
+6eabf3c153441fe1a827,T6,0,22528.0,structured_vector,0.07812472432851791,0.07593180239200592,Matched native teacher forcing against export and first transition
+965f8fb729fbe0b10abc,model,,,conventional_vector,0.031340356916189194,0.03201719745993614,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+e7cbb23605cf2fe372c5,archive_031d79654cc2,,60.0,conventional_vector,,,No architecture-specific teacher-forced replay matching the exported recurrence: AssertionError: No recurrence through this exported state boundary
+c2bd35698da902ba66a5,archive_21c2df57e787,,40.0,conventional_vector,0.5145223140716553,0.5369313955307007,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+3a50b06ff68e63d8364c,archive_3717ea90ed9e,,2.0,conventional_vector,0.1087360605597496,0.11132538318634033,Matched exact ONNX transition slices to the autoregressive forecast and first transition
+425b0ac1f3d9f248cdca,archive_4be4bb04b9aa,,2.0,conventional_vector,,,No architecture-specific teacher-forced replay matching the exported recurrence: AssertionError: No recurrence through this exported state boundary
+213d04aa6609abd1db9d,archive_c8f56ef9e32b,,2.0,conventional_vector,0.009152804501354694,0.009337669238448143,Matched exact ONNX transition slices to the autoregressive forecast and first transition

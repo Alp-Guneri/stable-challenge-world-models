@@ -1,0 +1,1314 @@
+{
+  "corpus/experiments/breakthrough_campaign/evaluation/confirm/F5_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"1faa6b8a1768c768983e3c3d961d14d723c5db3964dd8a1c5e6270307c0cfc7f\",\n  \"split\": \"confirm\",\n  \"windows\": 664\n}\n",
+    "sha256": "9d4ddc8e685177b00be611023527c52d10ba40958c241ec7935c725ce5d398d5"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/confirm/F5_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"F5_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/campaign-stage6-final/training/F5/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"1faa6b8a1768c768983e3c3d961d14d723c5db3964dd8a1c5e6270307c0cfc7f\",\n  \"split\": \"confirm\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 20.15398726798594,\n  \"motion_seconds\": 5.904357365099713,\n  \"action_seconds\": 4.301350046880543,\n  \"probe_seconds\": 9.992077043047175,\n  \"elapsed_seconds\": 40.73954865382984,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        1.0,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "51be04dbcc21e569b112f2ce1c173ed5f4d21698f7c26e4a85932acd255acc27"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/confirm/L1_100000/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"0809d1f54baf1fe58a6400e68cb966c4ede145a82e901ef2a4c3183768d5b595\",\n  \"split\": \"confirm\",\n  \"windows\": 664\n}\n",
+    "sha256": "41508a6a4bc856db9e9be4676d6ccb2125cc873e06487b63aa7cf7720065fcfe"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/confirm/L1_100000/evaluation.json": {
+    "content": "{\n  \"model\": \"L1_100000\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_100000/model.onnx\",\n  \"sha256\": \"0809d1f54baf1fe58a6400e68cb966c4ede145a82e901ef2a4c3183768d5b595\",\n  \"split\": \"confirm\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 12.911098508164287,\n  \"motion_seconds\": 3.583817253820598,\n  \"action_seconds\": 2.7448933431878686,\n  \"probe_seconds\": 5.218024011235684,\n  \"elapsed_seconds\": 24.702243279200047,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        4\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        1.0,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "8c3d71384af5209addb81bbd527720335dc79a5389bc8aa7028e8cfd4fec5d48"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/confirm/T1_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"3ca6dced1937df113c293504b56aa5d7df7bda930718f146d645e6cfbd1538b2\",\n  \"split\": \"confirm\",\n  \"windows\": 664\n}\n",
+    "sha256": "05f5b1b1d51084f5d1418e71ebe3d8fdda847de186677fdbdf68012a996124ce"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/confirm/T1_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"T1_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"3ca6dced1937df113c293504b56aa5d7df7bda930718f146d645e6cfbd1538b2\",\n  \"split\": \"confirm\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 22.1238306700252,\n  \"motion_seconds\": 4.696431451011449,\n  \"action_seconds\": 4.675180356949568,\n  \"probe_seconds\": 5.199366436805576,\n  \"elapsed_seconds\": 37.02678890200332,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "141d42933678b8554dbb3d1732b535e80223a2f197f228aefcc4d897260a37e4"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/confirm/X3_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"84c2a4b9945ee4e0305023ddac6772a4561ea16f7d401969dad016fce8aec982\",\n  \"split\": \"confirm\",\n  \"windows\": 664\n}\n",
+    "sha256": "f265b125c367b0f3a4223e3450d173f6f17de54d9475ebdec5d89cfecd473159"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/confirm/X3_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"X3_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X3/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"84c2a4b9945ee4e0305023ddac6772a4561ea16f7d401969dad016fce8aec982\",\n  \"split\": \"confirm\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 12.918971853796393,\n  \"motion_seconds\": 5.14632656564936,\n  \"action_seconds\": 5.9076708178035915,\n  \"probe_seconds\": 5.406066966243088,\n  \"elapsed_seconds\": 29.676152348984033,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "f1c30968db352e274fc71f5f80c4bf38ad8cd140512eb1a00f887391fac27ee2"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/confirm/X4_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"94d7c590f4fb40c337b8ae1bed717fd50947ed165532ec89f48630ea24723a01\",\n  \"split\": \"confirm\",\n  \"windows\": 664\n}\n",
+    "sha256": "10f565399b801657108caf99ede8cdea7d5ab4e3ad73a95ab644d539f20d33b1"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/confirm/X4_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"X4_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X4/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"94d7c590f4fb40c337b8ae1bed717fd50947ed165532ec89f48630ea24723a01\",\n  \"split\": \"confirm\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 21.812713380903006,\n  \"motion_seconds\": 4.49833542201668,\n  \"action_seconds\": 4.51129248412326,\n  \"probe_seconds\": 5.257425901014358,\n  \"elapsed_seconds\": 36.37162346718833,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "97af956c7a97c7d12bcfaf73c9d000646c39ac4e6e1c378e9d751bf8e1321c95"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/confirm/X6_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"87984ef9f78299e1bad620ec11e473cdc7144bfb2b3c2875e915a62a1c241771\",\n  \"split\": \"confirm\",\n  \"windows\": 664\n}\n",
+    "sha256": "e9f6bb7dd903d0a434b824a25e6e657f8c1acf8862d8f4e611605038d170fdc8"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/confirm/X6_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"X6_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X6/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"87984ef9f78299e1bad620ec11e473cdc7144bfb2b3c2875e915a62a1c241771\",\n  \"split\": \"confirm\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 19.513816796708852,\n  \"motion_seconds\": 4.228549312334508,\n  \"action_seconds\": 4.267673285212368,\n  \"probe_seconds\": 5.114168578758836,\n  \"elapsed_seconds\": 33.417394248303026,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "664af1b67c9c4a6fd3d5f77eaaf0c07afadbb94a043a1e5643fa4aafd36bd349"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L1_04096/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"ef58bff5271c1ab69afa896f17ee6cf77779f093e1340cf4a464e3820d6f0168\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "d870b4fa08a6dd21701d10811d0ebf9daa916c01172fd17ce7b1f3eb17275b4d"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L1_04096/evaluation.json": {
+    "content": "{\n  \"model\": \"L1_04096\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx\",\n  \"sha256\": \"ef58bff5271c1ab69afa896f17ee6cf77779f093e1340cf4a464e3820d6f0168\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 12.18005207600072,\n  \"motion_seconds\": 3.745299487374723,\n  \"action_seconds\": 2.816543755121529,\n  \"probe_seconds\": 5.443986221216619,\n  \"elapsed_seconds\": 24.444663767237216,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        16\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "32ecd8824e754d81807e177ab75f3dc3627f77d54cf3f886afa24322d4e82d12"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L1_08192/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"304c0520db73599a9a18fc0ac26007f5b8e277eb1482e8c64164e41ae8ecfc79\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "0965a367448b7ee0153fcae2d895f5bb1d182b03e989923a9ff4087948ec03a8"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L1_08192/evaluation.json": {
+    "content": "{\n  \"model\": \"L1_08192\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx\",\n  \"sha256\": \"304c0520db73599a9a18fc0ac26007f5b8e277eb1482e8c64164e41ae8ecfc79\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 12.62725568190217,\n  \"motion_seconds\": 4.0826789061538875,\n  \"action_seconds\": 2.9071465586312115,\n  \"probe_seconds\": 5.946595823857933,\n  \"elapsed_seconds\": 25.88064561598003,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        16\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "7b0996e95a4318d875e5989f169958db90f9581a38d1c47d95e33c9aef549426"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L1_100000/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"0809d1f54baf1fe58a6400e68cb966c4ede145a82e901ef2a4c3183768d5b595\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "63c75df02f38a26642d3a38bf3796fb204589052ad9bc160677c4abddfb34b93"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L1_100000/evaluation.json": {
+    "content": "{\n  \"model\": \"L1_100000\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_100000/model.onnx\",\n  \"sha256\": \"0809d1f54baf1fe58a6400e68cb966c4ede145a82e901ef2a4c3183768d5b595\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 12.437441835179925,\n  \"motion_seconds\": 4.040267248637974,\n  \"action_seconds\": 2.920168288052082,\n  \"probe_seconds\": 5.861189566086978,\n  \"elapsed_seconds\": 25.567592427134514,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        4\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        1.0,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "b6eb96d99d61281f2fb4f7463ea4752e68592f71f78639fae85886a077578681"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L1_16384/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"a16680b7e1f639041b4983f30bc8fdd84936e7f80e9b4aa485df9012654f8fec\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "b4ff507ec3083ce054dacf2453708ff6a521076ac0ffe8dab04452a28f71233d"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L1_16384/evaluation.json": {
+    "content": "{\n  \"model\": \"L1_16384\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx\",\n  \"sha256\": \"a16680b7e1f639041b4983f30bc8fdd84936e7f80e9b4aa485df9012654f8fec\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 11.655084549915045,\n  \"motion_seconds\": 3.6525405580177903,\n  \"action_seconds\": 2.6723505798727274,\n  \"probe_seconds\": 5.317324933130294,\n  \"elapsed_seconds\": 23.516212090384215,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        4\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "baeef306ec9454ad1893c98ba7df57b938c00b6a3f5a6253628511ee65f7fd6b"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L1_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"10483309d6b4b0daa6b5d368700f4342b2859a9d50af02e63f8864995b97092c\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "3d819b2cc5f40bbfc215ea596dcf5518bbab5fd206e1434114ddfb22efcdf19e"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L1_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"L1_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"10483309d6b4b0daa6b5d368700f4342b2859a9d50af02e63f8864995b97092c\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 14.925334427971393,\n  \"motion_seconds\": 3.7612205571494997,\n  \"action_seconds\": 3.2881241030991077,\n  \"probe_seconds\": 5.176660364959389,\n  \"elapsed_seconds\": 27.4030465609394,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "c3e1109ddbfddb974f92d2bf321dd3410263be57afaadf58f7e36a6865b65c27"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L1_32768/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"5eebd8dfecb6543e5c600924ee76cd63c67d47f946a646ab0fcebad7719b0a22\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "184bf814bc4fa6ff3d2d330025eae3602e7c53832df04e99f3e89b95685aead3"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L1_32768/evaluation.json": {
+    "content": "{\n  \"model\": \"L1_32768\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_32768/model.onnx\",\n  \"sha256\": \"5eebd8dfecb6543e5c600924ee76cd63c67d47f946a646ab0fcebad7719b0a22\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 16.216160206589848,\n  \"motion_seconds\": 4.031500864773989,\n  \"action_seconds\": 3.6079784920439124,\n  \"probe_seconds\": 6.325430889148265,\n  \"elapsed_seconds\": 30.436545663978904,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        1.0,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "fa88f18f13c56d1eaddb281993181164d43ce325766777a96cf3703004f0d328"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L1_49152/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"408ec055806afcfa3bc94a50d38f4ab46c3723e1c6f968902074cabf222f942b\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "3ec1803aff3cc1a961f148a857aa07f9f85b6f4889f836c9739bfe5b8375f654"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L1_49152/evaluation.json": {
+    "content": "{\n  \"model\": \"L1_49152\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_49152/model.onnx\",\n  \"sha256\": \"408ec055806afcfa3bc94a50d38f4ab46c3723e1c6f968902074cabf222f942b\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 12.41838999511674,\n  \"motion_seconds\": 3.5860933256335557,\n  \"action_seconds\": 2.5720139709301293,\n  \"probe_seconds\": 5.290925045032054,\n  \"elapsed_seconds\": 24.125295986887068,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        1.0,\n        30.0\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "1b42c5cf2e40360609b31a72bd84372149d6e9874fe9810d15eb9baf9b910ffe"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L1_65536/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"293140ef781687efde4599ea2594c7537c6880cabd5b0752c19986481b8c0216\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "f6f347e2987e3aa1f2c22809b17c0c9fb7a5e26e714f4b3c5e7cfcd4f49fbbcd"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L1_65536/evaluation.json": {
+    "content": "{\n  \"model\": \"L1_65536\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_65536/model.onnx\",\n  \"sha256\": \"293140ef781687efde4599ea2594c7537c6880cabd5b0752c19986481b8c0216\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 17.77761072013527,\n  \"motion_seconds\": 4.229457542765886,\n  \"action_seconds\": 4.153445036150515,\n  \"probe_seconds\": 6.541016156319529,\n  \"elapsed_seconds\": 32.97751736687496,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "5d5261218abbde6e484dc167a636deda2080eda4641ae7d44ef6686c6671cc88"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L1_81920/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"7830acb0e939b533dc8d6d2c06014e1ba51dcbf42b35dba0df71ad7a4150291a\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "07c11a5e975e3e218690055496a4b94746044e1ef41d97211d3b68e6f07fb22b"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L1_81920/evaluation.json": {
+    "content": "{\n  \"model\": \"L1_81920\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_81920/model.onnx\",\n  \"sha256\": \"7830acb0e939b533dc8d6d2c06014e1ba51dcbf42b35dba0df71ad7a4150291a\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 14.461629106197506,\n  \"motion_seconds\": 4.143548861145973,\n  \"action_seconds\": 3.3472239240072668,\n  \"probe_seconds\": 5.868940931279212,\n  \"elapsed_seconds\": 28.127956702839583,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        4\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        1.0,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "d06b2f2edb3cffd79778ce6fb1eb562023d6b450520e8464e8d9e210e3351d30"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L2_04096/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"31103c1fe748c17a3800add90b3747669b4008b3faebb5a68da7e4a4610dfcaf\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "8af62abac94fe4d7ef1e4d3997012cecf20d900f9ba57ee791030e7d05ede9bd"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L2_04096/evaluation.json": {
+    "content": "{\n  \"model\": \"L2_04096\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx\",\n  \"sha256\": \"31103c1fe748c17a3800add90b3747669b4008b3faebb5a68da7e4a4610dfcaf\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 20.584102642722428,\n  \"motion_seconds\": 4.528694475069642,\n  \"action_seconds\": 4.693249816074967,\n  \"probe_seconds\": 5.23077930836007,\n  \"elapsed_seconds\": 35.29664572700858,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        16\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "1a7f8126dfb6f463821a094c769a7929014866027fbdfc3f7fa97184d3341789"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L2_08192/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"6ad0a4f6b78db262ebf00f334cfc261de83e61e4003073795d7387fa6c66ffa8\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "a35d5ffe2dca591f6c10feac182855a5dcda3fd628d3c2408a3d4b765e6ede63"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L2_08192/evaluation.json": {
+    "content": "{\n  \"model\": \"L2_08192\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx\",\n  \"sha256\": \"6ad0a4f6b78db262ebf00f334cfc261de83e61e4003073795d7387fa6c66ffa8\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 18.157269187737256,\n  \"motion_seconds\": 4.37059114407748,\n  \"action_seconds\": 4.298212862107903,\n  \"probe_seconds\": 5.173058161046356,\n  \"elapsed_seconds\": 32.26622771611437,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        30.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "cb39f9a4e78a63f5a338381a9e47c332d4062d940ed9cbad9a304eece1811c56"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L2_16384/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"25341284a894d9f65db7108ca530f465234a38d270c1b0f3505b1e77d289a7ed\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "c127173482312209d596684a8e8bd4ab151b2aa2e971114baad9f2f90930d9e5"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L2_16384/evaluation.json": {
+    "content": "{\n  \"model\": \"L2_16384\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx\",\n  \"sha256\": \"25341284a894d9f65db7108ca530f465234a38d270c1b0f3505b1e77d289a7ed\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 23.13153183227405,\n  \"motion_seconds\": 5.249565450940281,\n  \"action_seconds\": 5.538096204865724,\n  \"probe_seconds\": 5.901370500214398,\n  \"elapsed_seconds\": 40.130206192843616,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "e9743b7d2a7b9412c8e0c9d9c37b4b9c287c9fcd4d3dbd2502826c1b47cb1e21"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L2_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"b5c909016000a97f6885e8df9cde3ecb09111995bd44a0709167e59e2eeab16e\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "b29b2d9e3e9c0c12a6509a8c59fb7697a20b9a1c3c8016048e49f97d53c25555"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L2_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"L2_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"b5c909016000a97f6885e8df9cde3ecb09111995bd44a0709167e59e2eeab16e\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 23.159778852015734,\n  \"motion_seconds\": 4.741874923929572,\n  \"action_seconds\": 5.342727445997298,\n  \"probe_seconds\": 5.530384453944862,\n  \"elapsed_seconds\": 39.060513507109135,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        300.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "9080342d6cc6bdeaafa69f5284aee2b99e1d44e425d4a89acc087b8f1b958cd5"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L2_32768/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"ca998171ac73087cb664848c91af71ba743567eb3a4e313b5d2b1e92d4914b86\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "74b5528f178d3b4426755fa622cfc1baa90397c39a24c60805e7f812eebb2053"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L2_32768/evaluation.json": {
+    "content": "{\n  \"model\": \"L2_32768\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_32768/model.onnx\",\n  \"sha256\": \"ca998171ac73087cb664848c91af71ba743567eb3a4e313b5d2b1e92d4914b86\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 26.37609786633402,\n  \"motion_seconds\": 4.59818024514243,\n  \"action_seconds\": 5.0689364220015705,\n  \"probe_seconds\": 5.42962638894096,\n  \"elapsed_seconds\": 41.73157224524766,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        30.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "d3ccdb2d40f5771876910d45a3b3d2afa7831f0c15ca43faae78a9e2d66a6845"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L2_49152/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"c427cb8a0e230993dff67c65c88dd6b1ffc90f37c97d0b41190d2cc44a95a58b\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "60667ab3a507d92fb2fb40a633fb43df27459383adec573a2b35844dfa6cfd3b"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L2_49152/evaluation.json": {
+    "content": "{\n  \"model\": \"L2_49152\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_49152/model.onnx\",\n  \"sha256\": \"c427cb8a0e230993dff67c65c88dd6b1ffc90f37c97d0b41190d2cc44a95a58b\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 29.329147292068228,\n  \"motion_seconds\": 6.8259258510079235,\n  \"action_seconds\": 6.566268882947043,\n  \"probe_seconds\": 9.52105178590864,\n  \"elapsed_seconds\": 52.763249445008114,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        300.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "02f751de4ea7156eca0e4da1188741c0be95a4a8f29ce216abc817c87aa4dd7c"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L2_65536/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"ac54422b1c24ce941c180ec6267d5309d267bcb6a049660651896567eb2bade7\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "b88658b81d7f099e626854a4a551b940a785f5b9bc99086a679ddfa627d0ed0e"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L2_65536/evaluation.json": {
+    "content": "{\n  \"model\": \"L2_65536\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_65536/model.onnx\",\n  \"sha256\": \"ac54422b1c24ce941c180ec6267d5309d267bcb6a049660651896567eb2bade7\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 30.56099308701232,\n  \"motion_seconds\": 4.52595535479486,\n  \"action_seconds\": 6.297418789938092,\n  \"probe_seconds\": 5.304069950710982,\n  \"elapsed_seconds\": 46.94537949282676,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        300.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        4\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "f219f8b5232b93aefccfa342b25efbb0878902003dc137632c54f71c46ab6271"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L2_81920/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"8e5cdc87d3e6ad0c5002923b69ef8a19113d34c62c8b3da56c9e975bae719de8\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "598ded439a39955d72b1a71f0de4f1bb46a2c8245f285495d05fee3c0fac29fe"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L2_81920/evaluation.json": {
+    "content": "{\n  \"model\": \"L2_81920\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_81920/model.onnx\",\n  \"sha256\": \"8e5cdc87d3e6ad0c5002923b69ef8a19113d34c62c8b3da56c9e975bae719de8\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 19.52320381766185,\n  \"motion_seconds\": 4.397595638409257,\n  \"action_seconds\": 4.140718539245427,\n  \"probe_seconds\": 5.9801373248919845,\n  \"elapsed_seconds\": 34.33718316303566,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        300.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        4\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "1aa1ef2918bbf08fd5826a96e4645d5a04fd198772e5ca0414bd60031780e08e"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L2_90112/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"89d171f577b33ed3e5fabe69e14cd49a44dfed7ddb10c4fd55ebe321433be291\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "9edfe9e8780bda2d83fcd6f8ab9b7124d81bfbf75891c5e6c60bbab8154cb985"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L2_90112/evaluation.json": {
+    "content": "{\n  \"model\": \"L2_90112\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_90112/model.onnx\",\n  \"sha256\": \"89d171f577b33ed3e5fabe69e14cd49a44dfed7ddb10c4fd55ebe321433be291\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 23.89774689404294,\n  \"motion_seconds\": 5.1880300850607455,\n  \"action_seconds\": 5.5577439879998565,\n  \"probe_seconds\": 6.372756808996201,\n  \"elapsed_seconds\": 41.31158638000488,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        300.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        4\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "b2237bf7a3b7883d348a8002ffe282fa0486c31ffe22d6c2b0f4f5b3835a5691"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L3_04096/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"279ca1e63b80d82641d2795736be620c3567f2c5ed1141ac0bd9a6c38fb40c63\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "01735b902d73365bc8842307e047f45652ddccd90daf002adf8e44208d65d8c9"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L3_04096/evaluation.json": {
+    "content": "{\n  \"model\": \"L3_04096\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx\",\n  \"sha256\": \"279ca1e63b80d82641d2795736be620c3567f2c5ed1141ac0bd9a6c38fb40c63\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 18.532856394071132,\n  \"motion_seconds\": 4.214119856245816,\n  \"action_seconds\": 4.044738740194589,\n  \"probe_seconds\": 5.180586542934179,\n  \"elapsed_seconds\": 32.226341226138175,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "97eeaf1cc305e8ae75b855e5659c0d424ec08561ab28947eefeadb7325aa864e"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L3_08192/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"ab93fdc03d42f937dd2dbdcb0a01495fa4923855f4312f768ae7c7026cb34cad\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "8c372ab8d7b045731bf061fccfc515fcca4354f4c9d1cf29c67b747983c6f416"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L3_08192/evaluation.json": {
+    "content": "{\n  \"model\": \"L3_08192\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx\",\n  \"sha256\": \"ab93fdc03d42f937dd2dbdcb0a01495fa4923855f4312f768ae7c7026cb34cad\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 24.6913928729482,\n  \"motion_seconds\": 5.667779773008078,\n  \"action_seconds\": 5.669802848715335,\n  \"probe_seconds\": 8.253713145852089,\n  \"elapsed_seconds\": 44.61781670432538,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "fc20e37ad644a930ba077bd78ce1b45560db3fad000031d58b498be504d4224d"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L3_16384/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"499b8e08b5df382d7c33b0985c7a360262c992d2aafe94b4e1dcf6b01701d50f\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "42834e14a92d7859b6d1f95d5bfd1f04dc4c4a5901cc7eb38dbeb16a58ae260e"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L3_16384/evaluation.json": {
+    "content": "{\n  \"model\": \"L3_16384\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx\",\n  \"sha256\": \"499b8e08b5df382d7c33b0985c7a360262c992d2aafe94b4e1dcf6b01701d50f\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 23.294782406184822,\n  \"motion_seconds\": 5.299041912890971,\n  \"action_seconds\": 5.701357519254088,\n  \"probe_seconds\": 5.8428802052512765,\n  \"elapsed_seconds\": 40.41968582384288,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        4\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "bab6dd50d154f79ab76a6bc695d572234f8b4d97f65e8caa36c3dddb36df0844"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L3_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"c5a0abe508e18d5c9c8e3f0e5c907ac0ac706a0d4d2ccbe4c438b4b2b7762d70\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "65c4a5f75ab94227aaa8632d48f7e275a8acdd77a22c35a5f5bf237e0ea9f1a0"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L3_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"L3_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"c5a0abe508e18d5c9c8e3f0e5c907ac0ac706a0d4d2ccbe4c438b4b2b7762d70\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 18.717260738369077,\n  \"motion_seconds\": 4.4014581348747015,\n  \"action_seconds\": 4.353652938269079,\n  \"probe_seconds\": 5.929131629411131,\n  \"elapsed_seconds\": 33.69729462917894,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        4\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "bb11c5d40cb7738fe8e7d629b7d1f51557cf24dc57f959a37f0a69de2dc035f4"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L3_32768/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"8e8a410752e3c85934b5f5fb04a5af54fbe33e42165fe7f024c3c77b7b362ceb\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "d098593fbba064af68629ccca7b21857788302955e39570c0b575ab02ee23e8d"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L3_32768/evaluation.json": {
+    "content": "{\n  \"model\": \"L3_32768\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_32768/model.onnx\",\n  \"sha256\": \"8e8a410752e3c85934b5f5fb04a5af54fbe33e42165fe7f024c3c77b7b362ceb\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 27.61349283484742,\n  \"motion_seconds\": 4.745413516648114,\n  \"action_seconds\": 5.259511166717857,\n  \"probe_seconds\": 5.607622340787202,\n  \"elapsed_seconds\": 43.48709337692708,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "91d2d51ec58bcc9b37b50ca2b5e4453fa6b91c29329ae3fbfe3f4a9ecd170ee2"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L3_49152/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"bdf42b9bfff45334cf305f90276c135cb33c9e3fd3b18630758a280ec5948234\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "8354b792042e6c3c1d1a13fa5344be063342eaa35ce68d0e447e3aed16f29dc6"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L3_49152/evaluation.json": {
+    "content": "{\n  \"model\": \"L3_49152\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_49152/model.onnx\",\n  \"sha256\": \"bdf42b9bfff45334cf305f90276c135cb33c9e3fd3b18630758a280ec5948234\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 22.95016861986369,\n  \"motion_seconds\": 4.702616287395358,\n  \"action_seconds\": 4.421570062171668,\n  \"probe_seconds\": 5.788825334049761,\n  \"elapsed_seconds\": 38.19631248386577,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "428f11a9c733bb448e7e844f50e5877c1526a0ca0e94f087e5c62d8a598f2f35"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L3_65536/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"e6a58e6248ffedf023836a326e5e4e2c5a38f0a88982f07d579d55bb6261dfc9\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "8139291b2b0d4ddf58b4f5cbb2272dec1867ac21f17e113ec7dca56d7efe03fa"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L3_65536/evaluation.json": {
+    "content": "{\n  \"model\": \"L3_65536\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_65536/model.onnx\",\n  \"sha256\": \"e6a58e6248ffedf023836a326e5e4e2c5a38f0a88982f07d579d55bb6261dfc9\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 30.718522598035634,\n  \"motion_seconds\": 6.026301478035748,\n  \"action_seconds\": 6.587263404391706,\n  \"probe_seconds\": 6.386954579036683,\n  \"elapsed_seconds\": 50.00416474696249,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        4\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "f752c70a6636da81b09447f51cce74c0537baaf6da113e2d197cff013267def2"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L3_81920/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"11928a7e008843ca5bc6884b619f7494ce42b06abdc9bc7a9cb86649bf63ba78\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "68a657c5085d8c50aa9e9c9ea0f3cf81ade1d607f3a8124d06431ffd0c788a98"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L3_81920/evaluation.json": {
+    "content": "{\n  \"model\": \"L3_81920\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_81920/model.onnx\",\n  \"sha256\": \"11928a7e008843ca5bc6884b619f7494ce42b06abdc9bc7a9cb86649bf63ba78\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 27.540711658075452,\n  \"motion_seconds\": 5.685783412773162,\n  \"action_seconds\": 5.99065734166652,\n  \"probe_seconds\": 9.891393232159317,\n  \"elapsed_seconds\": 49.48658611997962,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        4\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "df723959572cc948db6094db259052a258aa515198fb137bde844a0d238a6005"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L3_94208/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"4f97dd235faeaff48ebd3d83702fd35a696b9d99dd782ae1e9ffd4a91020eeaa\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "794644a9836cb521a174be56dfcdfbc45feb81b092596ccda5b0f69bdfee9404"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L3_94208/evaluation.json": {
+    "content": "{\n  \"model\": \"L3_94208\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_94208/model.onnx\",\n  \"sha256\": \"4f97dd235faeaff48ebd3d83702fd35a696b9d99dd782ae1e9ffd4a91020eeaa\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 21.53717450099066,\n  \"motion_seconds\": 4.69220285769552,\n  \"action_seconds\": 4.9938778057694435,\n  \"probe_seconds\": 6.020112304016948,\n  \"elapsed_seconds\": 37.54002634296194,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        4\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "53de728c9849c98a39dbc2ddc070e5f7839f6b989d819c899c760bf8d1d33dad"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L4_04096/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"89cbc3847284789f1f6772c577e58e13dcf31eaede090dd2e05b04e386b7ea2f\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "3dab73adb7b72550e6f7acf5a4b016f4d82ee18b114104df70b773475e54b52f"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L4_04096/evaluation.json": {
+    "content": "{\n  \"model\": \"L4_04096\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx\",\n  \"sha256\": \"89cbc3847284789f1f6772c577e58e13dcf31eaede090dd2e05b04e386b7ea2f\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 19.147986738942564,\n  \"motion_seconds\": 4.386467465665191,\n  \"action_seconds\": 4.380815159063786,\n  \"probe_seconds\": 5.469316277187318,\n  \"elapsed_seconds\": 33.62414136901498,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "7accfbb55f7db17975e3ab921608fa141266cfe68c9f7579b6604baae1b05862"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L4_08192/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"3d3add37fea692ab8cdc36a2aeee3122772be905f6b8ad999126fd416eb79dbf\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "78210934bd55fc615c45fc3a5e6d06f9ddf7465f848dba9e8e89949b52e672bb"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L4_08192/evaluation.json": {
+    "content": "{\n  \"model\": \"L4_08192\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx\",\n  \"sha256\": \"3d3add37fea692ab8cdc36a2aeee3122772be905f6b8ad999126fd416eb79dbf\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 19.063195338938385,\n  \"motion_seconds\": 4.18112468207255,\n  \"action_seconds\": 3.968940684106201,\n  \"probe_seconds\": 5.284519446082413,\n  \"elapsed_seconds\": 32.78797825006768,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "6d4e6e00ba579b4638e91c223776fc9eb4fd82b047d5b5e94220b6e651f71538"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L4_16384/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"ad4c50faf6f9d88e7cb54370c931869c59b94fd4fa49c70d9fa712508441914c\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "4a1ff1cb0f586fce123fe00341f968ef41d27b81581b2301fe993f227eac01a5"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L4_16384/evaluation.json": {
+    "content": "{\n  \"model\": \"L4_16384\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx\",\n  \"sha256\": \"ad4c50faf6f9d88e7cb54370c931869c59b94fd4fa49c70d9fa712508441914c\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 28.05307447304949,\n  \"motion_seconds\": 6.285299532115459,\n  \"action_seconds\": 6.180539182852954,\n  \"probe_seconds\": 10.376686507835984,\n  \"elapsed_seconds\": 51.297516060993075,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        30.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "938c55ed9d10af69d1b0cdf17543edc965a84e2b5913e2d4fc70557f8a546749"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L4_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"4c402bf14d39a060b238158f70c9d3ba7679044ee77ab8a1c4a8465c0e6671e1\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "2f49120063720cd4757f611d3c51c639ede7ec20a6d3f9013fa35f170db5323d"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L4_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"L4_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"4c402bf14d39a060b238158f70c9d3ba7679044ee77ab8a1c4a8465c0e6671e1\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 19.673331197351217,\n  \"motion_seconds\": 5.489196597132832,\n  \"action_seconds\": 6.0424361131154,\n  \"probe_seconds\": 6.021523647941649,\n  \"elapsed_seconds\": 37.50340083707124,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "428f78562ee9204244b457f23d62938d5f85cb3b1a57cc61900c84299e8fc1f7"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L4_32768/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"2d9783f9f731e60dbd59ac616488584c59a5e94b3add4c6763f42a785b923eff\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "c02b040949d399f3fa0d6278a0d05fd7cbe703b4f4bd69c34b9339f27b7ec205"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L4_32768/evaluation.json": {
+    "content": "{\n  \"model\": \"L4_32768\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_32768/model.onnx\",\n  \"sha256\": \"2d9783f9f731e60dbd59ac616488584c59a5e94b3add4c6763f42a785b923eff\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 30.529581882990897,\n  \"motion_seconds\": 4.737784401979297,\n  \"action_seconds\": 5.899014258757234,\n  \"probe_seconds\": 8.75235200021416,\n  \"elapsed_seconds\": 50.20728164119646,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "ad2fd6fa1af68687388571128b49f7ade266a3c9b6c8e07059a5dd2d3449bb7a"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L4_49152/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"2abf0d95cf266fa96c78b36f80b428adfe3849b9a81cba9f0adff5673b289465\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "b598c83790c73dfdd59dd686b3cb8743975eba8d80e9ba3f1fb578e3dfd54e15"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L4_49152/evaluation.json": {
+    "content": "{\n  \"model\": \"L4_49152\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_49152/model.onnx\",\n  \"sha256\": \"2abf0d95cf266fa96c78b36f80b428adfe3849b9a81cba9f0adff5673b289465\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 29.41108336788602,\n  \"motion_seconds\": 6.982414075173438,\n  \"action_seconds\": 6.585399391129613,\n  \"probe_seconds\": 9.911936425138265,\n  \"elapsed_seconds\": 53.32498138700612,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "42c13da7ce0349a28059ee816249eb6fbd6aa20b488a4237b65097abfc98bf31"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L4_65536/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"48b8bd2f2bd0fb7afd38f03477b10209edc8b3a48abf8f43cb0037a0d4cc8ba0\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "b812d624ec602ef0a48d651de48a9259c2c26a3df244b8db2fab8059c38ee755"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L4_65536/evaluation.json": {
+    "content": "{\n  \"model\": \"L4_65536\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_65536/model.onnx\",\n  \"sha256\": \"48b8bd2f2bd0fb7afd38f03477b10209edc8b3a48abf8f43cb0037a0d4cc8ba0\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 19.17659659916535,\n  \"motion_seconds\": 5.12645214330405,\n  \"action_seconds\": 5.067460783757269,\n  \"probe_seconds\": 5.805289906915277,\n  \"elapsed_seconds\": 35.431277009192854,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "342595ae221e58293a2ea3f473f5259704edf288efbfad0175e5014af9704eba"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L4_81920/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"adb62c696e31e397fd5aeabef1a732dd051506945f379e97b01a878424c403d0\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "1ed0a2d9e336c1508e99060d296100822ff9cd9f4c34ab64b35fc938ad5468da"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L4_81920/evaluation.json": {
+    "content": "{\n  \"model\": \"L4_81920\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_81920/model.onnx\",\n  \"sha256\": \"adb62c696e31e397fd5aeabef1a732dd051506945f379e97b01a878424c403d0\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 18.197586614638567,\n  \"motion_seconds\": 4.424864434171468,\n  \"action_seconds\": 4.0753782582469285,\n  \"probe_seconds\": 5.344526007305831,\n  \"elapsed_seconds\": 32.44333458924666,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "a04ccf1c8f2976b5626e499482ed4ae1ca5a712a0961d5d209d4072211a10369"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L4_88064/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"89447778af6de8135f6318dd0769f302477b0a9e819822292bc1c20f76769200\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "042325c5cecbd2849cb11aa3727242a620a9063f1a4190b91516c53c164a68f9"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/L4_88064/evaluation.json": {
+    "content": "{\n  \"model\": \"L4_88064\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_88064/model.onnx\",\n  \"sha256\": \"89447778af6de8135f6318dd0769f302477b0a9e819822292bc1c20f76769200\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 20.69367012102157,\n  \"motion_seconds\": 4.638569462113082,\n  \"action_seconds\": 4.6541391662321985,\n  \"probe_seconds\": 5.219742093235254,\n  \"elapsed_seconds\": 35.575291419867426,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "29e7429a1e68ee0261f41090014838d0c3d5cf6e14d0124047972b6856a75677"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X1_04096/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"12c34b9db4c0d1f6aa1551c10b59cdeb9f537bdfbbb490042c362afe13028b02\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "c31f0add77d47b3d339bcbe51d15afcbb49a43ea8733e1640f2b6c302d889922"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X1_04096/evaluation.json": {
+    "content": "{\n  \"model\": \"X1_04096\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X1/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx\",\n  \"sha256\": \"12c34b9db4c0d1f6aa1551c10b59cdeb9f537bdfbbb490042c362afe13028b02\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 62.48779563512653,\n  \"motion_seconds\": 16.379271036945283,\n  \"action_seconds\": 7.940974570810795,\n  \"probe_seconds\": 8.57137756794691,\n  \"elapsed_seconds\": 95.99400470405817,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "f320fefe2b1bb208b41358b6f6a01cd27acef17d53b5b549d9b904d2441ae3ac"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X1_08192/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"282d61d3d5d2f76168dae604b80698cdb932c2e41fc6a64137ecf3cf3329327f\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "5764c9dcc8b1cabd3068c4516502c971dd0df36668580789ffd5637df58564ea"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X1_08192/evaluation.json": {
+    "content": "{\n  \"model\": \"X1_08192\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X1/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx\",\n  \"sha256\": \"282d61d3d5d2f76168dae604b80698cdb932c2e41fc6a64137ecf3cf3329327f\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 13.139943316113204,\n  \"motion_seconds\": 5.438157218042761,\n  \"action_seconds\": 6.600505540147424,\n  \"probe_seconds\": 5.142086906824261,\n  \"elapsed_seconds\": 30.624182370025665,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "d78cc7b4af9ac4fd72d01197c768164c3d5396db2fb4f796236b9854ca28740e"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X1_16384/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"8243bca456de3cc1d596ce5fb837042722d61384befd7d6630a2e6cb05f95f86\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "0c9abb8ee385278c92545ad837270eff41e737227656fad01f47715a34e0e0ec"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X1_16384/evaluation.json": {
+    "content": "{\n  \"model\": \"X1_16384\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X1/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx\",\n  \"sha256\": \"8243bca456de3cc1d596ce5fb837042722d61384befd7d6630a2e6cb05f95f86\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 12.186624402180314,\n  \"motion_seconds\": 4.908292911015451,\n  \"action_seconds\": 5.636773674748838,\n  \"probe_seconds\": 5.244423197582364,\n  \"elapsed_seconds\": 28.235771893989295,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        30.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "2490ed3129a9683bad2eb8f33c52ae2fc4b51602aca32a88159f467a5fe40587"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X1_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"44867c285539a55576df925d5aab4a8b9d222659c925def41554b5925b262a9a\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "d2e3ed506fbd2e02004cce2391fc0bc8d83ffd3c7accc16b61ac55dac08ed131"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X1_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"X1_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X1/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"44867c285539a55576df925d5aab4a8b9d222659c925def41554b5925b262a9a\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 11.139672857243568,\n  \"motion_seconds\": 5.118875730317086,\n  \"action_seconds\": 5.662105965893716,\n  \"probe_seconds\": 5.15668033901602,\n  \"elapsed_seconds\": 27.325484998058528,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        30.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "235b9413a1ca809d9cf4e47e7f36c391676140e9833fdaae681ca96e14c17c7d"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X2_04096/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"0ffe99b91c9dc3615c96385b26ab9cd8c6aee671f93538f5122299e1fe391f79\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "a4512f026838e938d8642a680fd7da80a75c2b977ceac50a11eec123a34736ed"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X2_04096/evaluation.json": {
+    "content": "{\n  \"model\": \"X2_04096\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X2/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx\",\n  \"sha256\": \"0ffe99b91c9dc3615c96385b26ab9cd8c6aee671f93538f5122299e1fe391f79\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 19.72501065582037,\n  \"motion_seconds\": 5.857597692869604,\n  \"action_seconds\": 7.128139792941511,\n  \"probe_seconds\": 5.505207939073443,\n  \"elapsed_seconds\": 38.51417202083394,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        4\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "d3e3b7818672f69861d4d31ceb766a1f2856466b9619c8903c3808c6c4ca341b"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X2_08192/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"57b582401ffca70c9eff993ca208592cddcf1edf7a484825447fabc5f4e9821a\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "1f980bcb57e4b02f659e585a1c577273d09bb625344603a770eb77879d656259"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X2_08192/evaluation.json": {
+    "content": "{\n  \"model\": \"X2_08192\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X2/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx\",\n  \"sha256\": \"57b582401ffca70c9eff993ca208592cddcf1edf7a484825447fabc5f4e9821a\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 17.611099736765027,\n  \"motion_seconds\": 5.840060469694436,\n  \"action_seconds\": 7.187701037153602,\n  \"probe_seconds\": 5.288065878674388,\n  \"elapsed_seconds\": 36.27586976112798,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        48,\n        16\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "54a2856acdc010aded05dd087bc6464c92246d2baca8cfefd45b492b4e320450"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X2_16384/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"738b58a264ab01bd2a1c4c3542c50b55a53d6d184d9afa9816f3e40d97653a7b\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "ff32aec680a544a49fbd67fe7da0bb4b0f6b77ceb9200c0670a459b6fde5affa"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X2_16384/evaluation.json": {
+    "content": "{\n  \"model\": \"X2_16384\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X2/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx\",\n  \"sha256\": \"738b58a264ab01bd2a1c4c3542c50b55a53d6d184d9afa9816f3e40d97653a7b\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 21.722433133982122,\n  \"motion_seconds\": 6.401555201970041,\n  \"action_seconds\": 8.66671777004376,\n  \"probe_seconds\": 5.209427999332547,\n  \"elapsed_seconds\": 42.336808264721185,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        16\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "480538bd872ca3d42e3893c06324ce30f9fff6532686433ee03cd90abd638441"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X2_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"bca20adee8d932e1e449432975544651030a49fef2db3e6849f493952d069b21\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "e4dd5d605d24c8032430c43923ee32d7dfc7323001dcb0ba512194ea77ed1442"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X2_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"X2_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X2/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"bca20adee8d932e1e449432975544651030a49fef2db3e6849f493952d069b21\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 26.743826097343117,\n  \"motion_seconds\": 7.44163792161271,\n  \"action_seconds\": 9.518822514917701,\n  \"probe_seconds\": 9.258585850708187,\n  \"elapsed_seconds\": 53.34454698814079,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        16\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        32\n      ]\n    }\n  }\n}\n",
+    "sha256": "47fd407f5f565dfb345ca71c80d8f14c70c6dd2bfff9f85e0f5412c11991e8bf"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X3_04096/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"41c5aca5c70dfde2d75d43625afb9865871b305cceda6007719beee5a137d542\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "7ad4eed106ae046015edaf0bd9830308619dce9d4d8323f2b09c8b2dc7bf0ede"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X3_04096/evaluation.json": {
+    "content": "{\n  \"model\": \"X3_04096\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X3/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx\",\n  \"sha256\": \"41c5aca5c70dfde2d75d43625afb9865871b305cceda6007719beee5a137d542\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 13.546927547082305,\n  \"motion_seconds\": 5.383619079831988,\n  \"action_seconds\": 6.516967065166682,\n  \"probe_seconds\": 5.160695116966963,\n  \"elapsed_seconds\": 30.881000528112054,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "e7afc7b0b1e750c5a5e2e08d347fd6483639f25ac9ac8ada175d91ea8d6e052d"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X3_08192/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"302048d47e12b2bb19657936486c0fcdc77df58053b4ae8ac3afe55a45d06a30\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "f4329b7ff71da8868466ca62fa54b6430a0c8badf5c072b03207bd3e6674d53e"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X3_08192/evaluation.json": {
+    "content": "{\n  \"model\": \"X3_08192\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X3/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx\",\n  \"sha256\": \"302048d47e12b2bb19657936486c0fcdc77df58053b4ae8ac3afe55a45d06a30\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 11.828435935080051,\n  \"motion_seconds\": 4.9996818150393665,\n  \"action_seconds\": 5.6355208973400295,\n  \"probe_seconds\": 5.396874820813537,\n  \"elapsed_seconds\": 28.166167285759002,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "3c9ca5dd59d7efddfedf805b3279cf42c2dd3224db306994dd42397ebce7affc"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X3_16384/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"db0cfe5ed0cfa320fa76a97bd86c423fae53db784403c148f39bb4e0a1099458\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "e6f03646d8703a3ec94449f818fe9e66641d70c472f491abe5a02989ceb20af8"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X3_16384/evaluation.json": {
+    "content": "{\n  \"model\": \"X3_16384\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X3/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx\",\n  \"sha256\": \"db0cfe5ed0cfa320fa76a97bd86c423fae53db784403c148f39bb4e0a1099458\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 13.019619551952928,\n  \"motion_seconds\": 5.433659995906055,\n  \"action_seconds\": 6.76076283166185,\n  \"probe_seconds\": 5.2181937620043755,\n  \"elapsed_seconds\": 30.701179428957403,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        48,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "2b4439c8900aacbfb66a693ef2f6be595b1097a452fb8f3b6bfa15d2099429ae"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X3_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"84c2a4b9945ee4e0305023ddac6772a4561ea16f7d401969dad016fce8aec982\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "50ee2d287f01cb0b556ce33c101136d7843a20f93be5f9cd65da2962f1400225"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X3_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"X3_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X3/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"84c2a4b9945ee4e0305023ddac6772a4561ea16f7d401969dad016fce8aec982\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 12.114860907196999,\n  \"motion_seconds\": 5.265215239021927,\n  \"action_seconds\": 5.793514236342162,\n  \"probe_seconds\": 5.467952634673566,\n  \"elapsed_seconds\": 28.933137759100646,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "c95e89a33d6d7efd4fdcfa0fe661219472e2e9036da69f98c3143a117b93a12f"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X4_04096/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"bbcc0fde5cade4d6cec77f1f377562d9b238a3181704c90d58060fb7952b0904\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "9fc1152206b0737ec1fa4a20950024abf71e344d43b2c1ae0429f19ad63bb87c"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X4_04096/evaluation.json": {
+    "content": "{\n  \"model\": \"X4_04096\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X4/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx\",\n  \"sha256\": \"bbcc0fde5cade4d6cec77f1f377562d9b238a3181704c90d58060fb7952b0904\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 19.2540641608648,\n  \"motion_seconds\": 4.581298706121743,\n  \"action_seconds\": 4.081920421216637,\n  \"probe_seconds\": 5.241409184411168,\n  \"elapsed_seconds\": 33.429451803676784,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        30.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "f3419ce4718962ebb241750fc226163466191d53cd7913e72da4e97aa6342642"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X4_08192/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"956bad024c339982a094fd204ddd9f233ab705a7eb0a1c7f6678d74e8d75b08f\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "f964f80454b2dbaac930ba046b30c3f1fe77afcd3e9be13e293df7c30604db69"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X4_08192/evaluation.json": {
+    "content": "{\n  \"model\": \"X4_08192\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X4/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx\",\n  \"sha256\": \"956bad024c339982a094fd204ddd9f233ab705a7eb0a1c7f6678d74e8d75b08f\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 23.822193766012788,\n  \"motion_seconds\": 4.778362019918859,\n  \"action_seconds\": 5.332016556058079,\n  \"probe_seconds\": 6.346279500052333,\n  \"elapsed_seconds\": 40.566809565760195,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        4\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "7d17f525a6b2b0f04bafb37b9cab16dd918b44f7ab05a4abc50f954472425983"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X4_16384/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"928910943c7e1f4f123f97e1ac6bd702d7a3d864001c6559c942c865dde5ec4f\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "e1c622c943143f0ac130e977d9edacb56e45e36a19bef960ae75ab44060341d4"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X4_16384/evaluation.json": {
+    "content": "{\n  \"model\": \"X4_16384\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X4/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx\",\n  \"sha256\": \"928910943c7e1f4f123f97e1ac6bd702d7a3d864001c6559c942c865dde5ec4f\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 19.835204315837473,\n  \"motion_seconds\": 4.6439257599413395,\n  \"action_seconds\": 4.576166306156665,\n  \"probe_seconds\": 6.022123174276203,\n  \"elapsed_seconds\": 35.35692521883175,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "4fe2ddcbe4a61b21a3009507448b61f75886cc246ec06f310b264d8658da82d9"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X4_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"94d7c590f4fb40c337b8ae1bed717fd50947ed165532ec89f48630ea24723a01\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "d6d72b1c4df433b7d6232eae1071a7adc15c98d0f3b4139dff804867ef3b40c9"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X4_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"X4_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X4/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"94d7c590f4fb40c337b8ae1bed717fd50947ed165532ec89f48630ea24723a01\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 18.13140252791345,\n  \"motion_seconds\": 4.444494367111474,\n  \"action_seconds\": 4.155777886044234,\n  \"probe_seconds\": 5.206075774971396,\n  \"elapsed_seconds\": 32.17985601397231,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "a890a10525f553b4c394e9ba4ef5638316c9b43b8790d7e0ca8de9333cb42e46"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X5_04096/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"5ec5504cd644f564c130a65e6bc21a2502138550d573f29c8c6c0f17604f1e32\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "a2c28c0a8e19106ea5485ab133e65f62a0d930f23cb190a393c59d109eb51487"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X5_04096/evaluation.json": {
+    "content": "{\n  \"model\": \"X5_04096\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X5/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx\",\n  \"sha256\": \"5ec5504cd644f564c130a65e6bc21a2502138550d573f29c8c6c0f17604f1e32\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 13.716194964013994,\n  \"motion_seconds\": 3.9136784030124545,\n  \"action_seconds\": 3.1753559173084795,\n  \"probe_seconds\": 5.208376029971987,\n  \"elapsed_seconds\": 26.260466837789863,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "6c86af9045d6a654fd8b15194b4dc4c43f2d0416afc2063bd791cdfe5aa3772f"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X5_08192/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"68ea014f850a3992c6f4a49c7d765bd1d7001f546eaff1ecb64b0d48b5a64d7d\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "00570613cb9ff4161d2c07387335824091b46613f5918ac0723ccaf4a7fb90f7"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X5_08192/evaluation.json": {
+    "content": "{\n  \"model\": \"X5_08192\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X5/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx\",\n  \"sha256\": \"68ea014f850a3992c6f4a49c7d765bd1d7001f546eaff1ecb64b0d48b5a64d7d\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 12.085800813045353,\n  \"motion_seconds\": 3.634174116421491,\n  \"action_seconds\": 2.62981497682631,\n  \"probe_seconds\": 5.285408955067396,\n  \"elapsed_seconds\": 23.89917451608926,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "84d4d78d70c6561b6ab0cfff6a9fd701ffef46f824fb3835446ffd03883317fe"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X5_16384/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"e1ecdfe69642486208fcb113e5b2264b4a7b46fd129f7b3ae9e244065bddb716\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "d8e50bb56167d49ef52f4f7c69d2c23a4a1dc97677a59129adcd84a06b29f6a6"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X5_16384/evaluation.json": {
+    "content": "{\n  \"model\": \"X5_16384\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X5/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx\",\n  \"sha256\": \"e1ecdfe69642486208fcb113e5b2264b4a7b46fd129f7b3ae9e244065bddb716\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 13.524293151684105,\n  \"motion_seconds\": 3.8225837922655046,\n  \"action_seconds\": 3.107317489106208,\n  \"probe_seconds\": 6.416378466878086,\n  \"elapsed_seconds\": 27.120952917728573,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        1.0,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "4cb4e6177c76410340b994ca8ff3f99ea31b0e98530ed8305523b58da8630a7d"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X5_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"5b1fcbbb06cba59230d03af26d29e2844de47bec09fd236f5c91ebef2d6314e1\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "9864319e0df81168e808a813d6f767515b7bf7a0a85b6a51dda4f9c9eeb356df"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X5_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"X5_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X5/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"5b1fcbbb06cba59230d03af26d29e2844de47bec09fd236f5c91ebef2d6314e1\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 11.221328306011856,\n  \"motion_seconds\": 3.669001216068864,\n  \"action_seconds\": 2.6021513240411878,\n  \"probe_seconds\": 5.879273511003703,\n  \"elapsed_seconds\": 23.58961644489318,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        1.0,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        1.0,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "e822610ff3d266b131bd01f02bf72485f1dc79687d4e9e2d2dfdb9a521cf626d"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X6_04096/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"024d3e8241e94cb8ad0b7a8f62422b2406d9087568beebb19a04e6c8d4f11b9b\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "aabfc3567138d765d36129bf9a2f202c79835c64b93ffc05bd585c61c30c759d"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X6_04096/evaluation.json": {
+    "content": "{\n  \"model\": \"X6_04096\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X6/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx\",\n  \"sha256\": \"024d3e8241e94cb8ad0b7a8f62422b2406d9087568beebb19a04e6c8d4f11b9b\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 21.273763625882566,\n  \"motion_seconds\": 4.58706871420145,\n  \"action_seconds\": 4.782368084881455,\n  \"probe_seconds\": 5.228022337891161,\n  \"elapsed_seconds\": 36.16860257880762,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        1.0,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "ffd3d736240cfc8bbaf90a7c66df6e27b27f1b013898fef1fe67efdd80491468"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X6_08192/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"28b1a4341b2ec9c6e0c5479040142b967bc7fd71de97f16aa6b67e67ce131fb1\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "68d423d4722df74d07a9ccf455a00302896775177fa5906bf8d42a8ccfd08eca"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X6_08192/evaluation.json": {
+    "content": "{\n  \"model\": \"X6_08192\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X6/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx\",\n  \"sha256\": \"28b1a4341b2ec9c6e0c5479040142b967bc7fd71de97f16aa6b67e67ce131fb1\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 21.94449779111892,\n  \"motion_seconds\": 4.437066738028079,\n  \"action_seconds\": 4.615748750045896,\n  \"probe_seconds\": 5.398522238712758,\n  \"elapsed_seconds\": 36.67987025389448,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "94d7f6900690d2f6b837df890430f689158e83b872a65096a1f8008ffa34345e"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X6_16384/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"a1f458ad5d894b44a62943267c76daff4ebfa44e0fd8e6158189bdf3c2e577e4\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "16c730c8da31380d9314aba5a2c5773b3166c44f3270621153e7fbc1b9208004"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X6_16384/evaluation.json": {
+    "content": "{\n  \"model\": \"X6_16384\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X6/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx\",\n  \"sha256\": \"a1f458ad5d894b44a62943267c76daff4ebfa44e0fd8e6158189bdf3c2e577e4\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 20.766973928082734,\n  \"motion_seconds\": 4.740837589837611,\n  \"action_seconds\": 4.918534135911614,\n  \"probe_seconds\": 5.342047255951911,\n  \"elapsed_seconds\": 36.03140409430489,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "dbbb50e6a789313d030bd24e7a3d9c400b6855e27913f3652b6ed20e47eb52f9"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X6_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"87984ef9f78299e1bad620ec11e473cdc7144bfb2b3c2875e915a62a1c241771\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "ad3c2bb654f3753d1f0c5bc19ef826f3d792a1627e0da43cd90d4cd749c8c6aa"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X6_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"X6_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X6/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"87984ef9f78299e1bad620ec11e473cdc7144bfb2b3c2875e915a62a1c241771\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 18.21116700116545,\n  \"motion_seconds\": 4.490687482059002,\n  \"action_seconds\": 4.601388509850949,\n  \"probe_seconds\": 5.4416673486121,\n  \"elapsed_seconds\": 33.055755271110684,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "f853c213f4fa3e286194f3381b2c8f8bcb988285f02b1ca36661501e45234542"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X7_04096/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"734a677c0729788ea37842e4494c6ae76ff3a8ad572d4317d3b268c017f7d99c\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "ccccbaa15742b078329991b58faf82191c4ef98af6bc42f2c6b269330cc5c808"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X7_04096/evaluation.json": {
+    "content": "{\n  \"model\": \"X7_04096\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X7/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx\",\n  \"sha256\": \"734a677c0729788ea37842e4494c6ae76ff3a8ad572d4317d3b268c017f7d99c\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 24.16407525492832,\n  \"motion_seconds\": 6.318754140287638,\n  \"action_seconds\": 7.5295679229311645,\n  \"probe_seconds\": 7.194163854699582,\n  \"elapsed_seconds\": 45.6783859427087,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "957b53c2eb691b2695bdee4b34de8879285d0f5e30a958a6d651f6af650f8539"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X7_08192/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"c79af9612eaa9c98ae2a01f300860a2da6cd64d6dd1be9e861f3b3027ffcdda6\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "d3f0eaf87600a78711fee9a45a7fb04841a46b5ab255fcd311a28c3a6a9c81d3"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X7_08192/evaluation.json": {
+    "content": "{\n  \"model\": \"X7_08192\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X7/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx\",\n  \"sha256\": \"c79af9612eaa9c98ae2a01f300860a2da6cd64d6dd1be9e861f3b3027ffcdda6\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 18.243158175144345,\n  \"motion_seconds\": 5.116801217664033,\n  \"action_seconds\": 5.130972171202302,\n  \"probe_seconds\": 5.704016931820661,\n  \"elapsed_seconds\": 34.54322711704299,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "8e1b49c7f539f1e22869f01342998703d6454b1dfe7540955bde2c8271d0c527"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X7_16384/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"14b6aec1bae3b168dbdc7e81f1d4bd6e99d513bd337e75366c699c053a79ebbc\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "82074315c3c6b3d7a5c4e979acdcc7b9e8a6bd1fed3c058afbebc8516f3e7270"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X7_16384/evaluation.json": {
+    "content": "{\n  \"model\": \"X7_16384\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X7/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx\",\n  \"sha256\": \"14b6aec1bae3b168dbdc7e81f1d4bd6e99d513bd337e75366c699c053a79ebbc\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 24.492990193888545,\n  \"motion_seconds\": 6.09938013413921,\n  \"action_seconds\": 6.634712186874822,\n  \"probe_seconds\": 7.779501071199775,\n  \"elapsed_seconds\": 45.500908327056095,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        4\n      ]\n    }\n  }\n}\n",
+    "sha256": "10abf021cf606bf121878c10f307cc11024a7896aa15c18625dffc4cbc98da61"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X7_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"85d433aa96ffe460046f0bb810baa34ed81f704f80a8cb78d1b6bc2866ecaeec\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "3bc7d75c5fff63885ebba86a7dee14bee39361d8268a8e1e727fdba04467f233"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X7_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"X7_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X7/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"85d433aa96ffe460046f0bb810baa34ed81f704f80a8cb78d1b6bc2866ecaeec\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 25.591394061222672,\n  \"motion_seconds\": 5.488875568378717,\n  \"action_seconds\": 6.9760886379517615,\n  \"probe_seconds\": 5.228209959808737,\n  \"elapsed_seconds\": 43.751889837905765,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        1.0,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "bd4e6d026ebfbcf94afb7e93a2e6ef0cd05edb9ab092ebf134dbdbbbe1e6df51"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X8_04096/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"4f06b4978c086ed5816959857efafbaec6deadb72c520da2692f72b7d6e636a4\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "f22f1ff72eb65a4a3cb6c21f31afbe80f887d3c0eb34aa911f58ee9fba6b9128"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X8_04096/evaluation.json": {
+    "content": "{\n  \"model\": \"X8_04096\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X8/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx\",\n  \"sha256\": \"4f06b4978c086ed5816959857efafbaec6deadb72c520da2692f72b7d6e636a4\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 19.134268294088542,\n  \"motion_seconds\": 4.741073437035084,\n  \"action_seconds\": 4.631165106315166,\n  \"probe_seconds\": 5.899434404913336,\n  \"elapsed_seconds\": 34.69058635085821,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "a6e6127b2263c7240fbfbd552c5b2589d42ce7efb9c409bea75fd658cf70a775"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X8_08192/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"6ed21e60de323401d08021dc0275d216fa2f63d8da871ca9ac890fa0f7922f77\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "092acc07ee7144f75789df81583e63c530bdef88caa50ec8a000731ef15e84f5"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X8_08192/evaluation.json": {
+    "content": "{\n  \"model\": \"X8_08192\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X8/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx\",\n  \"sha256\": \"6ed21e60de323401d08021dc0275d216fa2f63d8da871ca9ac890fa0f7922f77\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 21.200331821106374,\n  \"motion_seconds\": 4.396324109751731,\n  \"action_seconds\": 4.375128278043121,\n  \"probe_seconds\": 5.234046193771064,\n  \"elapsed_seconds\": 35.46243435097858,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "f063342fed848a4d559687ff78bab1fb60e97b480cf1eba4fed253d268465a90"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X8_16384/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"dd55ffb27d468672b6b2300d6d249cc471df1e14ef48c787c029098a49e0b4c7\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "685922b4adf0cdc84599b4757df92ab9d9c47ce450e9ea799951fb9e23ee23e8"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X8_16384/evaluation.json": {
+    "content": "{\n  \"model\": \"X8_16384\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X8/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx\",\n  \"sha256\": \"dd55ffb27d468672b6b2300d6d249cc471df1e14ef48c787c029098a49e0b4c7\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 20.861027556005865,\n  \"motion_seconds\": 4.448297142982483,\n  \"action_seconds\": 4.4298383463174105,\n  \"probe_seconds\": 5.195944841951132,\n  \"elapsed_seconds\": 35.186659468803555,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        30.0\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "105112fb6c3f7e4fe22a6b8393f0e64ca23854d015e8c9604ea6be1fe6b9b39c"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X8_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"22a447684752ec8375b504bc1c705ec59e64c2ed269493ce3e6ddefbb9f0c6bd\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "1c8887e99ac2da8e8149ae792a88d94444a3239cbdec2d241d14b330a1753992"
+  },
+  "corpus/experiments/breakthrough_campaign/evaluation/screen/X8_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"X8_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/X8/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"22a447684752ec8375b504bc1c705ec59e64c2ed269493ce3e6ddefbb9f0c6bd\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 23.756149262189865,\n  \"motion_seconds\": 4.799899599980563,\n  \"action_seconds\": 5.434187624137849,\n  \"probe_seconds\": 6.36225948901847,\n  \"elapsed_seconds\": 40.60595535300672,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        30.0\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        4\n      ]\n    }\n  }\n}\n",
+    "sha256": "f22b4a9ab7a41acdab637bc3bb65facb478dd4e32e0b1acd4658918c0ba54384"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"F5\",\n  \"seed\": 0,\n  \"steps\": 100000,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 100000,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 128,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"gpu2003\",\n  \"dataloader_workers\": 3,\n  \"pid\": 1357791\n}\n",
+    "sha256": "c5bdae0df597e3daf179f31b15ff9e5bb829c364fe91f4a73a62ce2ef8012797"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/config.json": {
+    "content": "{\n  \"combo\": \"cnn-mlp-ref_nce8x\",\n  \"encoder\": \"cnn\",\n  \"predictor\": \"mlp\",\n  \"loss\": \"ref_nce8x\",\n  \"seed\": 0,\n  \"steps\": 100000,\n  \"batch_size\": 128,\n  \"val_frac\": 0.1,\n  \"resume_step\": 0,\n  \"resume_checkpoint\": null,\n  \"continuation_lr\": null,\n  \"continuation_schedule_steps\": null,\n  \"train_episodes\": 2999,\n  \"precision\": \"32-true\",\n  \"loss_weights\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"disable_tf32\": true,\n  \"encoder_config\": null,\n  \"optim\": {\n    \"encoder\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    },\n    \"predictor\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    }\n  },\n  \"ref_long\": {\n    \"dim\": 256,\n    \"width\": 32,\n    \"hidden\": 512\n  },\n  \"lewm_long\": {\n    \"dim\": 96,\n    \"heads\": 4,\n    \"dim_head\": 24,\n    \"patch\": 8,\n    \"enc_depth\": 6,\n    \"enc_mlp\": 384,\n    \"pred_depth\": 6,\n    \"pred_mlp\": 384,\n    \"proj_hidden\": 384,\n    \"pred_dropout\": 0.1,\n    \"sigreg_weight\": 0.1\n  },\n  \"parameters\": {\n    \"encoder\": 956192,\n    \"predictor\": 616448\n  },\n  \"float32_mib\": 6.0,\n  \"onnx_mib\": 6.04,\n  \"train_seconds\": 15088.0,\n  \"host\": \"gpu2003\",\n  \"gpu\": \"NVIDIA GeForce RTX 2080 Ti\",\n  \"torch\": \"2.14.1+cu130\",\n  \"python\": \"3.11.17\",\n  \"git_commit\": \"ea83c90a6957c30d1253c64ac02c38a074af3e3b\",\n  \"slurm_job_id\": \"245510\"\n}\n",
+    "sha256": "837156196accddbddecf76c4eeec034930376003a342b3c25b7928363844ee2d"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/done.json": {
+    "content": "{\"eval_exit_codes\": {}, \"train_seconds\": 15088.0}\n",
+    "sha256": "af15c964598c529249c764f7fff9511b9e6ea84dcb5974c1934b32e8c1ef254f"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_04096/export.json": {
+    "content": "{\n  \"global_step\": 4096,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1572640,\n  \"onnx_bytes\": 6335582\n}\n",
+    "sha256": "0faa67cfa05c4141c983101a2d4682334812ecc2265ebf92e08bf1ad1c9e2c13"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_04096/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.042081832885742,\n  \"cpu_estimated_seconds\": 14.091743119266056,\n  \"contract_passed\": true\n}\n",
+    "sha256": "9226f85597f16e8e05a22377ee1d6779130095335fb41a9b1873e63d2918770e"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_08192/export.json": {
+    "content": "{\n  \"global_step\": 8192,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1572640,\n  \"onnx_bytes\": 6335582\n}\n",
+    "sha256": "d3cfa28a40fb9c0305dc52d89677a41f07a6f4039cb9f32c7334170317ccda42"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_08192/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.042081832885742,\n  \"cpu_estimated_seconds\": 14.410234541577825,\n  \"contract_passed\": true\n}\n",
+    "sha256": "58726edbeb2a1b2e2c99f94e08db65849b7cd2716fdc00e957408e0ab2c8f90b"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_100000/export.json": {
+    "content": "{\n  \"global_step\": 100000,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1572640,\n  \"onnx_bytes\": 6335582\n}\n",
+    "sha256": "5e02162f9fd6bbbd470f132a888ae42ae6bfeff94d793820774f43d8a9203576"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_100000/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.042081832885742,\n  \"cpu_estimated_seconds\": 14.679409209383145,\n  \"contract_passed\": true\n}\n",
+    "sha256": "8d65550508ad599aacade6fa4efb1464c1060b38087e3bf1eddcdb6e1199365f"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_16384/export.json": {
+    "content": "{\n  \"global_step\": 16384,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1572640,\n  \"onnx_bytes\": 6335582\n}\n",
+    "sha256": "4f4ef8057fae3e78a6ef490a7052f52aa4e13c4450be8e93baae593e131c3cd5"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_16384/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.042081832885742,\n  \"cpu_estimated_seconds\": 12.88787185354691,\n  \"contract_passed\": true\n}\n",
+    "sha256": "1f94214292c6c6f5fa82aacbe3a861741fcfbc2795bdd8f81e60ca4701e3eb85"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_24576/export.json": {
+    "content": "{\n  \"global_step\": 24576,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1572640,\n  \"onnx_bytes\": 6335582\n}\n",
+    "sha256": "aaa625a0b984326be5a382742f5f73dd48f9eab73e79ae4d5be5ac81c51e16fa"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_24576/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.042081832885742,\n  \"cpu_estimated_seconds\": 16.929859719438877,\n  \"contract_passed\": true\n}\n",
+    "sha256": "54c98411d922c21869bcae267a8e4ae0544b0c66427a006dc99b72c4d3b315a0"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_32768/export.json": {
+    "content": "{\n  \"global_step\": 32768,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1572640,\n  \"onnx_bytes\": 6335582\n}\n",
+    "sha256": "5ee9c6b45fea8a086791beb981833189dd34bbc98c105acad330341dcb2828ce"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_32768/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.042081832885742,\n  \"cpu_estimated_seconds\": 12.937212863705973,\n  \"contract_passed\": true\n}\n",
+    "sha256": "0d06c4f679dffcca1c3a92788400aadbc0eed8918c6e0c56ccb231904db931ae"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_49152/export.json": {
+    "content": "{\n  \"global_step\": 49152,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1572640,\n  \"onnx_bytes\": 6335582\n}\n",
+    "sha256": "16ee1e10b8aeb99760fb890c8047ce7f8f60efc88a636c5edef8f4a9af19c059"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_49152/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.042081832885742,\n  \"cpu_estimated_seconds\": 14.795096322241681,\n  \"contract_passed\": true\n}\n",
+    "sha256": "2b952b7adf94064bb2ab2a4614cfc8d8e69433bc3bb2ac9b37fd0875f4deecd8"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_65536/export.json": {
+    "content": "{\n  \"global_step\": 65536,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1572640,\n  \"onnx_bytes\": 6335582\n}\n",
+    "sha256": "e342766b292ff152f466788165bbfed2fdce419ea031549cd860e71a705574cd"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_65536/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.042081832885742,\n  \"cpu_estimated_seconds\": 22.940936863543786,\n  \"contract_passed\": true\n}\n",
+    "sha256": "a6a75658399dcc785f315af85601ca1d64a85dda13411f8ad2ad373eb24bc9d2"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_81920/export.json": {
+    "content": "{\n  \"global_step\": 81920,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1572640,\n  \"onnx_bytes\": 6335582\n}\n",
+    "sha256": "78f43bc724970ea345e9228ab7c39f935dfd4d246a015fe626b673d38ed78a33"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_81920/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.042081832885742,\n  \"cpu_estimated_seconds\": 18.032017075773744,\n  \"contract_passed\": true\n}\n",
+    "sha256": "961abd58a6e44e47110433b82cb43917ce29229a9c5135086f84eecafc2c33d2"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"T5\",\n  \"seed\": 0,\n  \"steps\": 100000,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 100000,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 128,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"gpu1901\",\n  \"dataloader_workers\": 3,\n  \"pid\": 689156,\n  \"transition\": {\n    \"title\": \"Direct position prediction\",\n    \"direct\": true\n  },\n  \"component_weights\": {\n    \"p\": 1.5625,\n    \"v\": 1.5625,\n    \"e\": 3.125,\n    \"r\": 18.75\n  },\n  \"teacher_seed\": 83173,\n  \"teacher_probability\": 0.5,\n  \"mixed_weight\": 0.5\n}\n",
+    "sha256": "a7e9f817309bdb3be9c03415e450e98ee019b4ff5a953b49611ac26869e24b51"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_04096/export.json": {
+    "content": "{\n  \"global_step\": 4096,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6351974\n}\n",
+    "sha256": "783da5e145125593140c9e756719a40a62b903504f8d1398fde39a92f4aa0f58"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_04096/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 22.408488063660478,\n  \"contract_passed\": true\n}\n",
+    "sha256": "8762b03c7c615f3ac54bbd33cc0c3aede7eeaf2c5833f848e562e671d6f4cda5"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_08192/export.json": {
+    "content": "{\n  \"global_step\": 8192,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6351974\n}\n",
+    "sha256": "518bdb4698c983b8f106e2fbfd05f5fcdd74bf96d8fc73da95affa96109689c5"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_08192/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 20.15026833631485,\n  \"contract_passed\": true\n}\n",
+    "sha256": "f1687ebb52b91647e69c3165939918cbe05e70d1d9c3a41f4ab94bf596e60b71"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_16384/export.json": {
+    "content": "{\n  \"global_step\": 16384,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6351974\n}\n",
+    "sha256": "f00ae925fdc59886414d19372bbab43e9a1407dc755986dca7109dededbe8ce7"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_16384/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 28.882051282051282,\n  \"contract_passed\": true\n}\n",
+    "sha256": "3e42d66badf6fd23c2bc3f133158af55442456ad60bc26581f4e52045b6c1a15"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_24576/export.json": {
+    "content": "{\n  \"global_step\": 24576,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6351974\n}\n",
+    "sha256": "0988bc95740780f8ff30ec29a4915eddf1095a02b774f1f3c65132a2808bf618"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_24576/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 21.21280602636535,\n  \"contract_passed\": true\n}\n",
+    "sha256": "21050212bb843713ed75aea3bf6d436baeeb08190b2f84b6bba9d2e9e431ddcc"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_32768/export.json": {
+    "content": "{\n  \"global_step\": 32768,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6351974\n}\n",
+    "sha256": "0b1f8e61ec9cde133d23b2d8c01781b82aacfd4d0744a4e4df6d5e1ac32d20c3"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_32768/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 46.67403314917127,\n  \"contract_passed\": true\n}\n",
+    "sha256": "4b67096f0d8a3ebf592f7864009cc97cd7da2ff5b8bd6f9cbb6cde2efb284a18"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_49152/export.json": {
+    "content": "{\n  \"global_step\": 49152,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6351974\n}\n",
+    "sha256": "4b33f62564848c7a1d6efb9a2d3ada7e991e22833ce1756e25f2f1c240840311"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_49152/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 36.141176470588235,\n  \"contract_passed\": true\n}\n",
+    "sha256": "9a57c07e6f577a40aa4212d66c70c5683192bb50a9caf517869c5374a4a6532e"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_65536/export.json": {
+    "content": "{\n  \"global_step\": 65536,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6351974\n}\n",
+    "sha256": "c1cb82639f6d69af306ec098f3d922c9046ca862db82c5e20c428f3fb675301d"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_65536/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 41.0595382746051,\n  \"contract_passed\": true\n}\n",
+    "sha256": "8a4d9fa967a2197379b299bf5631e52faa9a917f436e032a592ceaabe3e5ae83"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_81920/export.json": {
+    "content": "{\n  \"global_step\": 81920,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6351974\n}\n",
+    "sha256": "829c294c22352f0cd0808aefbcd39156895300654768699d7fc35b3acb1381a3"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_81920/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 23.097744360902254,\n  \"contract_passed\": true\n}\n",
+    "sha256": "9009165d51c393d43e46a439edcec7e8323f3e18ed0f266aef26f9305a63cfb1"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_90112/export.json": {
+    "content": "{\n  \"global_step\": 90112,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6351974\n}\n",
+    "sha256": "b1d9fd8ce704cd35a785c7571f5028c1700e1a65341b8282c879232c883376db"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_90112/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 19.612304120719674,\n  \"contract_passed\": true\n}\n",
+    "sha256": "c47b1dca95b1c98a0ab8392a1de8a6a67308974a5dc6cac8228de3583f0c60e0"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"T4\",\n  \"seed\": 0,\n  \"steps\": 100000,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 100000,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 128,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"gpu2301\",\n  \"dataloader_workers\": 3,\n  \"pid\": 4008669,\n  \"transition\": {\n    \"title\": \"Balanced MSE and mixed rollout\",\n    \"balanced\": true,\n    \"mixed\": true\n  },\n  \"component_weights\": {\n    \"p\": 55.96515179691618,\n    \"v\": 6.320432557395449,\n    \"e\": 3.125,\n    \"r\": 5.5024186814251275\n  },\n  \"teacher_seed\": 83173,\n  \"teacher_probability\": 0.5,\n  \"mixed_weight\": 0.5\n}\n",
+    "sha256": "9af60e8db46256b52d637a6339252cee7897d7eb675ffe461c23efc87cb52aac"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_04096/export.json": {
+    "content": "{\n  \"global_step\": 4096,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "4e04b7b4eb7948f04f234517f481c8213e4c833262d1c9652ba6fc06090f1a51"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_04096/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 21.279596977329973,\n  \"contract_passed\": true\n}\n",
+    "sha256": "ba3140e5da85171c9a9c89e7881b49e15aa632581b95ccf6393d92f28d9ba454"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_08192/export.json": {
+    "content": "{\n  \"global_step\": 8192,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "3f7958c00ef83851ffc2b3dc9912832ff9b8c73c534f57849f02e6ee7387ac0c"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_08192/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 29.642105263157895,\n  \"contract_passed\": true\n}\n",
+    "sha256": "fd663d1764673276ef295ef5a7812b555c8843a80a3cc4d5748c61625265033b"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_16384/export.json": {
+    "content": "{\n  \"global_step\": 16384,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "9ce7e46ffda6715277ce93f8746dc6f0bf16170cce5cafc32b46b63b9ce3ccce"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_16384/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 27.27360774818402,\n  \"contract_passed\": true\n}\n",
+    "sha256": "a691eeaf61319d9fce4bc764c1d08637f2f521bac03059c4820c7449bc077ab6"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_24576/export.json": {
+    "content": "{\n  \"global_step\": 24576,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "3103b3c99d5908cc94b62be7750d552b8dbae3b6baad5e03aaba42eec3ddbdae"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_24576/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 24.206303724928368,\n  \"contract_passed\": true\n}\n",
+    "sha256": "565f1d07445e0bd5ff9e86520e24df5d0f9b1a34b448a9ab4a5bd8528810f015"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_32768/export.json": {
+    "content": "{\n  \"global_step\": 32768,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "33b25f380dcb6dabe3842901c7db20e6e403c258a55de6b96266a3b67823ebc0"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_32768/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 50.81503759398496,\n  \"contract_passed\": true\n}\n",
+    "sha256": "b41a329ccb29cb540bc9fa0593b5df3525422a8d944fa89034b09b4354184d71"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_49152/export.json": {
+    "content": "{\n  \"global_step\": 49152,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "ca6aacdea58274b3758763563354c976d29ffb4f84612076abbb024807a40a65"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_49152/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 27.142168674698794,\n  \"contract_passed\": true\n}\n",
+    "sha256": "568dc56237fe5a0c544b1de683ebee33ddd30882a1701a1f948591585a355999"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_65536/export.json": {
+    "content": "{\n  \"global_step\": 65536,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "3195586a7df4e480e25c3df8bf874d1292e26b8d886a839e2f620b61be047000"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_65536/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 45.91304347826087,\n  \"contract_passed\": true\n}\n",
+    "sha256": "ee8a49ccb9b26d29bd0a4dcaf5fe978e926f03f6c540f2da5f556325c91b4df5"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_81920/export.json": {
+    "content": "{\n  \"global_step\": 81920,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "cd52c98018db9441b787848fe60e6b8836b23f46a5b59571c499045ad3896df4"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_81920/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 22.832432432432434,\n  \"contract_passed\": true\n}\n",
+    "sha256": "80e36197b2fe992b46e20caf07cfa12816109f455dd3fd6cc4d79d55de825867"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_94208/export.json": {
+    "content": "{\n  \"global_step\": 94208,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "dd31badf3f4314663f28bd7119c5e93eac4166548b797a258d69e0402ea5d8b5"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_94208/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 23.113543091655266,\n  \"contract_passed\": true\n}\n",
+    "sha256": "4c058e7696e98ec6bd7a760bf8ddea075f8b3ada8b6aa5b07aa5907cc5f9e487"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"T1\",\n  \"seed\": 0,\n  \"steps\": 100000,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 100000,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 128,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"gpu1902\",\n  \"dataloader_workers\": 3,\n  \"pid\": 819273,\n  \"transition\": {\n    \"title\": \"Dedicated position loss\",\n    \"position_weight\": 25\n  },\n  \"component_weights\": {\n    \"p\": 1.5625,\n    \"v\": 1.5625,\n    \"e\": 3.125,\n    \"r\": 18.75\n  },\n  \"teacher_seed\": 83173,\n  \"teacher_probability\": 0.5,\n  \"mixed_weight\": 0.5\n}\n",
+    "sha256": "a37946eef0ab9aa1109af304131ad3959e2ce8a3a09fac05bb5813474fd98031"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_04096/export.json": {
+    "content": "{\n  \"global_step\": 4096,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "4e04b7b4eb7948f04f234517f481c8213e4c833262d1c9652ba6fc06090f1a51"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_04096/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 21.81536475145255,\n  \"contract_passed\": true\n}\n",
+    "sha256": "468c4455c93fe960ed7cdad99e3bd36aec0796ae8857e870f52c0ab1ca01d56f"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_08192/export.json": {
+    "content": "{\n  \"global_step\": 8192,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "3f7958c00ef83851ffc2b3dc9912832ff9b8c73c534f57849f02e6ee7387ac0c"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_08192/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 20.554744525547445,\n  \"contract_passed\": true\n}\n",
+    "sha256": "96baf936b21d756257ef73ec4813df1ec4a518f04887f29e8d08d11f6e4485d6"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_16384/export.json": {
+    "content": "{\n  \"global_step\": 16384,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "9ce7e46ffda6715277ce93f8746dc6f0bf16170cce5cafc32b46b63b9ce3ccce"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_16384/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 22.408488063660478,\n  \"contract_passed\": true\n}\n",
+    "sha256": "a5ce359fa8ff506c08ec0bdc8ebf59bff1d598f0ed734a8431358573b8d12eb1"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_24576/export.json": {
+    "content": "{\n  \"global_step\": 24576,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "3103b3c99d5908cc94b62be7750d552b8dbae3b6baad5e03aaba42eec3ddbdae"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_24576/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 21.239472030169704,\n  \"contract_passed\": true\n}\n",
+    "sha256": "064ab53bc17629289b492cf506c2b1261f101d4063920852515ea691d9a5b23c"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_32768/export.json": {
+    "content": "{\n  \"global_step\": 32768,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "33b25f380dcb6dabe3842901c7db20e6e403c258a55de6b96266a3b67823ebc0"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_32768/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 33.69092721834497,\n  \"contract_passed\": true\n}\n",
+    "sha256": "cf11c31277b8e5ffbe6b44266a2ff1876d0fddb1eb701f6f247db4c08df567a9"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_49152/export.json": {
+    "content": "{\n  \"global_step\": 49152,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "ca6aacdea58274b3758763563354c976d29ffb4f84612076abbb024807a40a65"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_49152/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 32.12167300380228,\n  \"contract_passed\": true\n}\n",
+    "sha256": "76323070055ce3125285f3084143c248e9307a77de6dac0961578254a9b706a6"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_65536/export.json": {
+    "content": "{\n  \"global_step\": 65536,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "3195586a7df4e480e25c3df8bf874d1292e26b8d886a839e2f620b61be047000"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_65536/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 23.369294605809127,\n  \"contract_passed\": true\n}\n",
+    "sha256": "6fa164e0edbe8331d9bc5fbdd4aa9480b9693782858c9fb8bd62dde2a3972521"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_81920/export.json": {
+    "content": "{\n  \"global_step\": 81920,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "cd52c98018db9441b787848fe60e6b8836b23f46a5b59571c499045ad3896df4"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_81920/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 23.081967213114755,\n  \"contract_passed\": true\n}\n",
+    "sha256": "ed020b698907e2e7fe467dba6dc11352a9eb81b8348c2c6ec89f7b0a6768b678"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_88064/export.json": {
+    "content": "{\n  \"global_step\": 88064,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "25fd00799228ff9cb834172b3db26357ee61bfbfb2b759cf5559d972eaf24b0d"
+  },
+  "corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_88064/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 23.050477489768078,\n  \"contract_passed\": true\n}\n",
+    "sha256": "dd2f82e48fab96255b1e423b763f24477412b6b5ce2902d36c68f6d9031a02d0"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X1/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"X1\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 24576,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 128,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"gpu1904\",\n  \"dataloader_workers\": 3,\n  \"pid\": 490412\n}\n",
+    "sha256": "a200733acfeab02b071f895786072a093c82544066c30ba5e3a4a79cc78fc3eb"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X1/cnn-mlp-ref_nce8x/seed0/config.json": {
+    "content": "{\n  \"combo\": \"cnn-mlp-ref_nce8x\",\n  \"encoder\": \"cnn\",\n  \"predictor\": \"mlp\",\n  \"loss\": \"ref_nce8x\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"batch_size\": 128,\n  \"val_frac\": 0.1,\n  \"resume_step\": 0,\n  \"resume_checkpoint\": null,\n  \"continuation_lr\": null,\n  \"continuation_schedule_steps\": null,\n  \"train_episodes\": 2999,\n  \"precision\": \"32-true\",\n  \"loss_weights\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"disable_tf32\": true,\n  \"encoder_config\": null,\n  \"optim\": {\n    \"encoder\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    },\n    \"predictor\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    }\n  },\n  \"ref_long\": {\n    \"dim\": 256,\n    \"width\": 32,\n    \"hidden\": 512\n  },\n  \"lewm_long\": {\n    \"dim\": 96,\n    \"heads\": 4,\n    \"dim_head\": 24,\n    \"patch\": 8,\n    \"enc_depth\": 6,\n    \"enc_mlp\": 384,\n    \"pred_depth\": 6,\n    \"pred_mlp\": 384,\n    \"proj_hidden\": 384,\n    \"pred_dropout\": 0.1,\n    \"sigreg_weight\": 0.1\n  },\n  \"parameters\": {\n    \"encoder\": 697792,\n    \"predictor\": 205856\n  },\n  \"float32_mib\": 3.45,\n  \"onnx_mib\": 5.55,\n  \"train_seconds\": 3871.0,\n  \"host\": \"gpu1904\",\n  \"gpu\": \"NVIDIA GeForce RTX 2080 Ti\",\n  \"torch\": \"2.14.1+cu130\",\n  \"python\": \"3.11.17\",\n  \"git_commit\": \"ea83c90a6957c30d1253c64ac02c38a074af3e3b\",\n  \"slurm_job_id\": \"245609\"\n}\n",
+    "sha256": "0ff8e36c2bbd95a52c91f8c09355116c777bfdc00eb90c212dd36953e70cb6fa"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X1/cnn-mlp-ref_nce8x/seed0/done.json": {
+    "content": "{\"eval_exit_codes\": {}, \"train_seconds\": 3871.0}\n",
+    "sha256": "1c16a9f17fccab09fdce84381fe4bec27a08c3b251f37c2f2d055028cb0e5478"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X1/cnn-mlp-ref_nce8x/seed0/step_04096/export.json": {
+    "content": "{\n  \"global_step\": 4096,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 903648,\n  \"onnx_bytes\": 5816010\n}\n",
+    "sha256": "1714c1b1c6f97714ed75ee7ad91f73289aec88d1a0048d6ceb6d46bd19c587fe"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X1/cnn-mlp-ref_nce8x/seed0/step_04096/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 5.546579360961914,\n  \"cpu_estimated_seconds\": 42.39899623588457,\n  \"contract_passed\": true\n}\n",
+    "sha256": "d7a98f04679136d6dd7cf5a6c566d317c32145bc368513b97b4e203bd37ae0df"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X1/cnn-mlp-ref_nce8x/seed0/step_08192/export.json": {
+    "content": "{\n  \"global_step\": 8192,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 903648,\n  \"onnx_bytes\": 5816010\n}\n",
+    "sha256": "2ff3e7ee3ed1a629678c22123265021092b1b304b01401f6e8a06b1fca3f5f2c"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X1/cnn-mlp-ref_nce8x/seed0/step_08192/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 5.546579360961914,\n  \"cpu_estimated_seconds\": 28.32523051131601,\n  \"contract_passed\": true\n}\n",
+    "sha256": "5688434cf41f6a58322dea12bb40272eec94f38ec4157d9261d6e21fb2ffdb20"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X1/cnn-mlp-ref_nce8x/seed0/step_16384/export.json": {
+    "content": "{\n  \"global_step\": 16384,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 903648,\n  \"onnx_bytes\": 5816010\n}\n",
+    "sha256": "27309e346fdbe2f0ed415892a0e77c02c2d7f7b1b9cd3a5edc0ab7a400c4e4de"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X1/cnn-mlp-ref_nce8x/seed0/step_16384/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 5.546579360961914,\n  \"cpu_estimated_seconds\": 29.080895008605854,\n  \"contract_passed\": true\n}\n",
+    "sha256": "fab14885e71af0643773ab271533d62425b76da2418546acd57602381d12825d"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X1/cnn-mlp-ref_nce8x/seed0/step_24576/export.json": {
+    "content": "{\n  \"global_step\": 24576,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 903648,\n  \"onnx_bytes\": 5816010\n}\n",
+    "sha256": "fd6ff6385327388aad46034e67e3c059d5884b06e3db6f197a021cb19ea4179a"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X1/cnn-mlp-ref_nce8x/seed0/step_24576/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 5.546579360961914,\n  \"cpu_estimated_seconds\": 30.83211678832117,\n  \"contract_passed\": true\n}\n",
+    "sha256": "5e8fc9181fdaced6aa7f1f13a5f039addcac265ae23561a77d336e931be63191"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X2/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"X2\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 24576,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 128,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"gpu2301\",\n  \"dataloader_workers\": 1,\n  \"pid\": 4011629\n}\n",
+    "sha256": "aa7492c49a5991fa8dc78bfbbf1664a942fb7d8aadea483ac60a4da86793e3c2"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X2/cnn-mlp-ref_nce8x/seed0/config.json": {
+    "content": "{\n  \"combo\": \"cnn-mlp-ref_nce8x\",\n  \"encoder\": \"cnn\",\n  \"predictor\": \"mlp\",\n  \"loss\": \"ref_nce8x\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"batch_size\": 128,\n  \"val_frac\": 0.1,\n  \"resume_step\": 0,\n  \"resume_checkpoint\": null,\n  \"continuation_lr\": null,\n  \"continuation_schedule_steps\": null,\n  \"train_episodes\": 2999,\n  \"precision\": \"32-true\",\n  \"loss_weights\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"disable_tf32\": true,\n  \"encoder_config\": null,\n  \"optim\": {\n    \"encoder\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    },\n    \"predictor\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    }\n  },\n  \"ref_long\": {\n    \"dim\": 256,\n    \"width\": 32,\n    \"hidden\": 512\n  },\n  \"lewm_long\": {\n    \"dim\": 96,\n    \"heads\": 4,\n    \"dim_head\": 24,\n    \"patch\": 8,\n    \"enc_depth\": 6,\n    \"enc_mlp\": 384,\n    \"pred_depth\": 6,\n    \"pred_mlp\": 384,\n    \"proj_hidden\": 384,\n    \"pred_dropout\": 0.1,\n    \"sigreg_weight\": 0.1\n  },\n  \"parameters\": {\n    \"encoder\": 615144,\n    \"predictor\": 805392\n  },\n  \"float32_mib\": 5.42,\n  \"onnx_mib\": 7.1,\n  \"train_seconds\": 3971.2,\n  \"host\": \"gpu2301\",\n  \"gpu\": \"NVIDIA L40\",\n  \"torch\": \"2.14.1+cu130\",\n  \"python\": \"3.11.17\",\n  \"git_commit\": \"ea83c90a6957c30d1253c64ac02c38a074af3e3b\",\n  \"slurm_job_id\": \"247779\"\n}\n",
+    "sha256": "3144a0660cb8945568af660fb2037e39e95b2658f43a5867d239449ce3e2118d"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X2/cnn-mlp-ref_nce8x/seed0/done.json": {
+    "content": "{\"eval_exit_codes\": {}, \"train_seconds\": 3971.2}\n",
+    "sha256": "7e442c7f80b11b27447e3706c6e2f4b726ec5bddc9187bd25d915f6da00a7942"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X2/cnn-mlp-ref_nce8x/seed0/step_04096/export.json": {
+    "content": "{\n  \"global_step\": 4096,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1420536,\n  \"onnx_bytes\": 7444250\n}\n",
+    "sha256": "d64168e1a44a3f47b459020f308926605db3ea9d693cf74f14f866ab26be406f"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X2/cnn-mlp-ref_nce8x/seed0/step_04096/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 7.099390029907227,\n  \"cpu_estimated_seconds\": 41.36107711138311,\n  \"contract_passed\": true\n}\n",
+    "sha256": "c77260df33387942a2dc9a77ac4de167491f0dfaf6036d1f4597bec6589bbfe2"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X2/cnn-mlp-ref_nce8x/seed0/step_08192/export.json": {
+    "content": "{\n  \"global_step\": 8192,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1420536,\n  \"onnx_bytes\": 7444250\n}\n",
+    "sha256": "7f9eee739ffcbce3859926f319c44b9045d432980576522a7acafa9b10a1cc0c"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X2/cnn-mlp-ref_nce8x/seed0/step_08192/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 7.099390029907227,\n  \"cpu_estimated_seconds\": 38.75229357798165,\n  \"contract_passed\": true\n}\n",
+    "sha256": "30fa2396d403e7efbcbd796dbe94d5dd1e3ad4bedebb03b20c687f58ba9a9749"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X2/cnn-mlp-ref_nce8x/seed0/step_16384/export.json": {
+    "content": "{\n  \"global_step\": 16384,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1420536,\n  \"onnx_bytes\": 7444250\n}\n",
+    "sha256": "2919c30413f96c4e93c6fbb8e2de5f734b1bcff0d53ac001430d12ba51adb964"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X2/cnn-mlp-ref_nce8x/seed0/step_16384/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 7.099390029907227,\n  \"cpu_estimated_seconds\": 40.664259927797836,\n  \"contract_passed\": true\n}\n",
+    "sha256": "b7390c469a7965ed2729936c738852821b49045023c974df3a495cbfe9b83b88"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X2/cnn-mlp-ref_nce8x/seed0/step_24576/export.json": {
+    "content": "{\n  \"global_step\": 24576,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1420536,\n  \"onnx_bytes\": 7444250\n}\n",
+    "sha256": "de1ee0b4e20385abe7cd78570ca065778763d7776dfcd4c66aded13983cc565c"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X2/cnn-mlp-ref_nce8x/seed0/step_24576/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 7.099390029907227,\n  \"cpu_estimated_seconds\": 40.76236429433052,\n  \"contract_passed\": true\n}\n",
+    "sha256": "a8bfb0101f74d3e250dc3f11da508fa790f6b4d019314da602600091e3ae3f6f"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X3/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"X3\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 24576,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 128,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"braves\",\n  \"dataloader_workers\": 1,\n  \"pid\": 2678490\n}\n",
+    "sha256": "502c3da8a494c323db6cf851c122a2943de6e4585d45dcc9a2d8311f26539616"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X3/cnn-mlp-ref_nce8x/seed0/config.json": {
+    "content": "{\n  \"combo\": \"cnn-mlp-ref_nce8x\",\n  \"encoder\": \"cnn\",\n  \"predictor\": \"mlp\",\n  \"loss\": \"ref_nce8x\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"batch_size\": 128,\n  \"val_frac\": 0.1,\n  \"resume_step\": 0,\n  \"resume_checkpoint\": null,\n  \"continuation_lr\": null,\n  \"continuation_schedule_steps\": null,\n  \"train_episodes\": 2999,\n  \"precision\": \"32-true\",\n  \"loss_weights\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"disable_tf32\": true,\n  \"encoder_config\": null,\n  \"optim\": {\n    \"encoder\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    },\n    \"predictor\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    }\n  },\n  \"ref_long\": {\n    \"dim\": 256,\n    \"width\": 32,\n    \"hidden\": 512\n  },\n  \"lewm_long\": {\n    \"dim\": 96,\n    \"heads\": 4,\n    \"dim_head\": 24,\n    \"patch\": 8,\n    \"enc_depth\": 6,\n    \"enc_mlp\": 384,\n    \"pred_depth\": 6,\n    \"pred_mlp\": 384,\n    \"proj_hidden\": 384,\n    \"pred_dropout\": 0.1,\n    \"sigreg_weight\": 0.1\n  },\n  \"parameters\": {\n    \"encoder\": 697792,\n    \"predictor\": 205856\n  },\n  \"float32_mib\": 3.45,\n  \"onnx_mib\": 5.55,\n  \"train_seconds\": 3204.2,\n  \"host\": \"braves\",\n  \"gpu\": \"NVIDIA GeForce RTX 5060 Ti\",\n  \"torch\": \"2.14.1+cu130\",\n  \"python\": \"3.11.17\",\n  \"git_commit\": \"ea83c90a6957c30d1253c64ac02c38a074af3e3b\",\n  \"slurm_job_id\": null\n}\n",
+    "sha256": "3b5f0a63ffd4ff0e64657371dbe71930ffece9384c0a576a5904e966ccd98d00"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X3/cnn-mlp-ref_nce8x/seed0/done.json": {
+    "content": "{\"eval_exit_codes\": {}, \"train_seconds\": 3204.2}\n",
+    "sha256": "2190cbef2c58f7935caa27fc89c2d869859cf22c2c7300057985d3866899144a"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X3/cnn-mlp-ref_nce8x/seed0/step_04096/export.json": {
+    "content": "{\n  \"global_step\": 4096,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 903648,\n  \"onnx_bytes\": 5816010\n}\n",
+    "sha256": "1714c1b1c6f97714ed75ee7ad91f73289aec88d1a0048d6ceb6d46bd19c587fe"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X3/cnn-mlp-ref_nce8x/seed0/step_04096/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 5.546579360961914,\n  \"cpu_estimated_seconds\": 29.10594315245478,\n  \"contract_passed\": true\n}\n",
+    "sha256": "fe3bb2e8abf40aa86e4a860ace49c63061adb00c927621aead1c366ff9b286b1"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X3/cnn-mlp-ref_nce8x/seed0/step_08192/export.json": {
+    "content": "{\n  \"global_step\": 8192,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 903648,\n  \"onnx_bytes\": 5816010\n}\n",
+    "sha256": "2ff3e7ee3ed1a629678c22123265021092b1b304b01401f6e8a06b1fca3f5f2c"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X3/cnn-mlp-ref_nce8x/seed0/step_08192/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 5.546579360961914,\n  \"cpu_estimated_seconds\": 32.71248789932236,\n  \"contract_passed\": true\n}\n",
+    "sha256": "173b7c60be067f5dd22eb036ebba5b9ccf9f4a3351d2b8e4d6334aada30929dc"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X3/cnn-mlp-ref_nce8x/seed0/step_16384/export.json": {
+    "content": "{\n  \"global_step\": 16384,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 903648,\n  \"onnx_bytes\": 5816010\n}\n",
+    "sha256": "27309e346fdbe2f0ed415892a0e77c02c2d7f7b1b9cd3a5edc0ab7a400c4e4de"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X3/cnn-mlp-ref_nce8x/seed0/step_16384/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 5.546579360961914,\n  \"cpu_estimated_seconds\": 29.409921671018278,\n  \"contract_passed\": true\n}\n",
+    "sha256": "6666ccf69821dbb62bef925e672a69e236712892326b9f8c8a374631a15b8a84"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X3/cnn-mlp-ref_nce8x/seed0/step_24576/export.json": {
+    "content": "{\n  \"global_step\": 24576,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 903648,\n  \"onnx_bytes\": 5816010\n}\n",
+    "sha256": "fd6ff6385327388aad46034e67e3c059d5884b06e3db6f197a021cb19ea4179a"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X3/cnn-mlp-ref_nce8x/seed0/step_24576/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 5.546579360961914,\n  \"cpu_estimated_seconds\": 32.80776699029126,\n  \"contract_passed\": true\n}\n",
+    "sha256": "0d3366db89e02fb6acf03bf503f18f81d3b7c2b75c4b34378dd46b539a40440e"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X4/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"X4\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 24576,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 128,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"braves\",\n  \"dataloader_workers\": 3,\n  \"pid\": 2676754\n}\n",
+    "sha256": "54041627232ca15508ed2001854d0f19299f25925adbdf1f63588ab7e75c095d"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X4/cnn-mlp-ref_nce8x/seed0/config.json": {
+    "content": "{\n  \"combo\": \"cnn-mlp-ref_nce8x\",\n  \"encoder\": \"cnn\",\n  \"predictor\": \"mlp\",\n  \"loss\": \"ref_nce8x\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"batch_size\": 128,\n  \"val_frac\": 0.1,\n  \"resume_step\": 0,\n  \"resume_checkpoint\": null,\n  \"continuation_lr\": null,\n  \"continuation_schedule_steps\": null,\n  \"train_episodes\": 2999,\n  \"precision\": \"32-true\",\n  \"loss_weights\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"disable_tf32\": true,\n  \"encoder_config\": null,\n  \"optim\": {\n    \"encoder\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    },\n    \"predictor\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    }\n  },\n  \"ref_long\": {\n    \"dim\": 256,\n    \"width\": 32,\n    \"hidden\": 512\n  },\n  \"lewm_long\": {\n    \"dim\": 96,\n    \"heads\": 4,\n    \"dim_head\": 24,\n    \"patch\": 8,\n    \"enc_depth\": 6,\n    \"enc_mlp\": 384,\n    \"pred_depth\": 6,\n    \"pred_mlp\": 384,\n    \"proj_hidden\": 384,\n    \"pred_dropout\": 0.1,\n    \"sigreg_weight\": 0.1\n  },\n  \"parameters\": {\n    \"encoder\": 873544,\n    \"predictor\": 687776\n  },\n  \"float32_mib\": 5.96,\n  \"onnx_mib\": 6.06,\n  \"train_seconds\": 3243.5,\n  \"host\": \"braves\",\n  \"gpu\": \"NVIDIA GeForce RTX 5060 Ti\",\n  \"torch\": \"2.14.1+cu130\",\n  \"python\": \"3.11.17\",\n  \"git_commit\": \"ea83c90a6957c30d1253c64ac02c38a074af3e3b\",\n  \"slurm_job_id\": null\n}\n",
+    "sha256": "d3694155f9766a0ffbd97f23e37ad2a8623009a4e2dc11c5b0c148b767196ce0"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X4/cnn-mlp-ref_nce8x/seed0/done.json": {
+    "content": "{\"eval_exit_codes\": {}, \"train_seconds\": 3243.5}\n",
+    "sha256": "8010ebb29e79e80022f43d6989c8b182a1280bcd5c77178c64b8d95d1c368075"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X4/cnn-mlp-ref_nce8x/seed0/step_04096/export.json": {
+    "content": "{\n  \"global_step\": 4096,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "4e04b7b4eb7948f04f234517f481c8213e4c833262d1c9652ba6fc06090f1a51"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X4/cnn-mlp-ref_nce8x/seed0/step_04096/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 21.49618320610687,\n  \"contract_passed\": true\n}\n",
+    "sha256": "9148f7898a41831bb870320cb3bfe8fd5a81a56a4e1bb3acbd20d1279d7a171f"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X4/cnn-mlp-ref_nce8x/seed0/step_08192/export.json": {
+    "content": "{\n  \"global_step\": 8192,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "3f7958c00ef83851ffc2b3dc9912832ff9b8c73c534f57849f02e6ee7387ac0c"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X4/cnn-mlp-ref_nce8x/seed0/step_08192/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 22.694425789120213,\n  \"contract_passed\": true\n}\n",
+    "sha256": "1d296b1773293f56dd1fe6b258ce779402a4c8e042606d516dbe6bb4b477e27b"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X4/cnn-mlp-ref_nce8x/seed0/step_16384/export.json": {
+    "content": "{\n  \"global_step\": 16384,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "9ce7e46ffda6715277ce93f8746dc6f0bf16170cce5cafc32b46b63b9ce3ccce"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X4/cnn-mlp-ref_nce8x/seed0/step_16384/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 24.08553100498931,\n  \"contract_passed\": true\n}\n",
+    "sha256": "1a761b91586e967e7093c8e7e43bc5f968586183a4787fb5cf61746440fedd15"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X4/cnn-mlp-ref_nce8x/seed0/step_24576/export.json": {
+    "content": "{\n  \"global_step\": 24576,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "3103b3c99d5908cc94b62be7750d552b8dbae3b6baad5e03aaba42eec3ddbdae"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X4/cnn-mlp-ref_nce8x/seed0/step_24576/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 20.988819875776397,\n  \"contract_passed\": true\n}\n",
+    "sha256": "06e6c9bd01884a840f77d3bf6fe540cfd2e954aaa75f343db58b266e55dfb9c0"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X5/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"X5\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 24576,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 128,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"gpu1901\",\n  \"dataloader_workers\": 1,\n  \"pid\": 692288\n}\n",
+    "sha256": "286491dfa6c1d27b87a75a09b9087dc42c144c702ce40ca6d68e224f915c1657"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X5/cnn-mlp-ref_nce8x/seed0/config.json": {
+    "content": "{\n  \"combo\": \"cnn-mlp-ref_nce8x\",\n  \"encoder\": \"cnn\",\n  \"predictor\": \"mlp\",\n  \"loss\": \"ref_nce8x\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"batch_size\": 128,\n  \"val_frac\": 0.1,\n  \"resume_step\": 0,\n  \"resume_checkpoint\": null,\n  \"continuation_lr\": null,\n  \"continuation_schedule_steps\": null,\n  \"train_episodes\": 2999,\n  \"precision\": \"32-true\",\n  \"loss_weights\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"disable_tf32\": true,\n  \"encoder_config\": null,\n  \"optim\": {\n    \"encoder\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    },\n    \"predictor\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    }\n  },\n  \"ref_long\": {\n    \"dim\": 256,\n    \"width\": 32,\n    \"hidden\": 512\n  },\n  \"lewm_long\": {\n    \"dim\": 96,\n    \"heads\": 4,\n    \"dim_head\": 24,\n    \"patch\": 8,\n    \"enc_depth\": 6,\n    \"enc_mlp\": 384,\n    \"pred_depth\": 6,\n    \"pred_mlp\": 384,\n    \"proj_hidden\": 384,\n    \"pred_dropout\": 0.1,\n    \"sigreg_weight\": 0.1\n  },\n  \"parameters\": {\n    \"encoder\": 956192,\n    \"predictor\": 616448\n  },\n  \"float32_mib\": 6.0,\n  \"onnx_mib\": 6.04,\n  \"train_seconds\": 4319.7,\n  \"host\": \"gpu1901\",\n  \"gpu\": \"NVIDIA GeForce RTX 2080 Ti\",\n  \"torch\": \"2.14.1+cu130\",\n  \"python\": \"3.11.17\",\n  \"git_commit\": \"ea83c90a6957c30d1253c64ac02c38a074af3e3b\",\n  \"slurm_job_id\": \"245511\"\n}\n",
+    "sha256": "d844ade2339d790a477b4fe5f37d2f3f3330b855703a14917fda250272e3b3c9"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X5/cnn-mlp-ref_nce8x/seed0/done.json": {
+    "content": "{\"eval_exit_codes\": {}, \"train_seconds\": 4319.7}\n",
+    "sha256": "38f7b942cbe6337ff19279d3d76b24ec94dab4399185207d836b29e7013dffc4"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X5/cnn-mlp-ref_nce8x/seed0/step_04096/export.json": {
+    "content": "{\n  \"global_step\": 4096,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1572640,\n  \"onnx_bytes\": 6335582\n}\n",
+    "sha256": "0faa67cfa05c4141c983101a2d4682334812ecc2265ebf92e08bf1ad1c9e2c13"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X5/cnn-mlp-ref_nce8x/seed0/step_04096/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.042081832885742,\n  \"cpu_estimated_seconds\": 12.446408839779005,\n  \"contract_passed\": true\n}\n",
+    "sha256": "4f43d2ef9501f2e38fb759163512feeae230494996af41f8e9696b3f87976337"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X5/cnn-mlp-ref_nce8x/seed0/step_08192/export.json": {
+    "content": "{\n  \"global_step\": 8192,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1572640,\n  \"onnx_bytes\": 6335582\n}\n",
+    "sha256": "d3cfa28a40fb9c0305dc52d89677a41f07a6f4039cb9f32c7334170317ccda42"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X5/cnn-mlp-ref_nce8x/seed0/step_08192/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.042081832885742,\n  \"cpu_estimated_seconds\": 13.215486898709425,\n  \"contract_passed\": true\n}\n",
+    "sha256": "65ad001c40229157d19739c451e1c0a8b1a2ab2316876b892552c5e48df5239b"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X5/cnn-mlp-ref_nce8x/seed0/step_16384/export.json": {
+    "content": "{\n  \"global_step\": 16384,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1572640,\n  \"onnx_bytes\": 6335582\n}\n",
+    "sha256": "4f4ef8057fae3e78a6ef490a7052f52aa4e13c4450be8e93baae593e131c3cd5"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X5/cnn-mlp-ref_nce8x/seed0/step_16384/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.042081832885742,\n  \"cpu_estimated_seconds\": 14.83406496927129,\n  \"contract_passed\": true\n}\n",
+    "sha256": "2ec44c872fae84c24717fbdfca7d888bd4e99aaa343bbe88627d4b813150607a"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X5/cnn-mlp-ref_nce8x/seed0/step_24576/export.json": {
+    "content": "{\n  \"global_step\": 24576,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1572640,\n  \"onnx_bytes\": 6335582\n}\n",
+    "sha256": "aaa625a0b984326be5a382742f5f73dd48f9eab73e79ae4d5be5ac81c51e16fa"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X5/cnn-mlp-ref_nce8x/seed0/step_24576/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.042081832885742,\n  \"cpu_estimated_seconds\": 13.361803084223013,\n  \"contract_passed\": true\n}\n",
+    "sha256": "72501233b1fa26f951d4269758be5b0afb447acd3c80045c65bc75f9369422b3"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X6/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"X6\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 24576,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 128,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"gpu1902\",\n  \"dataloader_workers\": 1,\n  \"pid\": 821979\n}\n",
+    "sha256": "0545886d35aabedcff1eb61c5d50205f5dae6e33f6410eece86031b690278cca"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X6/cnn-mlp-ref_nce8x/seed0/config.json": {
+    "content": "{\n  \"combo\": \"cnn-mlp-ref_nce8x\",\n  \"encoder\": \"cnn\",\n  \"predictor\": \"mlp\",\n  \"loss\": \"ref_nce8x\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"batch_size\": 128,\n  \"val_frac\": 0.1,\n  \"resume_step\": 0,\n  \"resume_checkpoint\": null,\n  \"continuation_lr\": null,\n  \"continuation_schedule_steps\": null,\n  \"train_episodes\": 2999,\n  \"precision\": \"32-true\",\n  \"loss_weights\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"disable_tf32\": true,\n  \"encoder_config\": null,\n  \"optim\": {\n    \"encoder\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    },\n    \"predictor\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    }\n  },\n  \"ref_long\": {\n    \"dim\": 256,\n    \"width\": 32,\n    \"hidden\": 512\n  },\n  \"lewm_long\": {\n    \"dim\": 96,\n    \"heads\": 4,\n    \"dim_head\": 24,\n    \"patch\": 8,\n    \"enc_depth\": 6,\n    \"enc_mlp\": 384,\n    \"pred_depth\": 6,\n    \"pred_mlp\": 384,\n    \"proj_hidden\": 384,\n    \"pred_dropout\": 0.1,\n    \"sigreg_weight\": 0.1\n  },\n  \"parameters\": {\n    \"encoder\": 873544,\n    \"predictor\": 1031760\n  },\n  \"float32_mib\": 7.27,\n  \"onnx_mib\": 7.39,\n  \"train_seconds\": 4444.0,\n  \"host\": \"gpu1902\",\n  \"gpu\": \"NVIDIA GeForce RTX 2080 Ti\",\n  \"torch\": \"2.14.1+cu130\",\n  \"python\": \"3.11.17\",\n  \"git_commit\": \"ea83c90a6957c30d1253c64ac02c38a074af3e3b\",\n  \"slurm_job_id\": \"245508\"\n}\n",
+    "sha256": "a86ee7517bdf0c9e138c7977c152536e470f55c97d19f7c6933bfb66d8ef3bf3"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X6/cnn-mlp-ref_nce8x/seed0/done.json": {
+    "content": "{\"eval_exit_codes\": {}, \"train_seconds\": 4444.0}\n",
+    "sha256": "0b233ce788614346d84e4028d6dded4c4141a85aa36606a946d2c1b1efe4bd19"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X6/cnn-mlp-ref_nce8x/seed0/step_04096/export.json": {
+    "content": "{\n  \"global_step\": 4096,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1905304,\n  \"onnx_bytes\": 7747305\n}\n",
+    "sha256": "9ce5ddae56cfb462630351d6b471374ed0e95f9290ed5ebcc3df62221bc574e8"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X6/cnn-mlp-ref_nce8x/seed0/step_04096/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 7.388405799865723,\n  \"cpu_estimated_seconds\": 22.408488063660478,\n  \"contract_passed\": true\n}\n",
+    "sha256": "37102514922cda6bc9cc04bbcc1d6d7c6643bcf19f996e8cda113229a4feb64b"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X6/cnn-mlp-ref_nce8x/seed0/step_08192/export.json": {
+    "content": "{\n  \"global_step\": 8192,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1905304,\n  \"onnx_bytes\": 7747305\n}\n",
+    "sha256": "1a54cf57d4cd4f2d76262f5a74da4d482be63c8d70982e93fd7a8c6cc3101251"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X6/cnn-mlp-ref_nce8x/seed0/step_08192/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 7.388405799865723,\n  \"cpu_estimated_seconds\": 47.261538461538464,\n  \"contract_passed\": true\n}\n",
+    "sha256": "94040cbb01430c90db563576135d0b62f13dabd37a194f16dc2744e052846f6a"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X6/cnn-mlp-ref_nce8x/seed0/step_16384/export.json": {
+    "content": "{\n  \"global_step\": 16384,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1905304,\n  \"onnx_bytes\": 7747305\n}\n",
+    "sha256": "6c9730b6dd1221d411c6e5b36ca2fa361ed4d8edd40652cd5eadec8e0e857f56"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X6/cnn-mlp-ref_nce8x/seed0/step_16384/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 7.388405799865723,\n  \"cpu_estimated_seconds\": 20.97579143389199,\n  \"contract_passed\": true\n}\n",
+    "sha256": "630dd090355f32799d06bfa5477d87449479a6d3a593583dc42f0e1ac94c2792"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X6/cnn-mlp-ref_nce8x/seed0/step_24576/export.json": {
+    "content": "{\n  \"global_step\": 24576,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1905304,\n  \"onnx_bytes\": 7747305\n}\n",
+    "sha256": "e61abee3cd82feeaf3948fc509589afebd92eb421bfc5f127f0b03c11938c5a1"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X6/cnn-mlp-ref_nce8x/seed0/step_24576/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 7.388405799865723,\n  \"cpu_estimated_seconds\": 22.528,\n  \"contract_passed\": true\n}\n",
+    "sha256": "336a1b19185923a3ae5301a173234b4eb8be13f117515af3c4f1cf8d17d0048d"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X7/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"X7\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 24576,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 128,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"gpu2003\",\n  \"dataloader_workers\": 1,\n  \"pid\": 1361225\n}\n",
+    "sha256": "f57270935b59224a862a07a11075e48b44697027e4e16e14d82bc2f2f7839231"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X7/cnn-mlp-ref_nce8x/seed0/config.json": {
+    "content": "{\n  \"combo\": \"cnn-mlp-ref_nce8x\",\n  \"encoder\": \"cnn\",\n  \"predictor\": \"mlp\",\n  \"loss\": \"ref_nce8x\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"batch_size\": 128,\n  \"val_frac\": 0.1,\n  \"resume_step\": 0,\n  \"resume_checkpoint\": null,\n  \"continuation_lr\": null,\n  \"continuation_schedule_steps\": null,\n  \"train_episodes\": 2999,\n  \"precision\": \"32-true\",\n  \"loss_weights\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"disable_tf32\": true,\n  \"encoder_config\": null,\n  \"optim\": {\n    \"encoder\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    },\n    \"predictor\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    }\n  },\n  \"ref_long\": {\n    \"dim\": 256,\n    \"width\": 32,\n    \"hidden\": 512\n  },\n  \"lewm_long\": {\n    \"dim\": 96,\n    \"heads\": 4,\n    \"dim_head\": 24,\n    \"patch\": 8,\n    \"enc_depth\": 6,\n    \"enc_mlp\": 384,\n    \"pred_depth\": 6,\n    \"pred_mlp\": 384,\n    \"proj_hidden\": 384,\n    \"pred_dropout\": 0.1,\n    \"sigreg_weight\": 0.1\n  },\n  \"parameters\": {\n    \"encoder\": 873544,\n    \"predictor\": 631392\n  },\n  \"float32_mib\": 5.74,\n  \"onnx_mib\": 6.1,\n  \"train_seconds\": 5698.8,\n  \"host\": \"gpu2003\",\n  \"gpu\": \"NVIDIA GeForce RTX 2080 Ti\",\n  \"torch\": \"2.14.1+cu130\",\n  \"python\": \"3.11.17\",\n  \"git_commit\": \"ea83c90a6957c30d1253c64ac02c38a074af3e3b\",\n  \"slurm_job_id\": \"245510\"\n}\n",
+    "sha256": "23edf1402fcddf6ed58f7179ad01fafe5fdda4d1e8640074577bfdab20e09182"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X7/cnn-mlp-ref_nce8x/seed0/done.json": {
+    "content": "{\"eval_exit_codes\": {}, \"train_seconds\": 5698.8}\n",
+    "sha256": "36a02eda3857a9a7eb9457e246ab37298a304ffc1b63e4c1c8068cd171338cb6"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X7/cnn-mlp-ref_nce8x/seed0/step_04096/export.json": {
+    "content": "{\n  \"global_step\": 4096,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1504936,\n  \"onnx_bytes\": 6391635\n}\n",
+    "sha256": "c18af29dce9befac92debc2407478cfbeca4e887c0e96db5140942f5f83fb306"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X7/cnn-mlp-ref_nce8x/seed0/step_04096/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.095538139343262,\n  \"cpu_estimated_seconds\": 25.236743838685587,\n  \"contract_passed\": true\n}\n",
+    "sha256": "a98bb126b6b15b73c51cffb24a7ee89903c39dd7a22738180d0e5a9e98217520"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X7/cnn-mlp-ref_nce8x/seed0/step_08192/export.json": {
+    "content": "{\n  \"global_step\": 8192,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1504936,\n  \"onnx_bytes\": 6391635\n}\n",
+    "sha256": "121d7b54f576fa00073bd8ae565844e9a77276a9da9e2b861f911b4a40022842"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X7/cnn-mlp-ref_nce8x/seed0/step_08192/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.095538139343262,\n  \"cpu_estimated_seconds\": 23.564853556485357,\n  \"contract_passed\": true\n}\n",
+    "sha256": "f1462a64d553d36e8e02180ad1431405741b803dbe6fe77720fb6eeb0b2ea2e6"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X7/cnn-mlp-ref_nce8x/seed0/step_16384/export.json": {
+    "content": "{\n  \"global_step\": 16384,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1504936,\n  \"onnx_bytes\": 6391635\n}\n",
+    "sha256": "90f55cd482415008613ce04741ff45fdd039b247095f6829940a65e92424fdeb"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X7/cnn-mlp-ref_nce8x/seed0/step_16384/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.095538139343262,\n  \"cpu_estimated_seconds\": 35.310344827586206,\n  \"contract_passed\": true\n}\n",
+    "sha256": "3d535cada1090df8e16b10bddbb4d049ec4c1993a07bb96922ee51fa9c0f1a55"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X7/cnn-mlp-ref_nce8x/seed0/step_24576/export.json": {
+    "content": "{\n  \"global_step\": 24576,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1504936,\n  \"onnx_bytes\": 6391635\n}\n",
+    "sha256": "916fbfb4683ba689f507578d6b07d467f8041eccb7141ad7ec9b8b6edc76dda3"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X7/cnn-mlp-ref_nce8x/seed0/step_24576/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.095538139343262,\n  \"cpu_estimated_seconds\": 33.557100297914594,\n  \"contract_passed\": true\n}\n",
+    "sha256": "380f28aea85b5e292dcf0b83f20168913120674f066a03ad96b3da21e7950f5d"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X8/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"X8\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 24576,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 128,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"gpu2301\",\n  \"dataloader_workers\": 1,\n  \"pid\": 4020320\n}\n",
+    "sha256": "0cc6e519c42afc6905ddead5dd89dbb56f4cae6456c013edc6f7797ddbc51b0c"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X8/cnn-mlp-ref_nce8x/seed0/config.json": {
+    "content": "{\n  \"combo\": \"cnn-mlp-ref_nce8x\",\n  \"encoder\": \"cnn\",\n  \"predictor\": \"mlp\",\n  \"loss\": \"ref_nce8x\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"batch_size\": 128,\n  \"val_frac\": 0.1,\n  \"resume_step\": 0,\n  \"resume_checkpoint\": null,\n  \"continuation_lr\": null,\n  \"continuation_schedule_steps\": null,\n  \"train_episodes\": 2999,\n  \"precision\": \"32-true\",\n  \"loss_weights\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"disable_tf32\": true,\n  \"encoder_config\": null,\n  \"optim\": {\n    \"encoder\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    },\n    \"predictor\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    }\n  },\n  \"ref_long\": {\n    \"dim\": 256,\n    \"width\": 32,\n    \"hidden\": 512\n  },\n  \"lewm_long\": {\n    \"dim\": 96,\n    \"heads\": 4,\n    \"dim_head\": 24,\n    \"patch\": 8,\n    \"enc_depth\": 6,\n    \"enc_mlp\": 384,\n    \"pred_depth\": 6,\n    \"pred_mlp\": 384,\n    \"proj_hidden\": 384,\n    \"pred_dropout\": 0.1,\n    \"sigreg_weight\": 0.1\n  },\n  \"parameters\": {\n    \"encoder\": 873544,\n    \"predictor\": 687776\n  },\n  \"float32_mib\": 5.96,\n  \"onnx_mib\": 6.06,\n  \"train_seconds\": 3743.8,\n  \"host\": \"gpu2301\",\n  \"gpu\": \"NVIDIA L40\",\n  \"torch\": \"2.14.1+cu130\",\n  \"python\": \"3.11.17\",\n  \"git_commit\": \"ea83c90a6957c30d1253c64ac02c38a074af3e3b\",\n  \"slurm_job_id\": \"247779\"\n}\n",
+    "sha256": "953b6fd8a96fef1356e7c06ea3e139804ebac9ba33839e4aa280ef6a8ef5222c"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X8/cnn-mlp-ref_nce8x/seed0/done.json": {
+    "content": "{\"eval_exit_codes\": {}, \"train_seconds\": 3743.8}\n",
+    "sha256": "004798566671e75eda3350d9f1a1793a906d055e0439e439d4dea809eef88309"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X8/cnn-mlp-ref_nce8x/seed0/step_04096/export.json": {
+    "content": "{\n  \"global_step\": 4096,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "4e04b7b4eb7948f04f234517f481c8213e4c833262d1c9652ba6fc06090f1a51"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X8/cnn-mlp-ref_nce8x/seed0/step_04096/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 23.982966643009227,\n  \"contract_passed\": true\n}\n",
+    "sha256": "78eb36f8934b9af178bd093b61e31f87d53e85a9754065fa2328637b8450b04f"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X8/cnn-mlp-ref_nce8x/seed0/step_08192/export.json": {
+    "content": "{\n  \"global_step\": 8192,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "3f7958c00ef83851ffc2b3dc9912832ff9b8c73c534f57849f02e6ee7387ac0c"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X8/cnn-mlp-ref_nce8x/seed0/step_08192/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 42.61286254728878,\n  \"contract_passed\": true\n}\n",
+    "sha256": "8de6e3f3cd2290d95130052226cbe68bcb13d3053beaeec64f8305be6f0a5b85"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X8/cnn-mlp-ref_nce8x/seed0/step_16384/export.json": {
+    "content": "{\n  \"global_step\": 16384,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "9ce7e46ffda6715277ce93f8746dc6f0bf16170cce5cafc32b46b63b9ce3ccce"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X8/cnn-mlp-ref_nce8x/seed0/step_16384/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 26.074074074074073,\n  \"contract_passed\": true\n}\n",
+    "sha256": "3ff91f214eebaec3382768879daf013bdeb4709c548733606767fdecb1cde81c"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X8/cnn-mlp-ref_nce8x/seed0/step_24576/export.json": {
+    "content": "{\n  \"global_step\": 24576,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "3103b3c99d5908cc94b62be7750d552b8dbae3b6baad5e03aaba42eec3ddbdae"
+  },
+  "corpus/experiments/breakthrough_campaign/training/X8/cnn-mlp-ref_nce8x/seed0/step_24576/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 21.914396887159533,\n  \"contract_passed\": true\n}\n",
+    "sha256": "6be4473f69c775d011f14ba3bd0c3d4d90e834c93dd6c92316330297a4222e9d"
+  },
+  "corpus/experiments/breakthrough_campaign/validation/L1/passed.json": {
+    "content": "{\n  \"steps\": 100000,\n  \"parameters\": 1572640,\n  \"onnx_mib\": 6.042081832885742,\n  \"cpu_estimated_seconds\": 28.18348623853211,\n  \"contract_passed\": true\n}\n",
+    "sha256": "430c79138b553302d8e35bcf1b33ca170eca4057a377f58524ab27829a535e0b"
+  },
+  "corpus/experiments/breakthrough_campaign/validation/L2/passed.json": {
+    "content": "{\n  \"steps\": 100000,\n  \"parameters\": 1561320,\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 40.86094316807739,\n  \"contract_passed\": true\n}\n",
+    "sha256": "63878b40e34631fe5d3cf98960013df7d9a2e2b92d51f96a508476ec386807ff"
+  },
+  "corpus/experiments/breakthrough_campaign/validation/L3/passed.json": {
+    "content": "{\n  \"steps\": 100000,\n  \"parameters\": 1561320,\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 19.680838672102503,\n  \"contract_passed\": true\n}\n",
+    "sha256": "60b1bee475d59045ec446c133b240d43dba6634b83e9195a9fdfc5f64579df1b"
+  },
+  "corpus/experiments/breakthrough_campaign/validation/L4/passed.json": {
+    "content": "{\n  \"steps\": 100000,\n  \"parameters\": 1561320,\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 41.61576354679803,\n  \"contract_passed\": true\n}\n",
+    "sha256": "ab053438ed992a632be3337be64713dbdb7538145fd02a06965123054c0c4553"
+  },
+  "corpus/experiments/breakthrough_campaign/validation/X1/passed.json": {
+    "content": "{\n  \"steps\": 24576,\n  \"parameters\": 903648,\n  \"onnx_mib\": 5.546579360961914,\n  \"cpu_estimated_seconds\": 42.45226130653266,\n  \"contract_passed\": true\n}\n",
+    "sha256": "5ba9b2862c2247c5f28bfd06cfe7573f5aca6df5e8b7a76e8fbae5f08b56645a"
+  },
+  "corpus/experiments/breakthrough_campaign/validation/X2/passed.json": {
+    "content": "{\n  \"steps\": 24576,\n  \"parameters\": 1420536,\n  \"onnx_mib\": 7.099390029907227,\n  \"cpu_estimated_seconds\": 53.80891719745223,\n  \"contract_passed\": true\n}\n",
+    "sha256": "ba26d7cf18cf11b659769009391d30a1d6faae1ba324749810e9ac347e8af15a"
+  },
+  "corpus/experiments/breakthrough_campaign/validation/X3/passed.json": {
+    "content": "{\n  \"steps\": 24576,\n  \"parameters\": 903648,\n  \"onnx_mib\": 5.546579360961914,\n  \"cpu_estimated_seconds\": 41.66707768187423,\n  \"contract_passed\": true\n}\n",
+    "sha256": "79d60ebeb2000fc8bffd026a35d6e34a5702280edefeabe51439a75550275a0e"
+  },
+  "corpus/experiments/breakthrough_campaign/validation/X3/spatial_scale.json": {
+    "content": "{\n  \"coefficient\": 7.1619625717800846,\n  \"weighted_global_mse\": 25.094850540161133,\n  \"raw_spatial_mse\": 3.5039069652557373,\n  \"batches\": 4,\n  \"episode_subset\": \"last 64 training episodes\"\n}\n",
+    "sha256": "ff82cee7be9a464ef803bb95f487635be81f161bf620a026e9f1b866323e39f8"
+  },
+  "corpus/experiments/breakthrough_campaign/validation/X4/passed.json": {
+    "content": "{\n  \"steps\": 24576,\n  \"parameters\": 1561320,\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 20.018957345971565,\n  \"contract_passed\": true\n}\n",
+    "sha256": "a343af2d0e1711dcf3d676c3fb224a60541c1f019457520e2f8fd67b08263c6b"
+  },
+  "corpus/experiments/breakthrough_campaign/validation/X5/passed.json": {
+    "content": "{\n  \"steps\": 24576,\n  \"parameters\": 1572640,\n  \"onnx_mib\": 6.042081832885742,\n  \"cpu_estimated_seconds\": 17.51788491446345,\n  \"contract_passed\": true\n}\n",
+    "sha256": "16c47af72bc29a44a50c180ef2f0a2c16ba77fc3214c6ccc55942dde1dcbec20"
+  },
+  "corpus/experiments/breakthrough_campaign/validation/X6/passed.json": {
+    "content": "{\n  \"steps\": 24576,\n  \"parameters\": 1905304,\n  \"onnx_mib\": 7.388405799865723,\n  \"cpu_estimated_seconds\": 26.883054892601432,\n  \"contract_passed\": true\n}\n",
+    "sha256": "f40777c4c5d6338d3e014d7da2a1a92ae501d0ef0c06e4fc08e3ef6a56b4d8bb"
+  },
+  "corpus/experiments/breakthrough_campaign/validation/X7/passed.json": {
+    "content": "{\n  \"steps\": 24576,\n  \"parameters\": 1504936,\n  \"onnx_mib\": 6.095538139343262,\n  \"cpu_estimated_seconds\": 31.939508506616257,\n  \"contract_passed\": true\n}\n",
+    "sha256": "8ca0fa505107cf77b84a354294243468bf05e0bd92802eec5b1c7836404483fc"
+  },
+  "corpus/experiments/breakthrough_campaign/validation/X8/corruption.json": {
+    "content": "{\n  \"relative_rms\": [\n    [\n      [\n        0.03924698755145073,\n        0.13288506865501404\n      ],\n      [\n        0.046279795467853546,\n        0.14118942618370056\n      ],\n      [\n        0.05125061050057411,\n        0.13762515783309937\n      ],\n      [\n        0.05581288039684296,\n        0.1386343240737915\n      ],\n      [\n        0.061598751693964005,\n        0.15057875216007233\n      ]\n    ],\n    [\n      [\n        0.1948917955160141,\n        0.4129898250102997\n      ],\n      [\n        0.2896897494792938,\n        0.4336906373500824\n      ],\n      [\n        0.35512036085128784,\n        0.42866194248199463\n      ],\n      [\n        0.4046885371208191,\n        0.4554162621498108\n      ],\n      [\n        0.44595491886138916,\n        0.47397252917289734\n      ]\n    ]\n  ],\n  \"development_windows\": 23992,\n  \"checkpoint\": \"corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_24576/training.ckpt\",\n  \"scale_ceiling_multiple\": 2\n}\n",
+    "sha256": "97cd7401309de19991f6aad1b0a70df9c7a597e7f9b5fb8530081141f31389bf"
+  },
+  "corpus/experiments/breakthrough_campaign/validation/X8/passed.json": {
+    "content": "{\n  \"steps\": 24576,\n  \"parameters\": 1561320,\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 26.670876085240725,\n  \"contract_passed\": true\n}\n",
+    "sha256": "e8a9966748345b79939345b5d378ac028c4dc83d1ed056ff5572bc526a8fa9f1"
+  }
+}

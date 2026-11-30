@@ -1,0 +1,18 @@
+Variant,Control,Split,Retrieval delta (pp),Late retrieval delta (pp),Green displacement delta (px),Red displacement delta (px)
+Y2,X3,screen,0.299,-0.15,1.731,1.554
+Y2,X3,confirm,-0.633,-1.657,1.51,1.593
+Y3,X4,screen,-1.497,-3.219,-0.302,0.314
+Y3,X4,confirm,0.0,-0.226,-0.272,-0.085
+Y3,X8,screen,-0.09,-0.898,-0.266,0.111
+Y4,X4,screen,-0.629,-1.123,6.072,0.285
+Y4,X4,confirm,0.512,0.979,5.774,-0.039
+Y5,X4,screen,0.15,-0.299,-0.32,0.015
+Y5,X4,confirm,0.271,-0.452,-0.346,-0.206
+Y6,X4,screen,-0.15,-0.749,-0.147,0.238
+Y6,X4,confirm,0.482,0.226,-0.102,-0.116
+Y7,X3,screen,-0.359,-0.599,-3.732,-0.202
+Y7,X3,confirm,-0.633,-1.581,-3.509,-0.312
+Y8,X4,screen,0.329,0.823,-0.222,0.222
+Y8,X4,confirm,1.265,1.28,-0.216,-0.113
+Y8,X6,screen,1.317,1.497,0.033,-1.667
+Y8,X6,confirm,1.777,2.786,0.059,-1.613

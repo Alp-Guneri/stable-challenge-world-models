@@ -1,0 +1,3 @@
+anchor,conceptual_official_score,top1,motion_r2,blend,screen_evaluation,artifact_sha256
+local_floor,0,0.024850299401197606,0.3753583775351671,0.0,corpus/experiments/campaign-stage1/evaluation/screen/floor,08a4289cb708ca44865ae162f079ca322a348a0f547a823fe5acde34a803acd6
+bundled_organizer,1,0.738622754491018,0.9606705607067332,0.9758118408734762,corpus/experiments/proxy_calibration/numerical/screen/organizer_reference,e1e9fda07b0772e1114f8865eb45349291e971850c92841d2b0caa06f542484f

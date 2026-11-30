@@ -1,0 +1,174 @@
+{
+  "recommended": "retrieval",
+  "shortlist_proxies": [
+    "retrieval",
+    "late_retrieval",
+    "retrieval_75_nmse_25",
+    "blend_50"
+  ],
+  "normalizers": {
+    "action_top1": [
+      0.0,
+      0.818562874251497
+    ],
+    "motion_r2": [
+      0.3753583775351671,
+      0.9602691327132366
+    ],
+    "nmse": [
+      0.11781108379364014,
+      0.05954305715858936
+    ],
+    "predicted_displacement_mlp_rmse": [
+      13.95734394010591,
+      4.7130087394515465
+    ],
+    "predicted_velocity_mlp_rmse": [
+      1.777565010639594,
+      0.9066647050695529
+    ],
+    "top1": [
+      0.024850299401197606,
+      0.7754491017964072
+    ],
+    "top1_green": [
+      0.013440860215053765,
+      0.6720430107526882
+    ],
+    "top1_late": [
+      0.008982035928143714,
+      0.6721556886227544
+    ],
+    "top1_red": [
+      0.03918918918918919,
+      0.9054054054054055
+    ],
+    "top1_within": [
+      0.024850299401197606,
+      0.7754491017964072
+    ]
+  },
+  "definitions": {
+    "blend_50": {
+      "top1": 0.5,
+      "motion_r2": 0.5
+    },
+    "retrieval_75_motion_25": {
+      "top1": 0.75,
+      "motion_r2": 0.25
+    },
+    "retrieval": {
+      "top1": 1
+    },
+    "within_retrieval": {
+      "top1_within": 1
+    },
+    "late_retrieval": {
+      "top1_late": 1
+    },
+    "balanced_scene_retrieval": {
+      "top1_green": 0.5,
+      "top1_red": 0.5
+    },
+    "retrieval_75_nmse_25": {
+      "top1": 0.75,
+      "nmse": 0.25
+    },
+    "retrieval_75_action_25": {
+      "top1": 0.75,
+      "action_top1": 0.25
+    },
+    "retrieval_75_velocity_25": {
+      "top1": 0.75,
+      "predicted_velocity_mlp_rmse": 0.25
+    },
+    "retrieval_75_displacement_25": {
+      "top1": 0.75,
+      "predicted_displacement_mlp_rmse": 0.25
+    },
+    "retrieval_70_nmse_15_action_15": {
+      "top1": 0.7,
+      "nmse": 0.15,
+      "action_top1": 0.15
+    }
+  },
+  "rule": "Prefer retrieval. Alternatives must improve held-out pair ranking in recent, clean and recent excluding G1, without increasing recent leave-family-out MAE.",
+  "finalists": [
+    "G4_24576",
+    "G7_24576",
+    "G2_24576",
+    "F2_32768"
+  ],
+  "controls": [
+    "F5_24576",
+    "G2_24576",
+    "G5_24576",
+    "G6_24576",
+    "F3_24576",
+    "nce8_s0_24576",
+    "F2_24576"
+  ],
+  "confirmation": [
+    {
+      "id": "G4_24576",
+      "artifact": "corpus/experiments/campaign-stage7/training/G4/cnn-mlp-ref_nce8x/seed1/step_24576/model.onnx",
+      "sha256": "95550fad3988c581dc5ea2f1bfb06ab27f4b091e59ae27abd797ab5ed16f2161"
+    },
+    {
+      "id": "G7_24576",
+      "artifact": "corpus/experiments/campaign-stage7/training/G7/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+      "sha256": "3a5cc5cd19e4f0a2172b71e1b6416c36aa54c80fd43e1dd0e928cb6b9b73aa36"
+    },
+    {
+      "id": "G2_24576",
+      "artifact": "corpus/experiments/campaign-stage7/training/G2/cnn-mlp-ref_nce8x/seed1/step_24576/model.onnx",
+      "sha256": "d6bccedbdd8e59b13be54e82d32a01f0cc6dc40da1b0fa14832a912fb0e9e0ee"
+    },
+    {
+      "id": "F2_32768",
+      "artifact": "corpus/experiments/campaign-f2-continuation/training/F2_continuation/cnn-mlp-ref_nce8x/seed0/step_32768/model.onnx",
+      "sha256": "0d516d62cd8e2fb3397908fd8f18803eb21a7efbc21260f0223b3d88cbab894f"
+    },
+    {
+      "id": "F5_24576",
+      "artifact": "corpus/experiments/campaign-stage6-final/training/F5/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+      "sha256": "1faa6b8a1768c768983e3c3d961d14d723c5db3964dd8a1c5e6270307c0cfc7f"
+    },
+    {
+      "id": "G5_24576",
+      "artifact": "corpus/experiments/campaign-stage7/training/G5/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+      "sha256": "98cf2638eab37baa7ba650bc8997a9bed7dc3f6e21c3c4d487797ede0dd5b3f1"
+    },
+    {
+      "id": "G6_24576",
+      "artifact": "corpus/experiments/campaign-stage7/training/G6/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+      "sha256": "19bf04d088456a3ee56b306eadc95124f87b51f6deeb216bc40555a01b7e04d6"
+    },
+    {
+      "id": "F3_24576",
+      "artifact": "corpus/experiments/campaign-stage6-final/training/F3/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+      "sha256": "6a1a715be653c825abaf7c3610de6b497253b2a6efb589675f536b51342d242e"
+    },
+    {
+      "id": "nce8_s0_24576",
+      "artifact": "corpus/experiments/campaign-stage6/training/nce8_s0/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+      "sha256": "42d448858b2e325045377371f4a8560c38a266c3fa047299db074628632c9d5a"
+    },
+    {
+      "id": "F2_24576",
+      "artifact": "corpus/experiments/campaign-stage6-final/training/F2/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+      "sha256": "88723a84c1c263637522c8a5d6cc892e207b130c31605d9ddf90202795a4e868"
+    },
+    {
+      "id": "floor",
+      "artifact": "floor.onnx",
+      "sha256": "08a4289cb708ca44865ae162f079ca322a348a0f547a823fe5acde34a803acd6"
+    },
+    {
+      "id": "reference_anchor",
+      "artifact": "ref_holdout.onnx",
+      "sha256": "7a8eb76bdb1ef9a158e269c8d577f143cfc5cfb8eedef18d8c572027d8dc08bb"
+    }
+  ],
+  "submission_rule": "Consider unsubmitted finalists only. Require better final proxy on screening and confirmation, positive confirmation paired retrieval interval versus F5, competitive short/late ranking and no important physical regression. Compare the training seed and architecture controls."
+}

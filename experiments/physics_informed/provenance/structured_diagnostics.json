@@ -1,0 +1,30 @@
+{
+  "corpus/experiments/structured_diagnostics/F5/replay.json": {
+    "content": "{\n  \"top1\": 0.841616766467066,\n  \"estimated_official\": 1.1250144251497007,\n  \"maximum_mlp_rmse_difference\": 9.113341645772266e-07,\n  \"windows\": 668,\n  \"episodes\": 167,\n  \"retrieval_candidates\": 665\n}\n",
+    "sha256": "ca315b48b0e93c3bfe57b3bba86f1e0487f1a3d2f05e1806f22e6e02f1a96b3a"
+  },
+  "corpus/experiments/structured_diagnostics/S1/gradient_provenance.json": {
+    "content": "{\n  \"batches\": 4,\n  \"batch_size\": 128,\n  \"seed\": 4913,\n  \"fit_episodes\": [\n    0,\n    2665\n  ],\n  \"checkpoint_sha256\": \"3bb450cf4f1b034c29b777cddcc91e3996f0172a724cbe3908b8be0949c45585\",\n  \"device\": \"cuda\",\n  \"seconds\": 4.837905667722225,\n  \"peak_gpu_mib\": 1413.15576171875,\n  \"state_unchanged\": true\n}\n",
+    "sha256": "59f3f363c48cbe691743fbfaca5a9288b7961227d8e627f4691b09d63dd459ce"
+  },
+  "corpus/experiments/structured_diagnostics/S1/replay.json": {
+    "content": "{\n  \"top1\": 0.8395209580838323,\n  \"estimated_official\": 1.1221272814371257,\n  \"maximum_mlp_rmse_difference\": 4.111707454512725e-07,\n  \"windows\": 668,\n  \"episodes\": 167,\n  \"retrieval_candidates\": 665\n}\n",
+    "sha256": "96d772669af5a9e5724e9e94d6bd213e744ad64917a85703e2e7950a5ea0799f"
+  },
+  "corpus/experiments/structured_diagnostics/S2/gradient_provenance.json": {
+    "content": "{\n  \"batches\": 4,\n  \"batch_size\": 128,\n  \"seed\": 4913,\n  \"fit_episodes\": [\n    0,\n    2665\n  ],\n  \"checkpoint_sha256\": \"ab72ec7a19607af602b4b25b9e4328bc046286cf1060dfe5473c44c6df0eb41a\",\n  \"device\": \"cuda\",\n  \"seconds\": 4.966392640955746,\n  \"peak_gpu_mib\": 1420.45068359375,\n  \"state_unchanged\": true\n}\n",
+    "sha256": "1850cd978e63489d1130c2c4a95e15091350168ad2aeed36f249d327ff3a6497"
+  },
+  "corpus/experiments/structured_diagnostics/S2/replay.json": {
+    "content": "{\n  \"top1\": 0.847305389221557,\n  \"estimated_official\": 1.1328509580838324,\n  \"maximum_mlp_rmse_difference\": 6.567915864508223e-07,\n  \"windows\": 668,\n  \"episodes\": 167,\n  \"retrieval_candidates\": 665\n}\n",
+    "sha256": "60ceec8eeff1a13fff9339fbd55f0f28b8cf5901ec22bd252be0fb3fbc074e88"
+  },
+  "corpus/experiments/structured_diagnostics/S3/gradient_provenance.json": {
+    "content": "{\n  \"batches\": 4,\n  \"batch_size\": 128,\n  \"seed\": 4913,\n  \"fit_episodes\": [\n    0,\n    2665\n  ],\n  \"checkpoint_sha256\": \"96b5c7406773500fbfd82aef93f2082c5a831a326224caca882958aedf134845\",\n  \"device\": \"cuda\",\n  \"seconds\": 6.626706372015178,\n  \"peak_gpu_mib\": 1423.89208984375,\n  \"state_unchanged\": true\n}\n",
+    "sha256": "de581ad0f78ad25bfb9633a083d89030e4d1a3ed419958ae4088a89d8df67035"
+  },
+  "corpus/experiments/structured_diagnostics/S3/replay.json": {
+    "content": "{\n  \"top1\": 0.8467065868263471,\n  \"estimated_official\": 1.1320260598802392,\n  \"maximum_mlp_rmse_difference\": 3.2227758328673417e-07,\n  \"windows\": 668,\n  \"episodes\": 167,\n  \"retrieval_candidates\": 665\n}\n",
+    "sha256": "a6a56a8ac446b87c0e615b1e5313adee73e9f254cace323186233a40f3af4fa1"
+  }
+}

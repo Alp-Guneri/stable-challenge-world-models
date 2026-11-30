@@ -1,0 +1,283 @@
+historical_family,combo,seed,source,scope
+encoder ablations,cnn-mlp-ref,0,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,cnn-mlp-ref,1,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,cnn-mlp-ref,2,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit-mlp-ref,0,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit-mlp-ref,1,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit-mlp-ref,2,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit-mlp1-ref,0,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit-mlp1-ref,1,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit-mlp1-ref,2,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit_d192-mlp-ref,0,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit_d192-mlp-ref,1,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit_d192-mlp-ref,2,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit_d48-mlp-ref,0,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit_d48-mlp-ref,1,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit_d48-mlp-ref,2,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit_ln-mlp-ref,0,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit_ln-mlp-ref,1,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit_ln-mlp-ref,2,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit_lr1e3-mlp-ref,0,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit_lr1e3-mlp-ref,1,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit_lr1e3-mlp-ref,2,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit_lr5e5-mlp-ref,0,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit_lr5e5-mlp-ref,1,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit_lr5e5-mlp-ref,2,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit_p16-mlp-ref,0,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit_p16-mlp-ref,1,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vit_p16-mlp-ref,2,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vitst-mlp-ref,0,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vitst-mlp-ref,1,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vitst-mlp-ref,2,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vitstack-mlp-ref,0,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vitstack-mlp-ref,1,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+encoder ablations,vitstack-mlp-ref,2,experiments/ablations/results/encoder/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-lewm,0,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-lewm,1,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-lewm,2,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-lewm_nce,0,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-lewm_nce,1,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-lewm_nce,2,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref,0,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref,1,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref,2,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref_nce05x,0,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref_nce05x,1,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref_nce05x,2,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref_nce2x,0,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref_nce2x,1,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref_nce2x,2,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref_nonce,0,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref_nonce,1,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref_nonce,2,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref_novcregt,0,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref_novcregt,1,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref_novcregt,2,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref_tau005,0,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref_tau005,1,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref_tau005,2,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref_tau02,0,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref_tau02,1,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+loss ablations,cnn-mlp-ref_tau02,2,experiments/ablations/results/loss/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,cnn-ar-lewm,0,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,cnn-ar-lewm,1,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,cnn-ar-lewm,2,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,cnn-ar-ref,0,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,cnn-ar-ref,1,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,cnn-ar-ref,2,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,cnn-mlp-lewm,0,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,cnn-mlp-lewm,1,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,cnn-mlp-lewm,2,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,cnn-mlp-ref,0,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,cnn-mlp-ref,1,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,cnn-mlp-ref,2,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,vit-ar-lewm,0,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,vit-ar-lewm,1,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,vit-ar-lewm,2,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,vit-ar-ref,0,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,vit-ar-ref,1,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,vit-ar-ref,2,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,vit-mlp-lewm,0,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,vit-mlp-lewm,1,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,vit-mlp-lewm,2,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,vit-mlp-ref,0,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,vit-mlp-ref,1,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,vit-mlp-ref,2,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,vit-mlp1-ref,0,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,vit-mlp1-ref,1,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+main encoder/predictor ablations,vit-mlp1-ref,2,experiments/ablations/results/main/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce05x,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce05x,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce05x,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce05x_mse12,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce05x_mse12,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce05x_mse12,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce05x_mse6,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce05x_mse6,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce05x_mse6,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce16x,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce16x,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce16x,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce16x_mse12,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce16x_mse12,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce16x_mse12,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce16x_mse6,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce16x_mse6,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce16x_mse6,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce2x,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce2x,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce2x,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce2x_mse12,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce2x_mse12,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce2x_mse12,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce2x_mse6,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce2x_mse6,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce2x_mse6,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce32x,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce32x,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce32x,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce32x_mse12,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce32x_mse12,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce32x_mse12,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce32x_mse6,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce32x_mse6,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce32x_mse6,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce4x,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce4x,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce4x,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce4x_mse12,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce4x_mse12,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce4x_mse12,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce4x_mse6,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce4x_mse6,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce4x_mse6,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce8x,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce8x,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce8x,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce8x_mse12,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce8x_mse12,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce8x_mse12,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce8x_mse6,0,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce8x_mse6,1,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+InfoNCE and regularization weights,cnn-mlp-ref_nce8x_mse6,2,experiments/infonce/results/weights/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref,1,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref,2,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce2x,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce2x,1,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce2x,2,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce2x_v3,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce2x_v4,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce2x_v5,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce2x_v6,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce4x,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce4x,1,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce4x,2,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce4x_v3,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce4x_v4,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce4x_v5,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce4x_v6,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce8x,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce8x,1,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce8x,2,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce8x_v3,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce8x_v4,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce8x_v5,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_nce8x_v6,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc025x_v2,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc025x_v3,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc025x_v4,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc025x_v5,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc025x_v6,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc05x_v2,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc05x_v3,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc05x_v4,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc05x_v5,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc05x_v6,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc16x_v2,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc16x_v3,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc16x_v4,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc16x_v5,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc16x_v6,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc1x_v2,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc1x_v3,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc1x_v4,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc1x_v5,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc1x_v6,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc2x_v2,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc2x_v3,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc2x_v4,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc2x_v5,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc2x_v6,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc32x_v2,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc32x_v3,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc32x_v4,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc32x_v5,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc32x_v6,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc4x_v2,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc4x_v3,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc4x_v4,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc4x_v5,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc4x_v6,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc8x_v2,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc8x_v3,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc8x_v4,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc8x_v5,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_pvc8x_v6,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_rince025x,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_rince05x,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_rince16x,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_rince1x,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_rince2x,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_rince32x,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_rince4x,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+alternative contrastive losses,cnn-mlp-ref_rince8x,0,experiments/infonce/results/contrastive/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn-ar-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn-ar-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn-ar-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn-ar_w5-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn-ar_w5-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn-ar_w5-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn-mlp-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn-mlp-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn-mlp-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn-mlp_w3-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn-mlp_w3-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn-mlp_w3-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn-mlp_w5-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn-mlp_w5-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn-mlp_w5-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn_causal-ar-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn_causal-ar-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn_causal-ar-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn_causal-mlp-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn_causal-mlp-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn_causal-mlp-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn_causalsep-ar-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn_causalsep-ar-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn_causalsep-ar-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn_causalsep-mlp-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn_causalsep-mlp-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn_causalsep-mlp-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn_clip2-ar_w2-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn_clip2-ar_w2-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn_clip2-ar_w2-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn_clip2-mlp-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn_clip2-mlp-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,cnn_clip2-mlp-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst-ar-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst-ar-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst-ar-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst-ar_w5-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst-ar_w5-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst-ar_w5-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst-mlp-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst-mlp-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst-mlp-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst-mlp_w3-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst-mlp_w3-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst-mlp_w3-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst-mlp_w5-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst-mlp_w5-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst-mlp_w5-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst_causal-ar-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst_causal-ar-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst_causal-ar-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst_causal-mlp-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst_causal-mlp-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst_causal-mlp-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst_causalsep-ar-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst_causalsep-ar-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst_causalsep-ar-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst_causalsep-mlp-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst_causalsep-mlp-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst_causalsep-mlp-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst_clip2-ar_w2-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst_clip2-ar_w2-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst_clip2-ar_w2-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst_clip2-mlp-ref,0,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst_clip2-mlp-ref,1,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory
+predictor history,vitst_clip2-mlp-ref,2,experiments/predictor_history/results/all/report/per_run.csv,Historical result row; no identity-verified artifact from this report directory

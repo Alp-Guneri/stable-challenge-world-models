@@ -1,0 +1,174 @@
+{
+  "training_population": [
+    "F5_24576",
+    "G5_24576",
+    "G6_24576",
+    "F3_24576",
+    "nce8_s0_24576",
+    "F2_24576",
+    "G1_24576"
+  ],
+  "fits": {
+    "mean": {
+      "spec": "mean",
+      "columns": [],
+      "inner_rmse": null,
+      "coefficients": [
+        1.1194054285714286
+      ],
+      "standardization_center": [],
+      "standardization_scale": [],
+      "residual_scale": 0.02383018379322844,
+      "prediction_df": 6,
+      "prediction_design_covariance": [
+        [
+          0.14285714285714285
+        ]
+      ]
+    },
+    "bayes_top1_8": {
+      "spec": "bayes_top1_8",
+      "columns": [
+        "top1"
+      ],
+      "inner_rmse": null,
+      "coefficients": [
+        1.1194054285714286,
+        0.0055447769294001545
+      ],
+      "standardization_center": [
+        0.8377245508982035
+      ],
+      "standardization_scale": [
+        0.00425829887584388
+      ],
+      "residual_scale": 0.022158887192885557,
+      "prediction_df": 6,
+      "prediction_design_covariance": [
+        [
+          0.14285714285714285,
+          -9.93913945854902e-16
+        ],
+        [
+          -9.93913945854902e-16,
+          0.06666666666666667
+        ]
+      ]
+    },
+    "bayes_top1_nmse_8_32": {
+      "spec": "bayes_top1_nmse_8_32",
+      "columns": [
+        "top1",
+        "nmse"
+      ],
+      "inner_rmse": null,
+      "coefficients": [
+        1.1194054285714283,
+        0.005561852084872945,
+        -0.0007166300571818023
+      ],
+      "standardization_center": [
+        0.8377245508982035,
+        0.06788491878126347
+      ],
+      "standardization_scale": [
+        0.00425829887584388,
+        0.0036411470851198465
+      ],
+      "residual_scale": 0.022083452614498438,
+      "prediction_df": 6,
+      "prediction_design_covariance": [
+        [
+          0.14285714285714285,
+          -9.916208004478324e-16,
+          -9.624140329567077e-17
+        ],
+        [
+          -9.9162080044783e-16,
+          0.06668122694002504,
+          -0.0006110825489110761
+        ],
+        [
+          -9.624140329567032e-17,
+          -0.0006110825489110865,
+          0.02564662574616347
+        ]
+      ]
+    },
+    "prior_retrieval_nmse_blend_ridge": {
+      "spec": "prior_retrieval_nmse_blend_ridge",
+      "columns": [
+        "old_nmse_blend"
+      ],
+      "inner_rmse": null,
+      "coefficients": [
+        1.1194054285714288,
+        0.005940498176897332
+      ],
+      "standardization_center": [
+        1.0264348628528353
+      ],
+      "standardization_scale": [
+        0.015980486205255603
+      ],
+      "residual_scale": 0.02282158995701407,
+      "prediction_df": 6,
+      "prediction_design_covariance": [
+        [
+          0.14285714285714285,
+          -2.905838834860741e-16
+        ],
+        [
+          2.5426089805031484e-16,
+          0.125
+        ]
+      ]
+    },
+    "anchor_soft_top1": {
+      "spec": "anchor_soft_top1",
+      "columns": [
+        "top1"
+      ],
+      "inner_rmse": null,
+      "coefficients": [
+        1.1196485829995884,
+        0.005866138082321989
+      ],
+      "standardization_center": [
+        0.8377245508982035
+      ],
+      "standardization_scale": [
+        0.00425829887584388
+      ],
+      "residual_scale": 0.02312041541644902,
+      "prediction_df": 5,
+      "prediction_design_covariance": [
+        [
+          0.14131861981015587,
+          0.0008168520150913559
+        ],
+        [
+          0.0008168520150913347,
+          0.0002746177400627267
+        ]
+      ]
+    },
+    "nested_overall": {
+      "spec": "mean",
+      "columns": [],
+      "inner_rmse": 0.025739540326552533,
+      "coefficients": [
+        1.1194054285714286
+      ],
+      "standardization_center": [],
+      "standardization_scale": [],
+      "residual_scale": 0.02383018379322844,
+      "prediction_df": 6,
+      "prediction_design_covariance": [
+        [
+          0.14285714285714285
+        ]
+      ]
+    }
+  }
+}

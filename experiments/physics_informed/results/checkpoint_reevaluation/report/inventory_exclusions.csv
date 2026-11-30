@@ -1,0 +1,120 @@
+path,reason
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/L1/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/L1/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/L2/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/L2/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/L3/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/L3/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/L4/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/L4/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/X1/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/X1/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/X2/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/X2/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/X3/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/X3/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/X4/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/X4/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/X5/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/X5/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/X6/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/X6/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/X7/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/X7/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/X8/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/validation/X8/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/campaign-stage1/milestone_smoke/cnn-mlp-ref/seed0/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/campaign-stage1/milestone_smoke/cnn-mlp-ref/seed0/step_00002/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/campaign-stage1/milestone_smoke/cnn-mlp-ref/seed0/step_00002/training.ckpt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/campaign-stage1/milestone_smoke/cnn-mlp-ref/seed0/step_00004/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/campaign-stage1/milestone_smoke/cnn-mlp-ref/seed0/step_00004/training.ckpt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/campaign-stage1/milestone_smoke/cnn-mlp-ref/seed0/weights.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/campaign-stage6-final/smoke/F1/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/campaign-stage6-final/smoke/F2/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/campaign-stage6-final/smoke/F3/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/campaign-stage6-final/smoke/F4/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/campaign-stage6-final/smoke/F5/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/ensembles/E1_direct/model.onnx,ensemble
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/ensembles/E1_equalized/model.onnx,ensemble
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/ensembles/E2_direct/model.onnx,ensemble
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/ensembles/E2_equalized/model.onnx,ensemble
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/ensembles/E3_direct/model.onnx,ensemble
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/ensembles/E3_equalized/model.onnx,ensemble
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/ensembles/E4_direct/model.onnx,ensemble
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/ensembles/E4_equalized/model.onnx,ensemble
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/ensembles/E5_direct/model.onnx,ensemble
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/ensembles/E5_equalized/model.onnx,ensemble
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/ensembles/E6_direct/model.onnx,ensemble
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/ensembles/E6_equalized/model.onnx,ensemble
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/ensembles/E7_direct/model.onnx,ensemble
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/ensembles/E7_equalized/model.onnx,ensemble
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/smoke/H1/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/smoke/H1/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/smoke/H2/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/smoke/H2/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/smoke/H3/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/smoke/H3/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/smoke/H4/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/smoke/H4/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/smoke/H5/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/smoke/H5/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/smoke/S1/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/smoke/S1/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/smoke/S2/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/smoke/S2/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/smoke/S3/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/smoke/S3/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/validation/Y1/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/validation/Y1/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/validation/Y2/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/validation/Y2/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/validation/Y3/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/validation/Y3/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/validation/Y4/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/validation/Y4/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/validation/Y5/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/validation/Y5/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/validation/Y6/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/validation/Y6/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/validation/Y7/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/validation/Y7/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/validation/Y8/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/validation/Y8/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_z/validation/Z1/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_z/validation/Z1/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_z/validation/Z2/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_z/validation/Z2/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_z/validation/Z3/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_z/validation/Z3/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_z/validation/Z4/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_z/validation/Z4/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_z/validation/diagnostic_smoke/Z1/smoke_training.ckpt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_z/validation/diagnostic_smoke/Z2/smoke_training.ckpt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_z/validation/diagnostic_smoke/Z3/smoke_training.ckpt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_z/validation/diagnostic_smoke/Z4/smoke_training.ckpt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/T1/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/T1/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/T2/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/T2/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/T3/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/T3/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/T4/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/T4/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/T5/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/T5/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/T6/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/T6/smoke.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/resume/full/cnn-mlp-ref_nce8x/seed0/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/resume/full/cnn-mlp-ref_nce8x/seed0/step_00002/training.ckpt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/resume/full/cnn-mlp-ref_nce8x/seed0/step_00004/training.ckpt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/resume/full/cnn-mlp-ref_nce8x/seed0/weights.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/resume/resumed/cnn-mlp-ref_nce8x/seed0/model.onnx,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/resume/resumed/cnn-mlp-ref_nce8x/seed0/spt_resume_00002_local/runs/20261129/150612/9b1687a6002b/checkpoints/last.ckpt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/resume/resumed/cnn-mlp-ref_nce8x/seed0/step_00004/training.ckpt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/resume/resumed/cnn-mlp-ref_nce8x/seed0/weights.pt,validation smoke artifact
+/cs/local/nbu/people/ashah264/stable-challenge-world-models/floor.onnx,untrained floor
+/home/ashah264/.cache/stable-pretraining/runs/20261018/223946/1b632076d003/checkpoints/last.ckpt,stable-pretraining archive from an unrelated working directory
+/home/ashah264/.cache/stable-pretraining/runs/20261019/184128/ba960793944c/checkpoints/epoch=99-step=19500.ckpt,stable-pretraining archive from an unrelated working directory
+/home/ashah264/.cache/stable-pretraining/runs/20261019/184128/ba960793944c/checkpoints/last.ckpt,stable-pretraining archive from an unrelated working directory
+/home/ashah264/.cache/stable-pretraining/runs/20261019/212426/8e81841478f8/checkpoints/epoch=99-step=19500.ckpt,stable-pretraining archive from an unrelated working directory
+/home/ashah264/.cache/stable-pretraining/runs/20261019/212426/8e81841478f8/checkpoints/last.ckpt,stable-pretraining archive from an unrelated working directory

@@ -1,0 +1,793 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>S3 dynamics diagnosis</title>
+<style>body{max-width:1100px;margin:2rem auto;padding:0 1.2rem;font:16px/1.55 system-ui;color:#23362e}
+img{max-width:100%} table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{padding:.35rem .55rem;border-bottom:1px solid #d5e1dd;text-align:left}
+thead{background:#dbece5}a{color:#175941}h1,h2{color:#153e32}code{overflow-wrap:anywhere}</style>
+<h1>Why S3 encodes position better than it forecasts it</h1>
+<h2>Findings</h2>
+<p>The position code is highly decodable in actual future observations. At +25, the <strong>same position-only ridge</strong> reads encoded targets at <strong>0.33 px</strong> pooled RMSE and model predictions at <strong>7.92 px</strong>. It uses only development episodes for fitting and validation. The earlier ~0.33 px versus 7.74 px figures average the two environment RMSEs. See the <a href="same_position_probe.csv">identical-probe replay</a>.</p>
+<p>Replacing future motion at the position head alone changes +25 pooled position RMSE from <strong>7.92</strong> to <strong>7.68 px</strong>. Allowing the corrected motion and its positional consequences to propagate gives <strong>5.86 px</strong>. Correcting only incoming motion gives <strong>6.33 px</strong>. Feeding current motion to the position head gives <strong>9.27 px</strong>. The environment-specific intervals below show which changes are distinguishable on these episodes. The edits change the head's input distribution and do not prove how a retrained position head would behave.</p>
+<p>The explicit motion input has a nonzero local Jacobian. Mean raw Jacobian norms are <strong>0.227</strong> for its 16 inputs and <strong>0.889</strong> for the 512 trunk features. The corresponding response norms for independent one-SD perturbations by feature are <strong>0.191</strong> and <strong>0.416</strong>. These are aggregate local sensitivities and depend on feature correlations and the choice of perturbation scale.</p>
+<p>Teacher forcing gives <strong>3.96 px</strong> at +25, compared with <strong>7.92 px</strong> autoregressively. The first transition is the same in both runs. Its error is the short-horizon modeling floor for this experiment. The later difference estimates the benefit of restoring the encoded state at each boundary. It does not decompose RMSE additively or describe achievable deployment performance.</p>
+<p><strong>Green maze:</strong> Incoming motion repair lowers +25 position RMSE from 8.74 to 6.02 px. Repairing the future motion in the head and stored state lowers it to 5.11 px. The head-only edit gives a smaller gain, 8.74 to 8.34 px, consistent with a larger effect through repeated transitions than through the explicit head input alone. Repairing incoming position also gives 5.11 px. Repairing p and v together gives 4.64 px, close to whole-state teacher forcing at 4.68 px.</p>
+<p><strong>Red wall:</strong> Incoming motion repair changes +25 RMSE from 6.74 to 6.69 px, with an interval crossing zero. Repairing incoming position lowers it to 3.03 px, close to whole-state teacher forcing at 2.81 px. The residual and environment input repairs give little improvement with this readout in either environment. Current-motion substitution worsens predictions, especially in green. The head uses the input, but it is neither the only route for motion effects nor the dominant source of red-wall drift.</p>
+<p>The position block has low absolute MSE but its scaled error is more consequential than that number suggests. For S3 the position-update cosine is about 0.63, compared with about 0.86 for both motion and residual updates. The mean position update norm is about 1.11× the target norm. Direction error and rollout drift are better supported explanations than simply too-small updates. Interpreting the learned motion vector as physical velocity would be unwarranted.</p>
+<h2>Oracle and teacher-forced results</h2>
+<p>S3 position-only ridge RMSE in pixels. The last column is the paired 95% interval for the change from A0 at +25. Negative deltas favor the intervention. All five horizons are in environment steps.</p>
+<table>
+<thead>
+<tr>
+<th>Environment</th>
+<th>Intervention</th>
+<th>+5</th>
+<th>+10</th>
+<th>+15</th>
+<th>+20</th>
+<th>+25</th>
+<th>Δ +25 interval</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>red_wall</td>
+<td>A0</td>
+<td>2.937</td>
+<td>3.989</td>
+<td>5.13</td>
+<td>5.877</td>
+<td>6.739</td>
+<td>—</td>
+</tr>
+<tr>
+<td>red_wall</td>
+<td>A1</td>
+<td>2.827</td>
+<td>3.902</td>
+<td>5.123</td>
+<td>5.885</td>
+<td>6.77</td>
+<td>[-0.06, +0.12]</td>
+</tr>
+<tr>
+<td>red_wall</td>
+<td>A2</td>
+<td>2.827</td>
+<td>3.805</td>
+<td>4.924</td>
+<td>5.755</td>
+<td>6.689</td>
+<td>[-0.21, +0.11]</td>
+</tr>
+<tr>
+<td>red_wall</td>
+<td>A3</td>
+<td>2.937</td>
+<td>3.979</td>
+<td>5.08</td>
+<td>5.841</td>
+<td>6.694</td>
+<td>[-0.15, +0.06]</td>
+</tr>
+<tr>
+<td>red_wall</td>
+<td>A4</td>
+<td>4.426</td>
+<td>5.271</td>
+<td>5.813</td>
+<td>6.628</td>
+<td>7.05</td>
+<td>[-0.07, +0.66]</td>
+</tr>
+<tr>
+<td>red_wall</td>
+<td>B1</td>
+<td>2.937</td>
+<td>2.975</td>
+<td>3.099</td>
+<td>2.986</td>
+<td>2.814</td>
+<td>[-4.77, -3.12]</td>
+</tr>
+<tr>
+<td>red_wall</td>
+<td>B2_p</td>
+<td>2.937</td>
+<td>2.942</td>
+<td>3.119</td>
+<td>2.939</td>
+<td>3.031</td>
+<td>[-4.55, -2.90]</td>
+</tr>
+<tr>
+<td>red_wall</td>
+<td>B2_e</td>
+<td>2.937</td>
+<td>3.989</td>
+<td>5.13</td>
+<td>5.876</td>
+<td>6.738</td>
+<td>[-0.01, +0.01]</td>
+</tr>
+<tr>
+<td>red_wall</td>
+<td>B2_r</td>
+<td>2.937</td>
+<td>4.016</td>
+<td>5.09</td>
+<td>5.985</td>
+<td>6.697</td>
+<td>[-0.32, +0.22]</td>
+</tr>
+<tr>
+<td>red_wall</td>
+<td>B2_pv</td>
+<td>2.937</td>
+<td>2.949</td>
+<td>3.076</td>
+<td>2.919</td>
+<td>3.005</td>
+<td>[-4.58, -2.92]</td>
+</tr>
+<tr>
+<td>green_maze</td>
+<td>A0</td>
+<td>4.886</td>
+<td>6.587</td>
+<td>7.571</td>
+<td>8.265</td>
+<td>8.74</td>
+<td>—</td>
+</tr>
+<tr>
+<td>green_maze</td>
+<td>A1</td>
+<td>4.035</td>
+<td>5.43</td>
+<td>6.534</td>
+<td>7.541</td>
+<td>8.342</td>
+<td>[-0.69, -0.09]</td>
+</tr>
+<tr>
+<td>green_maze</td>
+<td>A2</td>
+<td>4.035</td>
+<td>4.74</td>
+<td>4.789</td>
+<td>4.992</td>
+<td>5.106</td>
+<td>[-4.30, -2.94]</td>
+</tr>
+<tr>
+<td>green_maze</td>
+<td>A3</td>
+<td>4.886</td>
+<td>5.306</td>
+<td>5.47</td>
+<td>5.757</td>
+<td>6.02</td>
+<td>[-3.23, -2.17]</td>
+</tr>
+<tr>
+<td>green_maze</td>
+<td>A4</td>
+<td>8.343</td>
+<td>8.911</td>
+<td>9.628</td>
+<td>10.19</td>
+<td>10.71</td>
+<td>[+1.63, +2.36]</td>
+</tr>
+<tr>
+<td>green_maze</td>
+<td>B1</td>
+<td>4.886</td>
+<td>4.606</td>
+<td>4.524</td>
+<td>4.66</td>
+<td>4.68</td>
+<td>[-4.77, -3.30]</td>
+</tr>
+<tr>
+<td>green_maze</td>
+<td>B2_p</td>
+<td>4.886</td>
+<td>5.023</td>
+<td>4.956</td>
+<td>5.158</td>
+<td>5.106</td>
+<td>[-4.26, -2.95]</td>
+</tr>
+<tr>
+<td>green_maze</td>
+<td>B2_e</td>
+<td>4.886</td>
+<td>6.587</td>
+<td>7.572</td>
+<td>8.264</td>
+<td>8.741</td>
+<td>[-0.01, +0.01]</td>
+</tr>
+<tr>
+<td>green_maze</td>
+<td>B2_r</td>
+<td>4.886</td>
+<td>6.476</td>
+<td>7.602</td>
+<td>8.334</td>
+<td>8.78</td>
+<td>[-0.37, +0.46]</td>
+</tr>
+<tr>
+<td>green_maze</td>
+<td>B2_pv</td>
+<td>4.886</td>
+<td>4.704</td>
+<td>4.5</td>
+<td>4.63</td>
+<td>4.639</td>
+<td>[-4.79, -3.37]</td>
+</tr>
+</tbody>
+</table>
+<p>A1 and A4 are local edits at every horizon on the <em>ordinary</em> history. They hold h, p, the emitted motion, environment and residual fixed. A2 propagates edited p and v. A3 and B2-v are exactly the same incoming-motion intervention. B1 replaces all four incoming blocks, whereas the other B2 modes replace only the named inputs. A2’s stored-motion error partly measures an encoded target readout rather than a motion forecast.</p>
+<p><img src="oracle.png" alt="Oracle comparisons" /></p>
+<p><img src="teacher_forcing.png" alt="Teacher-forced comparisons" /></p>
+<h3>Full-latent control readout</h3>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Environment</th>
+<th>Mode</th>
+<th>Horizon</th>
+<th>Top-1</th>
+<th>Position</th>
+<th>Velocity</th>
+<th>Displacement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>F5</td>
+<td>red_wall</td>
+<td>A0</td>
+<td>5</td>
+<td>0.9966</td>
+<td>1.538</td>
+<td>0.8969</td>
+<td>1.479</td>
+</tr>
+<tr>
+<td>F5</td>
+<td>red_wall</td>
+<td>A0</td>
+<td>25</td>
+<td>0.8784</td>
+<td>2.611</td>
+<td>0.9534</td>
+<td>2.598</td>
+</tr>
+<tr>
+<td>F5</td>
+<td>green_maze</td>
+<td>A0</td>
+<td>5</td>
+<td>0.8952</td>
+<td>3.244</td>
+<td>0.7364</td>
+<td>3.162</td>
+</tr>
+<tr>
+<td>F5</td>
+<td>green_maze</td>
+<td>A0</td>
+<td>25</td>
+<td>0.6532</td>
+<td>7.937</td>
+<td>0.8722</td>
+<td>7.887</td>
+</tr>
+<tr>
+<td>F5</td>
+<td>red_wall</td>
+<td>B1</td>
+<td>5</td>
+<td>0.9966</td>
+<td>1.538</td>
+<td>0.8969</td>
+<td>1.479</td>
+</tr>
+<tr>
+<td>F5</td>
+<td>red_wall</td>
+<td>B1</td>
+<td>25</td>
+<td>0.9324</td>
+<td>1.524</td>
+<td>0.9231</td>
+<td>1.707</td>
+</tr>
+<tr>
+<td>F5</td>
+<td>green_maze</td>
+<td>B1</td>
+<td>5</td>
+<td>0.8952</td>
+<td>3.244</td>
+<td>0.7364</td>
+<td>3.162</td>
+</tr>
+<tr>
+<td>F5</td>
+<td>green_maze</td>
+<td>B1</td>
+<td>25</td>
+<td>0.914</td>
+<td>3.352</td>
+<td>0.7519</td>
+<td>3.499</td>
+</tr>
+<tr>
+<td>S1</td>
+<td>red_wall</td>
+<td>A0</td>
+<td>5</td>
+<td>0.9932</td>
+<td>4.06</td>
+<td>0.9587</td>
+<td>3.901</td>
+</tr>
+<tr>
+<td>S1</td>
+<td>red_wall</td>
+<td>A0</td>
+<td>25</td>
+<td>0.8851</td>
+<td>7.548</td>
+<td>1.181</td>
+<td>7.523</td>
+</tr>
+<tr>
+<td>S1</td>
+<td>green_maze</td>
+<td>A0</td>
+<td>5</td>
+<td>0.9113</td>
+<td>10.76</td>
+<td>1.385</td>
+<td>10.76</td>
+</tr>
+<tr>
+<td>S1</td>
+<td>green_maze</td>
+<td>A0</td>
+<td>25</td>
+<td>0.6452</td>
+<td>16.36</td>
+<td>1.603</td>
+<td>16.38</td>
+</tr>
+<tr>
+<td>S1</td>
+<td>red_wall</td>
+<td>B1</td>
+<td>5</td>
+<td>0.9932</td>
+<td>4.06</td>
+<td>0.9587</td>
+<td>3.901</td>
+</tr>
+<tr>
+<td>S1</td>
+<td>red_wall</td>
+<td>B1</td>
+<td>25</td>
+<td>0.9324</td>
+<td>3.981</td>
+<td>0.9845</td>
+<td>4.252</td>
+</tr>
+<tr>
+<td>S1</td>
+<td>green_maze</td>
+<td>B1</td>
+<td>5</td>
+<td>0.9113</td>
+<td>10.76</td>
+<td>1.385</td>
+<td>10.76</td>
+</tr>
+<tr>
+<td>S1</td>
+<td>green_maze</td>
+<td>B1</td>
+<td>25</td>
+<td>0.9194</td>
+<td>10.22</td>
+<td>1.284</td>
+<td>10.23</td>
+</tr>
+<tr>
+<td>S2</td>
+<td>red_wall</td>
+<td>A0</td>
+<td>5</td>
+<td>0.9966</td>
+<td>5.683</td>
+<td>1.188</td>
+<td>5.723</td>
+</tr>
+<tr>
+<td>S2</td>
+<td>red_wall</td>
+<td>A0</td>
+<td>25</td>
+<td>0.9054</td>
+<td>12.02</td>
+<td>2.034</td>
+<td>12.03</td>
+</tr>
+<tr>
+<td>S2</td>
+<td>green_maze</td>
+<td>A0</td>
+<td>5</td>
+<td>0.9194</td>
+<td>14.53</td>
+<td>5.958</td>
+<td>14.52</td>
+</tr>
+<tr>
+<td>S2</td>
+<td>green_maze</td>
+<td>A0</td>
+<td>25</td>
+<td>0.6398</td>
+<td>16.72</td>
+<td>7.413</td>
+<td>16.71</td>
+</tr>
+<tr>
+<td>S2</td>
+<td>red_wall</td>
+<td>B1</td>
+<td>5</td>
+<td>0.9966</td>
+<td>5.683</td>
+<td>1.188</td>
+<td>5.723</td>
+</tr>
+<tr>
+<td>S2</td>
+<td>red_wall</td>
+<td>B1</td>
+<td>25</td>
+<td>0.9662</td>
+<td>5.84</td>
+<td>1.192</td>
+<td>5.983</td>
+</tr>
+<tr>
+<td>S2</td>
+<td>green_maze</td>
+<td>B1</td>
+<td>5</td>
+<td>0.9194</td>
+<td>14.53</td>
+<td>5.958</td>
+<td>14.52</td>
+</tr>
+<tr>
+<td>S2</td>
+<td>green_maze</td>
+<td>B1</td>
+<td>25</td>
+<td>0.9086</td>
+<td>14.04</td>
+<td>5.984</td>
+<td>14.03</td>
+</tr>
+<tr>
+<td>S3</td>
+<td>red_wall</td>
+<td>A0</td>
+<td>5</td>
+<td>0.9966</td>
+<td>1.529</td>
+<td>1.058</td>
+<td>1.533</td>
+</tr>
+<tr>
+<td>S3</td>
+<td>red_wall</td>
+<td>A0</td>
+<td>25</td>
+<td>0.9189</td>
+<td>3.341</td>
+<td>1.49</td>
+<td>3.349</td>
+</tr>
+<tr>
+<td>S3</td>
+<td>green_maze</td>
+<td>A0</td>
+<td>5</td>
+<td>0.9032</td>
+<td>4.272</td>
+<td>2.834</td>
+<td>4.257</td>
+</tr>
+<tr>
+<td>S3</td>
+<td>green_maze</td>
+<td>A0</td>
+<td>25</td>
+<td>0.6452</td>
+<td>8.529</td>
+<td>3.235</td>
+<td>8.53</td>
+</tr>
+<tr>
+<td>S3</td>
+<td>red_wall</td>
+<td>B1</td>
+<td>5</td>
+<td>0.9966</td>
+<td>1.529</td>
+<td>1.058</td>
+<td>1.533</td>
+</tr>
+<tr>
+<td>S3</td>
+<td>red_wall</td>
+<td>B1</td>
+<td>25</td>
+<td>0.9595</td>
+<td>1.536</td>
+<td>1.053</td>
+<td>1.546</td>
+</tr>
+<tr>
+<td>S3</td>
+<td>green_maze</td>
+<td>B1</td>
+<td>5</td>
+<td>0.9032</td>
+<td>4.272</td>
+<td>2.834</td>
+<td>4.257</td>
+</tr>
+<tr>
+<td>S3</td>
+<td>green_maze</td>
+<td>B1</td>
+<td>25</td>
+<td>0.9274</td>
+<td>4.219</td>
+<td>2.778</td>
+<td>4.228</td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="interventions.csv">intervention table</a> also includes ridge and MLP errors for all horizons and valid wall strata. Wall-clear uses the archived path mask. The last-block near-wall proxy uses observed centroids and geometry from the existing clearance pipeline. It does not identify individual physical collisions. Rows with fewer than 20 windows or 10 episodes are suppressed. <a href="paired_intervals.csv">Paired intervals</a> resample whole episodes on all paths and hold candidate pools fixed. Horizon 0 denotes the mean of the five horizon-specific RMSE differences. These intervals are exploratory across multiple interventions.</p>
+<p>The early green oracle effect is also present on the available wall-clear paths: at +5, A1 changes 4.73 to 3.80 px on 29 windows, versus 4.94 to 4.05 px on 339 last-block near-wall windows. This comparison is descriptive. The small wall-clear sample limits claims about how contact changes the effect, and the two path definitions are different.</p>
+<h2>Representation and objective</h2>
+<table>
+<thead>
+<tr>
+<th>Block</th>
+<th>Flat MSE share</th>
+<th>Predicted norm share</th>
+<th>MSE per feature</th>
+<th>Other-episode NMSE</th>
+<th>Hard-negative cosine margin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>p</td>
+<td>0.005849</td>
+<td>0.009276</td>
+<td>0.005853</td>
+<td>0.02395</td>
+<td>0.0002151</td>
+</tr>
+<tr>
+<td>v</td>
+<td>0.06432</td>
+<td>0.06354</td>
+<td>0.05634</td>
+<td>0.03629</td>
+<td>0.01616</td>
+</tr>
+<tr>
+<td>e</td>
+<td>5.364e-05</td>
+<td>0.00645</td>
+<td>2.777e-05</td>
+<td>0.0005931</td>
+<td>8.158e-05</td>
+</tr>
+<tr>
+<td>r</td>
+<td>0.9298</td>
+<td>0.9207</td>
+<td>0.07507</td>
+<td>0.04034</td>
+<td>0.1546</td>
+</tr>
+</tbody>
+</table>
+<p>The residual has the largest pooled per-feature, normalized, and aggregate MSE. Among the dynamic blocks, motion has the largest per-feature error in green, while the residual leads there by other-episode NMSE. These latent measures differ from the position probe's physical error. The normalization uses target pairs offset by four windows (one episode); within-scene rows pair within each scene, and pooled rows include both environments. Near-constant environment blocks can make within-scene normalized errors unstable. Raw errors and variance are included for interpretation.</p>
+<p>S3 retrieval using only the residual is <strong>83.95%</strong>, versus <strong>84.67%</strong> for all features and <strong>64.55%</strong> with the residual removed. These are readout edits on fixed predictions. They differ from B2-r, which changes the actual predictor input. Position, velocity, recent five-step displacement and environment identity probes are applied identically to each actual and predicted latent. Trajectory displacement uses the difference between decoded future and current position. Folder outputs retain per-environment, per-horizon raw errors, cosine and update magnitude, covariance rank, variance and classification accuracy.</p>
+<p><img src="loss_allocation.png" alt="MSE share" /></p>
+<p>The contrastive table decomposes the <strong>cosine logits</strong> using the original full-vector norms. Positive, average other-episode negative and strongest other-episode negative are reported separately. The pieces sum to the original cosine score. InfoNCE itself is a coupled log-softmax with temperature 0.1 and has no additive component decomposition. The archived screening negatives characterize geometry; the gradient diagnostics use the actual batch-128 training objective.</p>
+<h3>Weighted loss gradients on S3</h3>
+<table>
+<thead>
+<tr>
+<th>Parameter group</th>
+<th>mse_p</th>
+<th>mse_v</th>
+<th>mse_r</th>
+<th>infonce</th>
+<th>branch_balance</th>
+<th>total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>position_heatmap_projection</td>
+<td>0.0006212</td>
+<td>0.006476</td>
+<td>0.004592</td>
+<td>0.02631</td>
+<td>0.002245</td>
+<td>0.03165</td>
+</tr>
+<tr>
+<td>motion_encoder</td>
+<td>6.376e-05</td>
+<td>0.0007418</td>
+<td>0.001269</td>
+<td>0.01044</td>
+<td>0.0002425</td>
+<td>0.01202</td>
+</tr>
+<tr>
+<td>environment_encoder</td>
+<td>8.999e-06</td>
+<td>0.0001168</td>
+<td>0.0006473</td>
+<td>0.001434</td>
+<td>3.857e-05</td>
+<td>0.001835</td>
+</tr>
+<tr>
+<td>residual_encoder</td>
+<td>1.065e-05</td>
+<td>9.046e-05</td>
+<td>0.001514</td>
+<td>0.00259</td>
+<td>3.04e-05</td>
+<td>0.003979</td>
+</tr>
+<tr>
+<td>trunk</td>
+<td>2.076e-05</td>
+<td>0.000278</td>
+<td>0.001916</td>
+<td>0.003674</td>
+<td>9.021e-05</td>
+<td>0.004479</td>
+</tr>
+<tr>
+<td>position_head</td>
+<td>0.0001498</td>
+<td>0.0003914</td>
+<td>0.003102</td>
+<td>0.007956</td>
+<td>0.0001469</td>
+<td>0.009193</td>
+</tr>
+<tr>
+<td>motion_head</td>
+<td>9.769e-05</td>
+<td>0.001648</td>
+<td>0.003167</td>
+<td>0.01148</td>
+<td>0.0005333</td>
+<td>0.01305</td>
+</tr>
+<tr>
+<td>residual_head</td>
+<td>2.028e-05</td>
+<td>0.0004039</td>
+<td>0.004027</td>
+<td>0.004102</td>
+<td>0.0001304</td>
+<td>0.006124</td>
+</tr>
+<tr>
+<td>action_encoder</td>
+<td>2.468e-05</td>
+<td>0.0003046</td>
+<td>0.00389</td>
+<td>0.004215</td>
+<td>9.869e-05</td>
+<td>0.006483</td>
+</tr>
+<tr>
+<td>state_film</td>
+<td>6.329e-05</td>
+<td>0.0007205</td>
+<td>0.00524</td>
+<td>0.01128</td>
+<td>0.0002355</td>
+<td>0.01344</td>
+</tr>
+</tbody>
+</table>
+<p>Values are mean L2 divided by the square root of parameter count, measured on four seeded development batches. The full <a href="gradient_norms.csv">gradient table</a> gives raw L2, and <a href="gradient_cosines.csv">gradient cosine</a> reports within-batch agreement and conflict. Zero entries can mean the term is disconnected or inactive. The physical branches receive gradients, including through InfoNCE and other branches through the rollout. The smaller dedicated position signal is different from a vanishing total position-head gradient.</p>
+<p>On the position head, mean gradient RMS from residual MSE is about 21× that of position MSE. Position-versus-residual MSE gradient cosine on the position head averages about +0.24 across the sampled batches. The evidence points to unequal signal magnitude and imperfect alignment, with no clear systematic opposition in that example.</p>
+<p>The checkpoint objective uses 25× flat latent MSE and 8× InfoNCE. Reference global and centered temporal VCReg operate only on v and r. Position uses bounded-coordinate standard deviation floors of 0.10 globally and 0.025 temporally. The environment uses mean consistency and an across-window spread floor, with no temporal VCReg. The additional position/motion loss is their mean per-feature MSE. Position and environment hinges were inactive on these four S3 batches. The nearly static environment code is low rank and retains scene identity; low variation there is expected. The probe results and update metrics give no reason to increase the variance floors merely to increase feature magnitude. Some float32 ridge-only component removal fits reported ill-conditioning for small alpha candidates. Treat those ablation readouts as secondary to the canonical probe and the matched position-only intervention comparisons.</p>
+<h2>Prioritized follow-up experiments</h2>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Modification</th>
+<th>Hypothesis</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Isolate position updates from the global latent objective. Compare the current head with a direct position-transition head trained on encoded p targets.</td>
+<td>An accurate position code can still have a poorly learned transition.</td>
+<td>S3 position-only +25 RMSE is 7.92 px. Residual MSE sends 20.7× the position-MSE gradient RMS into the position head through the recurrent graph.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Compare standard autoregression with scheduled mixtures of encoded and predicted current states, retaining the full rollout loss.</td>
+<td>Reduce drift from errors in the state supplied to later transitions.</td>
+<td>Whole-state teacher forcing changes +25 position-only RMSE from 7.92 to 3.96 px.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Use dimension- and scale-balanced prediction terms with a dedicated position loss. Evaluate p and v with physical probes alongside retrieval.</td>
+<td>Increase forecasting pressure on small physical subspaces.</td>
+<td>The residual contributes 93.0% of flat MSE and 92.1% of the squared predicted norm.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Keep explicit predicted-motion conditioning as a controlled ablation. Compare it with current-motion and hidden-only conditioning.</td>
+<td>Test whether the motion pathway is useful once the position dynamics are better supervised.</td>
+<td>Head-only oracle motion moves +25 RMSE from 7.92 to 7.68 px. Current-motion substitution gives 9.27 px.</td>
+</tr>
+</tbody>
+</table>
+<p>These are proposed training experiments. The frozen diagnostic campaign performed no world-model updates or submissions.</p>
+<h2>Reproducibility and data</h2>
+<p>The same 167 screening episodes, 668 windows and 665 pooled retrieval candidates per query were used. The archived ordinary Top-1 and physical probe baselines were verified before interpreting edits. Frozen estimates appear only for ordinary predictions in <a href="checkpoint_mapping.json">checkpoint mapping and replay</a>. Training and ONNX SHA-256 digests and configurations are recorded there. All forward variants were cached once per checkpoint, and the gradient jobs checked every parameter and buffer against its pre-diagnostic value.</p>
+<ul>
+<li><a href="interventions.csv">interventions</a></li>
+<li><a href="paired_intervals.csv">paired intervals</a></li>
+<li><a href="component_probes.csv">component probes</a></li>
+<li><a href="component_scales.csv">component scales</a></li>
+<li><a href="contrastive_geometry.csv">contrastive geometry</a></li>
+<li><a href="position_sensitivity.csv">position sensitivity</a></li>
+<li><a href="intervention_component_error.csv">intervention component error</a></li>
+<li><a href="gradient_norms.csv">gradient norms</a></li>
+<li><a href="gradient_cosines.csv">gradient cosines</a></li>
+<li><a href="development_losses.csv">development losses</a></li>
+<li><a href="S1_vs_F5.csv">S1 vs F5</a></li>
+<li><a href="S2_vs_F5.csv">S2 vs F5</a></li>
+<li><a href="S3_vs_F5.csv">S3 vs F5</a></li>
+<li><a href="temporal_episode_variance.csv">temporal episode variance</a></li>
+</ul>
+<p><a href="README.md">Reproduction commands</a></p>
+</html>

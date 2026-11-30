@@ -1,0 +1,12 @@
+{
+  "screening": {
+    "finished": 24,
+    "unresolved": []
+  },
+  "extra": [
+    "T4",
+    "T1",
+    "T5"
+  ],
+  "final_diagnostics": 6
+}

@@ -1,0 +1,802 @@
+{
+  "runs": {
+    "T1": {
+      "launch": {
+        "pid": 1195676,
+        "host": "gpu2003",
+        "job": "245510",
+        "slurm_step": "29",
+        "cpus": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "command": [
+          "taskset",
+          "-c",
+          "8,9,10,11,12,13",
+          "/cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python",
+          "-u",
+          "experiments/ablations/train.py",
+          "--encoder",
+          "cnn",
+          "--predictor",
+          "mlp",
+          "--candidate",
+          "T1",
+          "--loss",
+          "ref_nce8x",
+          "--seeds",
+          "1",
+          "--first-seed",
+          "0",
+          "--steps",
+          "24576",
+          "--batch-size",
+          "128",
+          "--workers",
+          "4",
+          "--val-frac",
+          "0.1",
+          "--precision",
+          "32-true",
+          "--disable-tf32",
+          "--skip-eval",
+          "--name",
+          "T1",
+          "--results-root",
+          "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training",
+          "--milestones",
+          "4096",
+          "8192",
+          "16384",
+          "24576"
+        ],
+        "started": 1795982617.0671809
+      },
+      "training": {
+        "candidate": "T1",
+        "seed": 0,
+        "steps": 24576,
+        "loss": {
+          "mse": 25,
+          "infonce": 8,
+          "tau": 0.1,
+          "vcreg": 1,
+          "vcreg_t": 1,
+          "sigreg": 0
+        },
+        "nominal_schedule_steps": 24576,
+        "optimizer": {
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "schedule": "cosine",
+          "clip": null
+        },
+        "batch_size": 128,
+        "precision": "32-true",
+        "tf32_disabled": true,
+        "train_episodes": [
+          0,
+          2998
+        ],
+        "host": "gpu2003",
+        "dataloader_workers": 4,
+        "pid": 1195676
+      },
+      "smoke": {
+        "candidate": "T1",
+        "parameters": 1561320,
+        "smoke_batch": 4,
+        "onnx_mib": 6.058246612548828,
+        "cpu_estimated_seconds": 38.707903780068726,
+        "contract_passed": true
+      },
+      "artifacts": [
+        {
+          "update": 4096,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx",
+          "sha256": "6305728368202621dac19685c0dae41c73b4c5e9762d44a839761e7e80c77b77"
+        },
+        {
+          "update": 8192,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx",
+          "sha256": "21ea90e0eca7389291e80e5492cdb2df2339fc7a395fc6478fc554cc30783d9a"
+        },
+        {
+          "update": 16384,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx",
+          "sha256": "b17fc2d9cb350890034077d6cb2aaa637290ca89c87dcde6c73b69366b7f21d9"
+        },
+        {
+          "update": 24576,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+          "sha256": "3ca6dced1937df113c293504b56aa5d7df7bda930718f146d645e6cfbd1538b2"
+        }
+      ],
+      "final_frozen_diagnostic": {
+        "checkpoint": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_24576/training.ckpt",
+        "checkpoint_sha256": "e821906597a687316df43c234d6c3427af30b73010a71428d54fdaffde0ef9fe",
+        "onnx": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+        "onnx_sha256": "3ca6dced1937df113c293504b56aa5d7df7bda930718f146d645e6cfbd1538b2",
+        "training_configuration": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/candidate-config.json",
+        "windows_sha256": "f69b4d22f393edf04f724888e256fef5f417f70254772580f690e137f6681e64",
+        "seconds": 23.922767215874046,
+        "unique_encoded_clips": 27470,
+        "screen_windows": 668,
+        "device": "CPU",
+        "torch_ort_max_abs": 9.775161743164062e-06
+      }
+    },
+    "T2": {
+      "launch": {
+        "pid": 535039,
+        "host": "gpu1901",
+        "job": "245511",
+        "slurm_step": "38",
+        "cpus": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "command": [
+          "taskset",
+          "-c",
+          "9,10,11,12,13,14",
+          "/cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python",
+          "-u",
+          "experiments/ablations/train.py",
+          "--encoder",
+          "cnn",
+          "--predictor",
+          "mlp",
+          "--candidate",
+          "T2",
+          "--loss",
+          "ref_nce8x",
+          "--seeds",
+          "1",
+          "--first-seed",
+          "0",
+          "--steps",
+          "24576",
+          "--batch-size",
+          "128",
+          "--workers",
+          "4",
+          "--val-frac",
+          "0.1",
+          "--precision",
+          "32-true",
+          "--disable-tf32",
+          "--skip-eval",
+          "--name",
+          "T2",
+          "--results-root",
+          "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training",
+          "--milestones",
+          "4096",
+          "8192",
+          "16384",
+          "24576"
+        ],
+        "started": 1795982618.5542123
+      },
+      "training": {
+        "candidate": "T2",
+        "seed": 0,
+        "steps": 24576,
+        "loss": {
+          "mse": 25,
+          "infonce": 8,
+          "tau": 0.1,
+          "vcreg": 1,
+          "vcreg_t": 1,
+          "sigreg": 0
+        },
+        "nominal_schedule_steps": 24576,
+        "optimizer": {
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "schedule": "cosine",
+          "clip": null
+        },
+        "batch_size": 128,
+        "precision": "32-true",
+        "tf32_disabled": true,
+        "train_episodes": [
+          0,
+          2998
+        ],
+        "host": "gpu1901",
+        "dataloader_workers": 4,
+        "pid": 535039
+      },
+      "smoke": {
+        "candidate": "T2",
+        "parameters": 1561320,
+        "smoke_batch": 4,
+        "onnx_mib": 6.058246612548828,
+        "cpu_estimated_seconds": 35.68321013727561,
+        "contract_passed": true
+      },
+      "artifacts": [
+        {
+          "update": 4096,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx",
+          "sha256": "69da00e99b396d12e4afa84c73fee9f1839fd4510bf892ffcbb99299500b6d46"
+        },
+        {
+          "update": 8192,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx",
+          "sha256": "47227e3b5e5e8f7870850835d89d68d1ef4194b6f3714c05550a702d94416a71"
+        },
+        {
+          "update": 16384,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx",
+          "sha256": "c1b3d4305255bc97919308a678dd4507f449b63a00fd5beb281f367236314614"
+        },
+        {
+          "update": 24576,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+          "sha256": "2ec4106b59a0f0a18391227b8713a3b34a75378ca8aae6ac2507459cb6abced8"
+        }
+      ],
+      "final_frozen_diagnostic": {
+        "checkpoint": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/step_24576/training.ckpt",
+        "checkpoint_sha256": "8dee2945b7e3ae701376f27e6f5585526fc32c36db6457cea2b28561d9190822",
+        "onnx": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+        "onnx_sha256": "2ec4106b59a0f0a18391227b8713a3b34a75378ca8aae6ac2507459cb6abced8",
+        "training_configuration": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/candidate-config.json",
+        "windows_sha256": "f69b4d22f393edf04f724888e256fef5f417f70254772580f690e137f6681e64",
+        "seconds": 23.345395520795137,
+        "unique_encoded_clips": 27470,
+        "screen_windows": 668,
+        "device": "CPU",
+        "torch_ort_max_abs": 1.2636184692382812e-05
+      }
+    },
+    "T3": {
+      "launch": {
+        "pid": 651846,
+        "host": "gpu1902",
+        "job": "245508",
+        "slurm_step": "36",
+        "cpus": [
+          4,
+          5,
+          6,
+          8,
+          9,
+          10
+        ],
+        "command": [
+          "taskset",
+          "-c",
+          "4,5,6,8,9,10",
+          "/cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python",
+          "-u",
+          "experiments/ablations/train.py",
+          "--encoder",
+          "cnn",
+          "--predictor",
+          "mlp",
+          "--candidate",
+          "T3",
+          "--loss",
+          "ref_nce8x",
+          "--seeds",
+          "1",
+          "--first-seed",
+          "0",
+          "--steps",
+          "24576",
+          "--batch-size",
+          "128",
+          "--workers",
+          "4",
+          "--val-frac",
+          "0.1",
+          "--precision",
+          "32-true",
+          "--disable-tf32",
+          "--skip-eval",
+          "--name",
+          "T3",
+          "--results-root",
+          "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training",
+          "--milestones",
+          "4096",
+          "8192",
+          "16384",
+          "24576"
+        ],
+        "started": 1795982616.661316
+      },
+      "training": {
+        "candidate": "T3",
+        "seed": 0,
+        "steps": 24576,
+        "loss": {
+          "mse": 25,
+          "infonce": 8,
+          "tau": 0.1,
+          "vcreg": 1,
+          "vcreg_t": 1,
+          "sigreg": 0
+        },
+        "nominal_schedule_steps": 24576,
+        "optimizer": {
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "schedule": "cosine",
+          "clip": null
+        },
+        "batch_size": 128,
+        "precision": "32-true",
+        "tf32_disabled": true,
+        "train_episodes": [
+          0,
+          2998
+        ],
+        "host": "gpu1902",
+        "dataloader_workers": 4,
+        "pid": 651846
+      },
+      "smoke": {
+        "candidate": "T3",
+        "parameters": 1561320,
+        "smoke_batch": 4,
+        "onnx_mib": 6.058246612548828,
+        "cpu_estimated_seconds": 35.53312302839117,
+        "contract_passed": true
+      },
+      "artifacts": [
+        {
+          "update": 4096,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx",
+          "sha256": "dce16d316fded0382e67b79f546715a05a433dbb85c3e9c723a7b1fec36b2e59"
+        },
+        {
+          "update": 8192,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx",
+          "sha256": "a6c5ff0860dfb95f3a730d71475601604359fd6736ff4c158edc14bce99a0fea"
+        },
+        {
+          "update": 16384,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx",
+          "sha256": "f6a6b867585740b435f482e867bdcd1f67b1c5d0bd56f12b55d1142ffa1a4949"
+        },
+        {
+          "update": 24576,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+          "sha256": "fae1ecdb285359bb50a2587153ec2ff011f8576224fb200cd02a30b690fcbbfd"
+        }
+      ],
+      "final_frozen_diagnostic": {
+        "checkpoint": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/step_24576/training.ckpt",
+        "checkpoint_sha256": "00f6cc2a06e2f363d8a5eaf0f218f2e5a1c2fc4400453fbc35150e967c57ab3b",
+        "onnx": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+        "onnx_sha256": "fae1ecdb285359bb50a2587153ec2ff011f8576224fb200cd02a30b690fcbbfd",
+        "training_configuration": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/candidate-config.json",
+        "windows_sha256": "f69b4d22f393edf04f724888e256fef5f417f70254772580f690e137f6681e64",
+        "seconds": 25.5435392819345,
+        "unique_encoded_clips": 27470,
+        "screen_windows": 668,
+        "device": "CPU",
+        "torch_ort_max_abs": 1.0967254638671875e-05
+      }
+    },
+    "T4": {
+      "launch": {
+        "pid": 2484371,
+        "host": "braves",
+        "job": null,
+        "slurm_step": null,
+        "cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "command": [
+          "taskset",
+          "-c",
+          "0,1,2,3,4,5,6,7",
+          "/cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python",
+          "-u",
+          "experiments/ablations/train.py",
+          "--encoder",
+          "cnn",
+          "--predictor",
+          "mlp",
+          "--candidate",
+          "T4",
+          "--loss",
+          "ref_nce8x",
+          "--seeds",
+          "1",
+          "--first-seed",
+          "0",
+          "--steps",
+          "24576",
+          "--batch-size",
+          "128",
+          "--workers",
+          "5",
+          "--val-frac",
+          "0.1",
+          "--precision",
+          "32-true",
+          "--disable-tf32",
+          "--skip-eval",
+          "--name",
+          "T4",
+          "--results-root",
+          "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training",
+          "--milestones",
+          "4096",
+          "8192",
+          "16384",
+          "24576"
+        ],
+        "started": 1795982619.3460782
+      },
+      "training": {
+        "candidate": "T4",
+        "seed": 0,
+        "steps": 24576,
+        "loss": {
+          "mse": 25,
+          "infonce": 8,
+          "tau": 0.1,
+          "vcreg": 1,
+          "vcreg_t": 1,
+          "sigreg": 0
+        },
+        "nominal_schedule_steps": 24576,
+        "optimizer": {
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "schedule": "cosine",
+          "clip": null
+        },
+        "batch_size": 128,
+        "precision": "32-true",
+        "tf32_disabled": true,
+        "train_episodes": [
+          0,
+          2998
+        ],
+        "host": "braves",
+        "dataloader_workers": 5,
+        "pid": 2484371
+      },
+      "smoke": {
+        "candidate": "T4",
+        "parameters": 1561320,
+        "smoke_batch": 4,
+        "onnx_mib": 6.058246612548828,
+        "cpu_estimated_seconds": 37.75642458100559,
+        "contract_passed": true
+      },
+      "artifacts": [
+        {
+          "update": 4096,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx",
+          "sha256": "65d341d360493639b0b41df0d6b1760e3881d36f4b9d4d4b93e2d35d089593d5"
+        },
+        {
+          "update": 8192,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx",
+          "sha256": "680ae6ad77dc0ac2bbcce78b7117b048fe504a05d98bb728f047a817acc6349f"
+        },
+        {
+          "update": 16384,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx",
+          "sha256": "ddb37da74254f03d955b5d453ba0309b2e5e84cd21c29b36b1b473c9928b28df"
+        },
+        {
+          "update": 24576,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+          "sha256": "173b1f12cefc817f0b8658e8375e9a73d6ad465fa7d4303816a63ac846da79ab"
+        }
+      ],
+      "final_frozen_diagnostic": {
+        "checkpoint": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_24576/training.ckpt",
+        "checkpoint_sha256": "67df0099cdcd0124e92118fa7050fc0227ae28fb3712cf10378f523a337c2976",
+        "onnx": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+        "onnx_sha256": "173b1f12cefc817f0b8658e8375e9a73d6ad465fa7d4303816a63ac846da79ab",
+        "training_configuration": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/candidate-config.json",
+        "windows_sha256": "f69b4d22f393edf04f724888e256fef5f417f70254772580f690e137f6681e64",
+        "seconds": 23.021251696627587,
+        "unique_encoded_clips": 27470,
+        "screen_windows": 668,
+        "device": "CPU",
+        "torch_ort_max_abs": 1.6450881958007812e-05
+      }
+    },
+    "T5": {
+      "launch": {
+        "pid": 324911,
+        "host": "gpu1904",
+        "job": "245609",
+        "slurm_step": "29",
+        "cpus": [
+          4,
+          5,
+          6,
+          8,
+          9,
+          10
+        ],
+        "command": [
+          "taskset",
+          "-c",
+          "4,5,6,8,9,10",
+          "/cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python",
+          "-u",
+          "experiments/ablations/train.py",
+          "--encoder",
+          "cnn",
+          "--predictor",
+          "mlp",
+          "--candidate",
+          "T5",
+          "--loss",
+          "ref_nce8x",
+          "--seeds",
+          "1",
+          "--first-seed",
+          "0",
+          "--steps",
+          "24576",
+          "--batch-size",
+          "128",
+          "--workers",
+          "4",
+          "--val-frac",
+          "0.1",
+          "--precision",
+          "32-true",
+          "--disable-tf32",
+          "--skip-eval",
+          "--name",
+          "T5",
+          "--results-root",
+          "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training",
+          "--milestones",
+          "4096",
+          "8192",
+          "16384",
+          "24576"
+        ],
+        "started": 1795982616.6332362
+      },
+      "training": {
+        "candidate": "T5",
+        "seed": 0,
+        "steps": 24576,
+        "loss": {
+          "mse": 25,
+          "infonce": 8,
+          "tau": 0.1,
+          "vcreg": 1,
+          "vcreg_t": 1,
+          "sigreg": 0
+        },
+        "nominal_schedule_steps": 24576,
+        "optimizer": {
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "schedule": "cosine",
+          "clip": null
+        },
+        "batch_size": 128,
+        "precision": "32-true",
+        "tf32_disabled": true,
+        "train_episodes": [
+          0,
+          2998
+        ],
+        "host": "gpu1904",
+        "dataloader_workers": 4,
+        "pid": 324911
+      },
+      "smoke": {
+        "candidate": "T5",
+        "parameters": 1561320,
+        "smoke_batch": 4,
+        "onnx_mib": 6.057714462280273,
+        "cpu_estimated_seconds": 27.562805872756933,
+        "contract_passed": true
+      },
+      "artifacts": [
+        {
+          "update": 4096,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx",
+          "sha256": "1363feeb3f9fb3fd66bb3b11dd6af0a84cecbef28fd9263f680974c704d31f54"
+        },
+        {
+          "update": 8192,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx",
+          "sha256": "c63827dc73f38848ed3c9046cab40ad53459b7b60a8be451f06942b45bb6b57d"
+        },
+        {
+          "update": 16384,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx",
+          "sha256": "a1f4528c6a2c389018484d96c772cab1ecd8bbb52e0d5aa30c5188624165c15f"
+        },
+        {
+          "update": 24576,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+          "sha256": "0061705b10835c64f4aaab2ff6b7cd2faa643d60873ba8dac3e3e879ee7acefe"
+        }
+      ],
+      "final_frozen_diagnostic": {
+        "checkpoint": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_24576/training.ckpt",
+        "checkpoint_sha256": "738b7b3f4d2cd757bc438d4eb0cca66eff51066acb5989f442160e71f3240244",
+        "onnx": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+        "onnx_sha256": "0061705b10835c64f4aaab2ff6b7cd2faa643d60873ba8dac3e3e879ee7acefe",
+        "training_configuration": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/candidate-config.json",
+        "windows_sha256": "f69b4d22f393edf04f724888e256fef5f417f70254772580f690e137f6681e64",
+        "seconds": 27.91574708605185,
+        "unique_encoded_clips": 27470,
+        "screen_windows": 668,
+        "device": "CPU",
+        "torch_ort_max_abs": 1.049041748046875e-05
+      }
+    },
+    "T6": {
+      "launch": {
+        "pid": 3789693,
+        "host": "gpu2301",
+        "job": "245607",
+        "slurm_step": "31",
+        "cpus": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "command": [
+          "taskset",
+          "-c",
+          "2,3,4,5,6,7,8,9",
+          "/cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python",
+          "-u",
+          "experiments/ablations/train.py",
+          "--encoder",
+          "cnn",
+          "--predictor",
+          "mlp",
+          "--candidate",
+          "T6",
+          "--loss",
+          "ref_nce8x",
+          "--seeds",
+          "1",
+          "--first-seed",
+          "0",
+          "--steps",
+          "24576",
+          "--batch-size",
+          "128",
+          "--workers",
+          "4",
+          "--val-frac",
+          "0.1",
+          "--precision",
+          "32-true",
+          "--disable-tf32",
+          "--skip-eval",
+          "--name",
+          "T6",
+          "--results-root",
+          "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training",
+          "--milestones",
+          "4096",
+          "8192",
+          "16384",
+          "24576"
+        ],
+        "started": 1795982616.673951
+      },
+      "training": {
+        "candidate": "T6",
+        "seed": 0,
+        "steps": 24576,
+        "loss": {
+          "mse": 25,
+          "infonce": 8,
+          "tau": 0.1,
+          "vcreg": 1,
+          "vcreg_t": 1,
+          "sigreg": 0
+        },
+        "nominal_schedule_steps": 24576,
+        "optimizer": {
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "schedule": "cosine",
+          "clip": null
+        },
+        "batch_size": 128,
+        "precision": "32-true",
+        "tf32_disabled": true,
+        "train_episodes": [
+          0,
+          2998
+        ],
+        "host": "gpu2301",
+        "dataloader_workers": 4,
+        "pid": 3789693
+      },
+      "smoke": {
+        "candidate": "T6",
+        "parameters": 1561320,
+        "smoke_batch": 4,
+        "onnx_mib": 6.057714462280273,
+        "cpu_estimated_seconds": 33.16192345436703,
+        "contract_passed": true
+      },
+      "artifacts": [
+        {
+          "update": 4096,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx",
+          "sha256": "b0df602075fa4048e51fa208877fb112a5933589cc232630845897234717a184"
+        },
+        {
+          "update": 8192,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx",
+          "sha256": "d864693962853640f8f189339c4c173c03911580ff37657a3fe50d91b9fe2919"
+        },
+        {
+          "update": 16384,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx",
+          "sha256": "efff427712f6de751449a3e69c3688021004f34328c080e2667c1330281fbb70"
+        },
+        {
+          "update": 24576,
+          "path": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+          "sha256": "60b786d5d7c97fe0e8f296d177ee7c83d321e10c8a5b2d7ee835e9125b580716"
+        }
+      ],
+      "final_frozen_diagnostic": {
+        "checkpoint": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/step_24576/training.ckpt",
+        "checkpoint_sha256": "19af194689945d91c62c2c634ec55dcf8dbf032529aecc540824fbfbf11e5e28",
+        "onnx": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx",
+        "onnx_sha256": "60b786d5d7c97fe0e8f296d177ee7c83d321e10c8a5b2d7ee835e9125b580716",
+        "training_configuration": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/candidate-config.json",
+        "windows_sha256": "f69b4d22f393edf04f724888e256fef5f417f70254772580f690e137f6681e64",
+        "seconds": 27.88628810318187,
+        "unique_encoded_clips": 27470,
+        "screen_windows": 668,
+        "device": "CPU",
+        "torch_ort_max_abs": 1.245737075805664e-05
+      }
+    }
+  },
+  "source_sha256": {
+    "experiments/ablations/train.py": "57df33e0af014b7a344c6b83d9d9623a96caf7459dfce47c02da77d793d6fca9",
+    "experiments/physics_informed/final_candidates.py": "1f224588a6cb0176dfd79f49d0ba4590c27cf72ea92ccd81c0add57525e74e7b",
+    "experiments/physics_informed/structured_models.py": "45bc66932ca2ecb6e9a94f9b5f97df281449ffba2b1459a12c8c03fc6bfecc96",
+    "experiments/physics_informed/transition_models.py": "9c205ecc6db9631505d447739efed646acb7fc36167282566758d324851bdccf",
+    "experiments/physics_informed/configs/structured_prediction_balance.json": "d89968e47addd3e72ce3a9a6f644bba09f46e623568ca0d93bed5e8e7953f792",
+    "experiments/physics_informed/configs/structured_dynamics_improvement.json": "804e23e61a3d2d0d9f92b17f2bff148a53098e647ccd72b72c0e21d7e8b08d1c"
+  }
+}

@@ -37,3 +37,31 @@ experiments/physics_informed/results/**
 *.tmp
 *.onnx
 !example_submission/model.onnx
+
+# Archived experiment-family documentation and reports emitted directly into family roots.
+!experiments/physics_informed/results/*/README.md
+!experiments/physics_informed/results/breakthrough_campaign/*.md
+!experiments/physics_informed/results/breakthrough_campaign/*.csv
+!experiments/physics_informed/results/breakthrough_campaign/*.png
+!experiments/physics_informed/results/breakthrough_campaign/*.html
+!experiments/physics_informed/results/round_y/*.md
+!experiments/physics_informed/results/round_y/*.csv
+!experiments/physics_informed/results/round_y/*.json
+!experiments/physics_informed/results/round_y/*.png
+!experiments/physics_informed/results/round_y/*.pdf
+!experiments/physics_informed/results/round_y/*.html
+!experiments/physics_informed/results/round_z/*.md
+!experiments/physics_informed/results/round_z/*.csv
+!experiments/physics_informed/results/round_z/*.json
+!experiments/physics_informed/results/round_z/*.png
+!experiments/physics_informed/results/round_z/*.html
+# Derived correlation data used in the official-score analysis.
+!experiments/physics_informed/results/official_score_prediction/report/metric_redundancy_matrix.npz
+
+# Local credentials and environment configuration.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.ssh/

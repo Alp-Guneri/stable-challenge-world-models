@@ -1,0 +1,614 @@
+{
+  "corpus/experiments/structured_dynamics_improvement/diagnostics/S3/position_readout_provenance.json": {
+    "content": "{\n  \"source\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_diagnostics/S3/latent.npz\",\n  \"cache_sha256\": \"27ef62ad0ba57051955e6cd09c51f205c6e6a84d2bb7d83a4b0c1e2a353dc14b\"\n}\n",
+    "sha256": "ab8a783c5bc793459ea7a9a97d401f0c47bf9275050fbdd2665851e5ba559b42"
+  },
+  "corpus/experiments/structured_dynamics_improvement/diagnostics/T1/gradient_provenance.json": {
+    "content": "{\n  \"batches\": 4,\n  \"batch_size\": 128,\n  \"seed\": 4913,\n  \"fit_episodes\": [\n    0,\n    2665\n  ],\n  \"checkpoint_sha256\": \"e821906597a687316df43c234d6c3427af30b73010a71428d54fdaffde0ef9fe\",\n  \"device\": \"cpu\",\n  \"seconds\": 97.66049425397068,\n  \"peak_gpu_mib\": null,\n  \"state_unchanged\": true\n}\n",
+    "sha256": "60a665891aa3673b3dc0512d9cab4d752c47c6b6e5e3e6bf0396cf7b9f04b502"
+  },
+  "corpus/experiments/structured_dynamics_improvement/diagnostics/T1/replay.json": {
+    "content": "{\n  \"top1\": 0.8511976047904192,\n  \"estimated_official\": 1.1382127964071855,\n  \"maximum_mlp_rmse_difference\": 4.5355868838470315e-07,\n  \"windows\": 668,\n  \"episodes\": 167,\n  \"retrieval_candidates\": 665\n}\n",
+    "sha256": "6a8df7b8ad3ebb4f8745f2f8906b2a463455e88bdcc6a05710e76d27fe2632f8"
+  },
+  "corpus/experiments/structured_dynamics_improvement/diagnostics/T2/gradient_provenance.json": {
+    "content": "{\n  \"batches\": 4,\n  \"batch_size\": 128,\n  \"seed\": 4913,\n  \"fit_episodes\": [\n    0,\n    2665\n  ],\n  \"checkpoint_sha256\": \"8dee2945b7e3ae701376f27e6f5585526fc32c36db6457cea2b28561d9190822\",\n  \"device\": \"cpu\",\n  \"seconds\": 89.06230593798682,\n  \"peak_gpu_mib\": null,\n  \"state_unchanged\": true\n}\n",
+    "sha256": "959776e241ed7ec4042dbc2076e5ddfcd6857234c6ecf5bc6fdbfd36ec5b1662"
+  },
+  "corpus/experiments/structured_dynamics_improvement/diagnostics/T2/replay.json": {
+    "content": "{\n  \"top1\": 0.8488023952095809,\n  \"estimated_official\": 1.1349132035928144,\n  \"maximum_mlp_rmse_difference\": 2.4684351718207154e-07,\n  \"windows\": 668,\n  \"episodes\": 167,\n  \"retrieval_candidates\": 665\n}\n",
+    "sha256": "0e7b414c92560486a0fe870d75e08f04289f301a31db30ee8076359d0502c792"
+  },
+  "corpus/experiments/structured_dynamics_improvement/diagnostics/T3/gradient_provenance.json": {
+    "content": "{\n  \"batches\": 4,\n  \"batch_size\": 128,\n  \"seed\": 4913,\n  \"fit_episodes\": [\n    0,\n    2665\n  ],\n  \"checkpoint_sha256\": \"00f6cc2a06e2f363d8a5eaf0f218f2e5a1c2fc4400453fbc35150e967c57ab3b\",\n  \"device\": \"cpu\",\n  \"seconds\": 113.00265875970945,\n  \"peak_gpu_mib\": null,\n  \"state_unchanged\": true\n}\n",
+    "sha256": "3fb5756cad494eb9bb8f71ff6bcc831d67b349ec084cd7c7ede8e0b13d93976e"
+  },
+  "corpus/experiments/structured_dynamics_improvement/diagnostics/T3/replay.json": {
+    "content": "{\n  \"top1\": 0.8494011976047904,\n  \"estimated_official\": 1.135738101796407,\n  \"maximum_mlp_rmse_difference\": 4.2309149961283765e-07,\n  \"windows\": 668,\n  \"episodes\": 167,\n  \"retrieval_candidates\": 665\n}\n",
+    "sha256": "4283afd2706d4619a6c4b029c3df0775476c0e25cb98952197b876b99850a09a"
+  },
+  "corpus/experiments/structured_dynamics_improvement/diagnostics/T4/gradient_provenance.json": {
+    "content": "{\n  \"batches\": 4,\n  \"batch_size\": 128,\n  \"seed\": 4913,\n  \"fit_episodes\": [\n    0,\n    2665\n  ],\n  \"checkpoint_sha256\": \"67df0099cdcd0124e92118fa7050fc0227ae28fb3712cf10378f523a337c2976\",\n  \"device\": \"cpu\",\n  \"seconds\": 104.39398641511798,\n  \"peak_gpu_mib\": null,\n  \"state_unchanged\": true\n}\n",
+    "sha256": "d92eb7242ca7fd8ef6f90d11d5c93864b36351b2b49c7db1557d3297d43a5e75"
+  },
+  "corpus/experiments/structured_dynamics_improvement/diagnostics/T4/replay.json": {
+    "content": "{\n  \"top1\": 0.8550898203592816,\n  \"estimated_official\": 1.143574634730539,\n  \"maximum_mlp_rmse_difference\": 3.4202611765010715e-07,\n  \"windows\": 668,\n  \"episodes\": 167,\n  \"retrieval_candidates\": 665\n}\n",
+    "sha256": "432ce7312137236a7f1be28b4be501b90eb41e25d689eee57c0de9eaf7b416cd"
+  },
+  "corpus/experiments/structured_dynamics_improvement/diagnostics/T5/gradient_provenance.json": {
+    "content": "{\n  \"batches\": 4,\n  \"batch_size\": 128,\n  \"seed\": 4913,\n  \"fit_episodes\": [\n    0,\n    2665\n  ],\n  \"checkpoint_sha256\": \"738b7b3f4d2cd757bc438d4eb0cca66eff51066acb5989f442160e71f3240244\",\n  \"device\": \"cpu\",\n  \"seconds\": 91.12001794017851,\n  \"peak_gpu_mib\": null,\n  \"state_unchanged\": true\n}\n",
+    "sha256": "747ef15d7114a6667c8754c99c52674f50d9909175b27af6f004bffce788e990"
+  },
+  "corpus/experiments/structured_dynamics_improvement/diagnostics/T5/replay.json": {
+    "content": "{\n  \"top1\": 0.854491017964072,\n  \"estimated_official\": 1.1427497365269463,\n  \"maximum_mlp_rmse_difference\": 3.042606788739022e-07,\n  \"windows\": 668,\n  \"episodes\": 167,\n  \"retrieval_candidates\": 665\n}\n",
+    "sha256": "10b14c18f37d9dead9081e7eb7b2f435163abfd477c6bedf36fbaf8c486dc16e"
+  },
+  "corpus/experiments/structured_dynamics_improvement/diagnostics/T6/gradient_provenance.json": {
+    "content": "{\n  \"batches\": 4,\n  \"batch_size\": 128,\n  \"seed\": 4913,\n  \"fit_episodes\": [\n    0,\n    2665\n  ],\n  \"checkpoint_sha256\": \"19af194689945d91c62c2c634ec55dcf8dbf032529aecc540824fbfbf11e5e28\",\n  \"device\": \"cpu\",\n  \"seconds\": 110.41450796090066,\n  \"peak_gpu_mib\": null,\n  \"state_unchanged\": true\n}\n",
+    "sha256": "72dafd8234f9ee7a4ed9cdf72988bdfe7ae6187579c888513eae8f77ade21c26"
+  },
+  "corpus/experiments/structured_dynamics_improvement/diagnostics/T6/replay.json": {
+    "content": "{\n  \"top1\": 0.8419161676646707,\n  \"estimated_official\": 1.125426874251497,\n  \"maximum_mlp_rmse_difference\": 3.100761833962906e-07,\n  \"windows\": 668,\n  \"episodes\": 167,\n  \"retrieval_candidates\": 665\n}\n",
+    "sha256": "11fa49e61ea6f889bfec04f5c0e0deae793a4484d746cc029edd342a0119727c"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/confirm/S3_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"9baa5994274eab88cce0e831f6580776df9def9f4e72ab6aedca492972aa0290\",\n  \"split\": \"confirm\",\n  \"windows\": 664\n}\n",
+    "sha256": "abdc4a6bc50bf568d688c02706ef15ada83ea275f07d4bfc47c8d172450262a3"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/confirm/S3_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"S3_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/hybrid_structured/training/S3/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"9baa5994274eab88cce0e831f6580776df9def9f4e72ab6aedca492972aa0290\",\n  \"split\": \"confirm\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 28.27283359039575,\n  \"motion_seconds\": 4.935758052859455,\n  \"action_seconds\": 6.144063113257289,\n  \"probe_seconds\": 10.928538999054581,\n  \"elapsed_seconds\": 50.566966196056455,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "b4fd434b35415380f022dbacf8e5d517d74270204c1811ab09b7e41db0ccb897"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/confirm/T1_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"3ca6dced1937df113c293504b56aa5d7df7bda930718f146d645e6cfbd1538b2\",\n  \"split\": \"confirm\",\n  \"windows\": 664\n}\n",
+    "sha256": "05f5b1b1d51084f5d1418e71ebe3d8fdda847de186677fdbdf68012a996124ce"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/confirm/T1_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"T1_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"3ca6dced1937df113c293504b56aa5d7df7bda930718f146d645e6cfbd1538b2\",\n  \"split\": \"confirm\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 25.168372764252126,\n  \"motion_seconds\": 5.2299349079839885,\n  \"action_seconds\": 5.605316106695682,\n  \"probe_seconds\": 10.87061278289184,\n  \"elapsed_seconds\": 47.16120485495776,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "9be57e9606128d141ce78ca48fdd0da38bd16736e1e72f1483f68edc90ed3063"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/confirm/T4_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"173b1f12cefc817f0b8658e8375e9a73d6ad465fa7d4303816a63ac846da79ab\",\n  \"split\": \"confirm\",\n  \"windows\": 664\n}\n",
+    "sha256": "89ffe226ceb67d9277dafaee2549229ccae0409eae6314d4a5ffe1f12654cbd9"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/confirm/T4_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"T4_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"173b1f12cefc817f0b8658e8375e9a73d6ad465fa7d4303816a63ac846da79ab\",\n  \"split\": \"confirm\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 28.529922771267593,\n  \"motion_seconds\": 4.7914202669635415,\n  \"action_seconds\": 6.091789154801518,\n  \"probe_seconds\": 10.764944376889616,\n  \"elapsed_seconds\": 50.47039416292682,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "12bef49b390e67db55213d2ac803277afaf7544325fcceb7558262f289202fa5"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/confirm/T5_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"0061705b10835c64f4aaab2ff6b7cd2faa643d60873ba8dac3e3e879ee7acefe\",\n  \"split\": \"confirm\",\n  \"windows\": 664\n}\n",
+    "sha256": "00cae5f693b1567750c2376873b70393506bfd6f17791f561aecaac731eafa4b"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/confirm/T5_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"T5_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"0061705b10835c64f4aaab2ff6b7cd2faa643d60873ba8dac3e3e879ee7acefe\",\n  \"split\": \"confirm\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 18.718389777932316,\n  \"motion_seconds\": 4.124969808850437,\n  \"action_seconds\": 3.9213234800845385,\n  \"probe_seconds\": 10.687773611862212,\n  \"elapsed_seconds\": 37.72127101616934,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        30.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "2c0005aeb5da76fbd0320746d9cf117fd74db0f45a26df73252a733c4264e22a"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T1_04096/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"6305728368202621dac19685c0dae41c73b4c5e9762d44a839761e7e80c77b77\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "d6f1a0c1508ee05866fd3e1dd152f7be322ab4aed423d749c32c844c51b6a7ba"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T1_04096/evaluation.json": {
+    "content": "{\n  \"model\": \"T1_04096\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx\",\n  \"sha256\": \"6305728368202621dac19685c0dae41c73b4c5e9762d44a839761e7e80c77b77\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 23.94453795487061,\n  \"motion_seconds\": 6.868808067869395,\n  \"action_seconds\": 9.560034134890884,\n  \"probe_seconds\": 6.232839909847826,\n  \"elapsed_seconds\": 46.904379713814706,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "da69e13c38d124b597320668a7b638ac5bcd82ca17b7e84ffc758f1a0f2d0120"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T1_08192/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"21ea90e0eca7389291e80e5492cdb2df2339fc7a395fc6478fc554cc30783d9a\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "9eb0df3d8425b9a295f9b46ea150ddcb7aa9dfd67ed3e3915be8ff3e3bbbcfdd"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T1_08192/evaluation.json": {
+    "content": "{\n  \"model\": \"T1_08192\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx\",\n  \"sha256\": \"21ea90e0eca7389291e80e5492cdb2df2339fc7a395fc6478fc554cc30783d9a\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 25.80012742476538,\n  \"motion_seconds\": 4.642384038306773,\n  \"action_seconds\": 5.107445026747882,\n  \"probe_seconds\": 6.480890407692641,\n  \"elapsed_seconds\": 42.300253028050065,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "155398c4b50d41fe2095c431cf289959729f95bd2358d608b36dc3a2d968e540"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T1_16384/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"b17fc2d9cb350890034077d6cb2aaa637290ca89c87dcde6c73b69366b7f21d9\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "d82c84564d840b36944ca3cf8ed5c38c6f2a10d8092ad51b3a8d5345264c2a48"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T1_16384/evaluation.json": {
+    "content": "{\n  \"model\": \"T1_16384\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx\",\n  \"sha256\": \"b17fc2d9cb350890034077d6cb2aaa637290ca89c87dcde6c73b69366b7f21d9\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 23.959764236118644,\n  \"motion_seconds\": 4.625611220952123,\n  \"action_seconds\": 5.023169233929366,\n  \"probe_seconds\": 6.389700977131724,\n  \"elapsed_seconds\": 40.30124223232269,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "0737513c01af8b0acb083a0d91ce772b9b82cc2485e0cc20f14875ddfd46d556"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T1_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"3ca6dced1937df113c293504b56aa5d7df7bda930718f146d645e6cfbd1538b2\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "a0ea7aeb6fdd09d47c60849706e616bd33673edf68d2b0a936eaf2677e7194e6"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T1_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"T1_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"3ca6dced1937df113c293504b56aa5d7df7bda930718f146d645e6cfbd1538b2\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 18.69801018293947,\n  \"motion_seconds\": 5.059255253057927,\n  \"action_seconds\": 4.557636104989797,\n  \"probe_seconds\": 5.348545110784471,\n  \"elapsed_seconds\": 33.91323058819398,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "7ae5072c3c6d713a0a7c897f3bbc989d192f441271d9dc48035d54dc70c517a0"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T2_04096/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"69da00e99b396d12e4afa84c73fee9f1839fd4510bf892ffcbb99299500b6d46\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "673ee2d18c1550e85fe029862920b381247a0529c9a469658df2340da444e571"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T2_04096/evaluation.json": {
+    "content": "{\n  \"model\": \"T2_04096\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx\",\n  \"sha256\": \"69da00e99b396d12e4afa84c73fee9f1839fd4510bf892ffcbb99299500b6d46\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 20.56607470382005,\n  \"motion_seconds\": 4.707664198707789,\n  \"action_seconds\": 4.802781064063311,\n  \"probe_seconds\": 5.367784350179136,\n  \"elapsed_seconds\": 35.70073707588017,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        8,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "38f7b5e9ff3a4d40777853de80db23aa1777a1de762cb0e7b6b4c4b0b2c090de"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T2_08192/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"47227e3b5e5e8f7870850835d89d68d1ef4194b6f3714c05550a702d94416a71\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "af059dd5eef02d06bf0f0277101ce391031566d59d57887c9fb8d6404c44ffad"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T2_08192/evaluation.json": {
+    "content": "{\n  \"model\": \"T2_08192\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx\",\n  \"sha256\": \"47227e3b5e5e8f7870850835d89d68d1ef4194b6f3714c05550a702d94416a71\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 24.283800727222115,\n  \"motion_seconds\": 4.769396143965423,\n  \"action_seconds\": 5.24793673818931,\n  \"probe_seconds\": 6.354425047989935,\n  \"elapsed_seconds\": 40.936146926600486,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "a0a8b82acfa88b3f2a7823cffa3f9acf594cdd034ea5420937b1e81a980e6018"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T2_16384/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"c1b3d4305255bc97919308a678dd4507f449b63a00fd5beb281f367236314614\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "1c361ccdc7e3f45c8b0402872295e07e625cfebd88190dca107b18995c11b315"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T2_16384/evaluation.json": {
+    "content": "{\n  \"model\": \"T2_16384\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx\",\n  \"sha256\": \"c1b3d4305255bc97919308a678dd4507f449b63a00fd5beb281f367236314614\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 23.53020359016955,\n  \"motion_seconds\": 4.753557321149856,\n  \"action_seconds\": 5.025995502714068,\n  \"probe_seconds\": 5.602270734030753,\n  \"elapsed_seconds\": 39.178474692162126,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "d032ff1660f6d6de7e72589e5af46d0a9a9474a60277172f28d2b904f5b855a3"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T2_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"2ec4106b59a0f0a18391227b8713a3b34a75378ca8aae6ac2507459cb6abced8\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "e0add3d37e33e39028f796f7d1d9c065b1a735ff0b53cfcb36d7fd75284a0a15"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T2_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"T2_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"2ec4106b59a0f0a18391227b8713a3b34a75378ca8aae6ac2507459cb6abced8\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 19.55110857868567,\n  \"motion_seconds\": 4.314920848235488,\n  \"action_seconds\": 4.538265055976808,\n  \"probe_seconds\": 5.136173002887517,\n  \"elapsed_seconds\": 33.777109613176435,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "45b5880fea90816d6158429b3e5ddc521247b9af6f6f0fe7c65d7e0e75367442"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T3_04096/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"dce16d316fded0382e67b79f546715a05a433dbb85c3e9c723a7b1fec36b2e59\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "3ec37fd5e8460a13773772a352adeda46f52c6b48a90daba1f645cdfa62be5dd"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T3_04096/evaluation.json": {
+    "content": "{\n  \"model\": \"T3_04096\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx\",\n  \"sha256\": \"dce16d316fded0382e67b79f546715a05a433dbb85c3e9c723a7b1fec36b2e59\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 19.633280866779387,\n  \"motion_seconds\": 4.555365196894854,\n  \"action_seconds\": 4.311751103959978,\n  \"probe_seconds\": 5.650520907714963,\n  \"elapsed_seconds\": 34.389497867785394,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        16\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "414a3ddb88a64f05b13e3ba78d754ef98097db90b965afa195f85a3167a67790"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T3_08192/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"a6c5ff0860dfb95f3a730d71475601604359fd6736ff4c158edc14bce99a0fea\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "3dbc973573ff9b8c8b833e85276f93e08a986e3ec538ad8738c0d3937fac7a3f"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T3_08192/evaluation.json": {
+    "content": "{\n  \"model\": \"T3_08192\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx\",\n  \"sha256\": \"a6c5ff0860dfb95f3a730d71475601604359fd6736ff4c158edc14bce99a0fea\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 18.559680978767574,\n  \"motion_seconds\": 4.243556709960103,\n  \"action_seconds\": 4.087077260948718,\n  \"probe_seconds\": 5.345635431818664,\n  \"elapsed_seconds\": 32.50269934022799,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        8,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "4d389d7ef20ddcd7f2f3e2ed46b7c4fb1a84cafe9ee43e65e0b17427000ba096"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T3_16384/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"f6a6b867585740b435f482e867bdcd1f67b1c5d0bd56f12b55d1142ffa1a4949\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "1acbe910b4f2d06df169ae22a7067073c2544c4ad42acb32e257202dc07f7d53"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T3_16384/evaluation.json": {
+    "content": "{\n  \"model\": \"T3_16384\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx\",\n  \"sha256\": \"f6a6b867585740b435f482e867bdcd1f67b1c5d0bd56f12b55d1142ffa1a4949\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 19.0720221712254,\n  \"motion_seconds\": 4.507290922105312,\n  \"action_seconds\": 4.342417769134045,\n  \"probe_seconds\": 5.192043115384877,\n  \"elapsed_seconds\": 33.38699930300936,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        4\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "b779210199a4144e3422c4b18deda18d6fdcc824249c76afe06b95cb44fc7996"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T3_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"fae1ecdb285359bb50a2587153ec2ff011f8576224fb200cd02a30b690fcbbfd\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "186d39960180af47c2d16ff1da276685d0a911e25186461ffe512a2ea4c6c8a8"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T3_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"T3_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"fae1ecdb285359bb50a2587153ec2ff011f8576224fb200cd02a30b690fcbbfd\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 19.45553483394906,\n  \"motion_seconds\": 4.727343083824962,\n  \"action_seconds\": 4.563599547371268,\n  \"probe_seconds\": 5.944586073048413,\n  \"elapsed_seconds\": 35.3411996900104,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        30.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "08d1c1f413ebc199d34de70933a815ebdc0fa131b62013507e7606c5efc4df48"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T4_04096/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"65d341d360493639b0b41df0d6b1760e3881d36f4b9d4d4b93e2d35d089593d5\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "b4bcb26782523cad17027145ccae7687d006efbf6ef60243c5c5d71806f256aa"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T4_04096/evaluation.json": {
+    "content": "{\n  \"model\": \"T4_04096\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx\",\n  \"sha256\": \"65d341d360493639b0b41df0d6b1760e3881d36f4b9d4d4b93e2d35d089593d5\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 21.226732307113707,\n  \"motion_seconds\": 4.574605469126254,\n  \"action_seconds\": 4.948699012864381,\n  \"probe_seconds\": 5.218688572291285,\n  \"elapsed_seconds\": 36.23413207056001,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "51797adcb7c73df9516a70f4aaea406881415a070219691fdce3961fe263c7b0"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T4_08192/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"680ae6ad77dc0ac2bbcce78b7117b048fe504a05d98bb728f047a817acc6349f\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "6fe4f4b23e590eaf70ef20598b51d7e8f69b69cd992baaf2fd24357dbe9f6e5b"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T4_08192/evaluation.json": {
+    "content": "{\n  \"model\": \"T4_08192\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx\",\n  \"sha256\": \"680ae6ad77dc0ac2bbcce78b7117b048fe504a05d98bb728f047a817acc6349f\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 18.23992123035714,\n  \"motion_seconds\": 4.223787862807512,\n  \"action_seconds\": 4.015427393838763,\n  \"probe_seconds\": 5.1201471937820315,\n  \"elapsed_seconds\": 31.869965161196887,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "e056950403422dc6d9f98d13d31d463c1ef292de3d324f04b6e8376ec0060fbc"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T4_16384/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"ddb37da74254f03d955b5d453ba0309b2e5e84cd21c29b36b1b473c9928b28df\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "201903a5da00d91eca28d4aa347aec81e6d30fa6b26ba6c67865290a00f024d1"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T4_16384/evaluation.json": {
+    "content": "{\n  \"model\": \"T4_16384\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx\",\n  \"sha256\": \"ddb37da74254f03d955b5d453ba0309b2e5e84cd21c29b36b1b473c9928b28df\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 19.450035912916064,\n  \"motion_seconds\": 4.353665271773934,\n  \"action_seconds\": 4.16593611985445,\n  \"probe_seconds\": 5.751704340800643,\n  \"elapsed_seconds\": 34.00637488299981,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        48,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "bdbefe10fe2c5f1a2df5cec242fc732331982b21b9d005e8bdf2b5de51ceb8d0"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T4_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"173b1f12cefc817f0b8658e8375e9a73d6ad465fa7d4303816a63ac846da79ab\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "c09494c0c4d0ab3286e4364ffdf295ac2cc4f65724e8ac99c592520af9ff1606"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T4_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"T4_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"173b1f12cefc817f0b8658e8375e9a73d6ad465fa7d4303816a63ac846da79ab\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 18.98184821708128,\n  \"motion_seconds\": 4.24736746493727,\n  \"action_seconds\": 4.021658996120095,\n  \"probe_seconds\": 5.230910652782768,\n  \"elapsed_seconds\": 32.79884575912729,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "b7ed8527fbd168adeaa3bce96e06949796b3a7c5e1944c482106e9baaa38a222"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T5_04096/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"1363feeb3f9fb3fd66bb3b11dd6af0a84cecbef28fd9263f680974c704d31f54\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "e6fe16b0e40ebfbaf7ccccb69a1f610c1621222cee64f9d82c9ea99642ced108"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T5_04096/evaluation.json": {
+    "content": "{\n  \"model\": \"T5_04096\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx\",\n  \"sha256\": \"1363feeb3f9fb3fd66bb3b11dd6af0a84cecbef28fd9263f680974c704d31f54\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 21.495553296990693,\n  \"motion_seconds\": 4.631091731134802,\n  \"action_seconds\": 4.895325257908553,\n  \"probe_seconds\": 5.170836931094527,\n  \"elapsed_seconds\": 36.459883542731404,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        30.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        8,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "89441b89708913ee3493a7de1bda8c4ec03a725935b997b41c9ecbfa52d803d8"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T5_08192/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"c63827dc73f38848ed3c9046cab40ad53459b7b60a8be451f06942b45bb6b57d\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "815bfcfc0f7c2c6d10b626a190abcbe4c0350d0178104f51a9f8d1afc7798201"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T5_08192/evaluation.json": {
+    "content": "{\n  \"model\": \"T5_08192\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx\",\n  \"sha256\": \"c63827dc73f38848ed3c9046cab40ad53459b7b60a8be451f06942b45bb6b57d\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 20.317749467678368,\n  \"motion_seconds\": 4.6961425752379,\n  \"action_seconds\": 5.031849042046815,\n  \"probe_seconds\": 5.778059376869351,\n  \"elapsed_seconds\": 36.081883274018764,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        30.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        8,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "a570b12be1e3569f07e3d874ca2f9f7a85782feb1ca05100f3925dd800603ed6"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T5_16384/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"a1f4528c6a2c389018484d96c772cab1ecd8bbb52e0d5aa30c5188624165c15f\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "9ada0b537c820887cb9ca2d480a35530bbcc3b2ad9a5a16511393584e9d82c87"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T5_16384/evaluation.json": {
+    "content": "{\n  \"model\": \"T5_16384\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx\",\n  \"sha256\": \"a1f4528c6a2c389018484d96c772cab1ecd8bbb52e0d5aa30c5188624165c15f\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 19.274152662139386,\n  \"motion_seconds\": 4.154002878814936,\n  \"action_seconds\": 4.0001391638070345,\n  \"probe_seconds\": 5.1580727132968605,\n  \"elapsed_seconds\": 32.84110613586381,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        30.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "4c0b1c48fb47da89e866a208643bfe14efa54b2ab0c6657f0279f7728a6e24d0"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T5_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"0061705b10835c64f4aaab2ff6b7cd2faa643d60873ba8dac3e3e879ee7acefe\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "ec3d20b48860bfdf71b4b360b73911abe0a9713874e1556526ea5ec57f3c1fb6"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T5_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"T5_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"0061705b10835c64f4aaab2ff6b7cd2faa643d60873ba8dac3e3e879ee7acefe\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 21.132262917235494,\n  \"motion_seconds\": 4.492758464068174,\n  \"action_seconds\": 4.335002117790282,\n  \"probe_seconds\": 5.26803793059662,\n  \"elapsed_seconds\": 35.466327843721956,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        30.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "b0ade11e0fc7b1a85aa4dff7029d30bd78acca05661248ebe99d19f1bb629873"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T6_04096/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"b0df602075fa4048e51fa208877fb112a5933589cc232630845897234717a184\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "4e7a1b24a25792692a83deaf723b92282c2c275956066a08767733419aac17cb"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T6_04096/evaluation.json": {
+    "content": "{\n  \"model\": \"T6_04096\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/step_04096/model.onnx\",\n  \"sha256\": \"b0df602075fa4048e51fa208877fb112a5933589cc232630845897234717a184\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 22.0424254569225,\n  \"motion_seconds\": 4.687599908094853,\n  \"action_seconds\": 5.190013166051358,\n  \"probe_seconds\": 5.26788687100634,\n  \"elapsed_seconds\": 37.43062996817753,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        4\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        16\n      ]\n    }\n  }\n}\n",
+    "sha256": "5203b57612e4bb20cac4f6afe4ab6623d5f095f35df38428215b50bedb4c03fe"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T6_08192/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"d864693962853640f8f189339c4c173c03911580ff37657a3fe50d91b9fe2919\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "6aa8a6a2969d7dc011572f56a5f42fd595900ebb9cd207b0088b667d956ba974"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T6_08192/evaluation.json": {
+    "content": "{\n  \"model\": \"T6_08192\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx\",\n  \"sha256\": \"d864693962853640f8f189339c4c173c03911580ff37657a3fe50d91b9fe2919\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 20.053578824270517,\n  \"motion_seconds\": 4.708257231861353,\n  \"action_seconds\": 4.526546349748969,\n  \"probe_seconds\": 5.147732587065548,\n  \"elapsed_seconds\": 34.6867901799269,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        8,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "fce6a677a69b9e97c3eef20f81bdaf0598c37bbfac628d1134eb062e9f463554"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T6_16384/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"efff427712f6de751449a3e69c3688021004f34328c080e2667c1330281fbb70\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "c0e56f1e0aca7b559b23864c8c0f0513367f5ff105a80ad68442273da6a8a745"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T6_16384/evaluation.json": {
+    "content": "{\n  \"model\": \"T6_16384\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx\",\n  \"sha256\": \"efff427712f6de751449a3e69c3688021004f34328c080e2667c1330281fbb70\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 18.940181704238057,\n  \"motion_seconds\": 4.697098175995052,\n  \"action_seconds\": 4.140931096859276,\n  \"probe_seconds\": 5.831155017949641,\n  \"elapsed_seconds\": 33.873357341159135,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        48,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        4,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "82c549e99ab69f7ef11ad68207042ad338927b1d7a61d08410418372dddde454"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T6_24576/diagnostic.json": {
+    "content": "{\n  \"sha256\": \"60b786d5d7c97fe0e8f296d177ee7c83d321e10c8a5b2d7ee835e9125b580716\",\n  \"split\": \"screen\",\n  \"windows\": 668\n}\n",
+    "sha256": "62aa2569b6f106a27c5d0aade7b3cc1fd17842ae4781c669142de040491fc782"
+  },
+  "corpus/experiments/structured_dynamics_improvement/evaluation/screen/T6_24576/evaluation.json": {
+    "content": "{\n  \"model\": \"T6_24576\",\n  \"checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx\",\n  \"sha256\": \"60b786d5d7c97fe0e8f296d177ee7c83d321e10c8a5b2d7ee835e9125b580716\",\n  \"split\": \"screen\",\n  \"device\": \"CPU\",\n  \"threads\": 6,\n  \"cached_latents\": false,\n  \"extraction_seconds\": 20.292637642938644,\n  \"motion_seconds\": 4.363424803130329,\n  \"action_seconds\": 4.353945087641478,\n  \"probe_seconds\": 5.13243812462315,\n  \"elapsed_seconds\": 34.43055117316544,\n  \"probe_selections\": {\n    \"red_wall\": {\n      \"ridge_alpha\": [\n        0.01,\n        0.01\n      ],\n      \"mlp_epoch\": [\n        32,\n        8\n      ]\n    },\n    \"green_maze\": {\n      \"ridge_alpha\": [\n        0.01,\n        1.0\n      ],\n      \"mlp_epoch\": [\n        16,\n        8\n      ]\n    }\n  }\n}\n",
+    "sha256": "23e2b664d61bc581361247f00741772a922c070bc5c4eb941d0816aad2844450"
+  },
+  "corpus/experiments/structured_dynamics_improvement/logs/T1-launch.json": {
+    "content": "{\n  \"pid\": 1195676,\n  \"host\": \"gpu2003\",\n  \"job\": \"245510\",\n  \"slurm_step\": \"29\",\n  \"cpus\": [\n    8,\n    9,\n    10,\n    11,\n    12,\n    13\n  ],\n  \"command\": [\n    \"taskset\",\n    \"-c\",\n    \"8,9,10,11,12,13\",\n    \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python\",\n    \"-u\",\n    \"experiments/ablations/train.py\",\n    \"--encoder\",\n    \"cnn\",\n    \"--predictor\",\n    \"mlp\",\n    \"--candidate\",\n    \"T1\",\n    \"--loss\",\n    \"ref_nce8x\",\n    \"--seeds\",\n    \"1\",\n    \"--first-seed\",\n    \"0\",\n    \"--steps\",\n    \"24576\",\n    \"--batch-size\",\n    \"128\",\n    \"--workers\",\n    \"4\",\n    \"--val-frac\",\n    \"0.1\",\n    \"--precision\",\n    \"32-true\",\n    \"--disable-tf32\",\n    \"--skip-eval\",\n    \"--name\",\n    \"T1\",\n    \"--results-root\",\n    \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training\",\n    \"--milestones\",\n    \"4096\",\n    \"8192\",\n    \"16384\",\n    \"24576\"\n  ],\n  \"started\": 1795982617.0671809\n}\n",
+    "sha256": "5a11dd875c5a3d6ad17828b1ef9dd36a7831810bc3a29b5392a805728c5b51b0"
+  },
+  "corpus/experiments/structured_dynamics_improvement/logs/T2-launch.json": {
+    "content": "{\n  \"pid\": 535039,\n  \"host\": \"gpu1901\",\n  \"job\": \"245511\",\n  \"slurm_step\": \"38\",\n  \"cpus\": [\n    9,\n    10,\n    11,\n    12,\n    13,\n    14\n  ],\n  \"command\": [\n    \"taskset\",\n    \"-c\",\n    \"9,10,11,12,13,14\",\n    \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python\",\n    \"-u\",\n    \"experiments/ablations/train.py\",\n    \"--encoder\",\n    \"cnn\",\n    \"--predictor\",\n    \"mlp\",\n    \"--candidate\",\n    \"T2\",\n    \"--loss\",\n    \"ref_nce8x\",\n    \"--seeds\",\n    \"1\",\n    \"--first-seed\",\n    \"0\",\n    \"--steps\",\n    \"24576\",\n    \"--batch-size\",\n    \"128\",\n    \"--workers\",\n    \"4\",\n    \"--val-frac\",\n    \"0.1\",\n    \"--precision\",\n    \"32-true\",\n    \"--disable-tf32\",\n    \"--skip-eval\",\n    \"--name\",\n    \"T2\",\n    \"--results-root\",\n    \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training\",\n    \"--milestones\",\n    \"4096\",\n    \"8192\",\n    \"16384\",\n    \"24576\"\n  ],\n  \"started\": 1795982618.5542123\n}\n",
+    "sha256": "18a94d4dbe99f0e5056b069150df0626b24befbcd9c9326e25648cd0dd57feb5"
+  },
+  "corpus/experiments/structured_dynamics_improvement/logs/T3-launch.json": {
+    "content": "{\n  \"pid\": 651846,\n  \"host\": \"gpu1902\",\n  \"job\": \"245508\",\n  \"slurm_step\": \"36\",\n  \"cpus\": [\n    4,\n    5,\n    6,\n    8,\n    9,\n    10\n  ],\n  \"command\": [\n    \"taskset\",\n    \"-c\",\n    \"4,5,6,8,9,10\",\n    \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python\",\n    \"-u\",\n    \"experiments/ablations/train.py\",\n    \"--encoder\",\n    \"cnn\",\n    \"--predictor\",\n    \"mlp\",\n    \"--candidate\",\n    \"T3\",\n    \"--loss\",\n    \"ref_nce8x\",\n    \"--seeds\",\n    \"1\",\n    \"--first-seed\",\n    \"0\",\n    \"--steps\",\n    \"24576\",\n    \"--batch-size\",\n    \"128\",\n    \"--workers\",\n    \"4\",\n    \"--val-frac\",\n    \"0.1\",\n    \"--precision\",\n    \"32-true\",\n    \"--disable-tf32\",\n    \"--skip-eval\",\n    \"--name\",\n    \"T3\",\n    \"--results-root\",\n    \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training\",\n    \"--milestones\",\n    \"4096\",\n    \"8192\",\n    \"16384\",\n    \"24576\"\n  ],\n  \"started\": 1795982616.661316\n}\n",
+    "sha256": "e35eca260ddff203ed31312cc13cfd83fe9f145b408f1eab666aeaf64af0fe20"
+  },
+  "corpus/experiments/structured_dynamics_improvement/logs/T4-launch.json": {
+    "content": "{\n  \"pid\": 2484371,\n  \"host\": \"braves\",\n  \"job\": null,\n  \"slurm_step\": null,\n  \"cpus\": [\n    0,\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7\n  ],\n  \"command\": [\n    \"taskset\",\n    \"-c\",\n    \"0,1,2,3,4,5,6,7\",\n    \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python\",\n    \"-u\",\n    \"experiments/ablations/train.py\",\n    \"--encoder\",\n    \"cnn\",\n    \"--predictor\",\n    \"mlp\",\n    \"--candidate\",\n    \"T4\",\n    \"--loss\",\n    \"ref_nce8x\",\n    \"--seeds\",\n    \"1\",\n    \"--first-seed\",\n    \"0\",\n    \"--steps\",\n    \"24576\",\n    \"--batch-size\",\n    \"128\",\n    \"--workers\",\n    \"5\",\n    \"--val-frac\",\n    \"0.1\",\n    \"--precision\",\n    \"32-true\",\n    \"--disable-tf32\",\n    \"--skip-eval\",\n    \"--name\",\n    \"T4\",\n    \"--results-root\",\n    \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training\",\n    \"--milestones\",\n    \"4096\",\n    \"8192\",\n    \"16384\",\n    \"24576\"\n  ],\n  \"started\": 1795982619.3460782\n}\n",
+    "sha256": "61e5cb178dff9d27cf756a775b786d36df0fc17232b9a9988e97bae7c3009ad6"
+  },
+  "corpus/experiments/structured_dynamics_improvement/logs/T5-launch.json": {
+    "content": "{\n  \"pid\": 324911,\n  \"host\": \"gpu1904\",\n  \"job\": \"245609\",\n  \"slurm_step\": \"29\",\n  \"cpus\": [\n    4,\n    5,\n    6,\n    8,\n    9,\n    10\n  ],\n  \"command\": [\n    \"taskset\",\n    \"-c\",\n    \"4,5,6,8,9,10\",\n    \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python\",\n    \"-u\",\n    \"experiments/ablations/train.py\",\n    \"--encoder\",\n    \"cnn\",\n    \"--predictor\",\n    \"mlp\",\n    \"--candidate\",\n    \"T5\",\n    \"--loss\",\n    \"ref_nce8x\",\n    \"--seeds\",\n    \"1\",\n    \"--first-seed\",\n    \"0\",\n    \"--steps\",\n    \"24576\",\n    \"--batch-size\",\n    \"128\",\n    \"--workers\",\n    \"4\",\n    \"--val-frac\",\n    \"0.1\",\n    \"--precision\",\n    \"32-true\",\n    \"--disable-tf32\",\n    \"--skip-eval\",\n    \"--name\",\n    \"T5\",\n    \"--results-root\",\n    \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training\",\n    \"--milestones\",\n    \"4096\",\n    \"8192\",\n    \"16384\",\n    \"24576\"\n  ],\n  \"started\": 1795982616.6332362\n}\n",
+    "sha256": "aeb7bfab8df9e6be7f3f6ebbcf33fac6bf77ba91026295660d5d9665891d839e"
+  },
+  "corpus/experiments/structured_dynamics_improvement/logs/T6-launch.json": {
+    "content": "{\n  \"pid\": 3789693,\n  \"host\": \"gpu2301\",\n  \"job\": \"245607\",\n  \"slurm_step\": \"31\",\n  \"cpus\": [\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9\n  ],\n  \"command\": [\n    \"taskset\",\n    \"-c\",\n    \"2,3,4,5,6,7,8,9\",\n    \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python\",\n    \"-u\",\n    \"experiments/ablations/train.py\",\n    \"--encoder\",\n    \"cnn\",\n    \"--predictor\",\n    \"mlp\",\n    \"--candidate\",\n    \"T6\",\n    \"--loss\",\n    \"ref_nce8x\",\n    \"--seeds\",\n    \"1\",\n    \"--first-seed\",\n    \"0\",\n    \"--steps\",\n    \"24576\",\n    \"--batch-size\",\n    \"128\",\n    \"--workers\",\n    \"4\",\n    \"--val-frac\",\n    \"0.1\",\n    \"--precision\",\n    \"32-true\",\n    \"--disable-tf32\",\n    \"--skip-eval\",\n    \"--name\",\n    \"T6\",\n    \"--results-root\",\n    \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/training\",\n    \"--milestones\",\n    \"4096\",\n    \"8192\",\n    \"16384\",\n    \"24576\"\n  ],\n  \"started\": 1795982616.673951\n}\n",
+    "sha256": "2b2106b0c8671381f39a49513c85008f7d5f0ec05538fcdb6f992675ba3f79e7"
+  },
+  "corpus/experiments/structured_dynamics_improvement/smoke/T1/passed.json": {
+    "content": "{\n  \"candidate\": \"T1\",\n  \"parameters\": 1561320,\n  \"smoke_batch\": 4,\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 38.707903780068726,\n  \"contract_passed\": true\n}\n",
+    "sha256": "647cc0c858d6919d9e2bbf42dc18cec02f1459b4bb8ceb462d42bb5ad4550ce5"
+  },
+  "corpus/experiments/structured_dynamics_improvement/smoke/T2/passed.json": {
+    "content": "{\n  \"candidate\": \"T2\",\n  \"parameters\": 1561320,\n  \"smoke_batch\": 4,\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 35.68321013727561,\n  \"contract_passed\": true\n}\n",
+    "sha256": "4ca6b841cbd931b0c349953b6c5e31488ec61629879fa5646a9a7c71235444e1"
+  },
+  "corpus/experiments/structured_dynamics_improvement/smoke/T3/passed.json": {
+    "content": "{\n  \"candidate\": \"T3\",\n  \"parameters\": 1561320,\n  \"smoke_batch\": 4,\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 35.53312302839117,\n  \"contract_passed\": true\n}\n",
+    "sha256": "e03c710325f168cb14d331468828992c9159e55f87ad91261a499f871e0b7733"
+  },
+  "corpus/experiments/structured_dynamics_improvement/smoke/T4/passed.json": {
+    "content": "{\n  \"candidate\": \"T4\",\n  \"parameters\": 1561320,\n  \"smoke_batch\": 4,\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 37.75642458100559,\n  \"contract_passed\": true\n}\n",
+    "sha256": "101f2010d930d7fce90e370fab685604ddb68aba3096bc788cc048f3d6f68d87"
+  },
+  "corpus/experiments/structured_dynamics_improvement/smoke/T5/passed.json": {
+    "content": "{\n  \"candidate\": \"T5\",\n  \"parameters\": 1561320,\n  \"smoke_batch\": 4,\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 27.562805872756933,\n  \"contract_passed\": true\n}\n",
+    "sha256": "898ebf4574baf76d8a6a2b79316571cab21087a2a23a98be035d62362f3439d4"
+  },
+  "corpus/experiments/structured_dynamics_improvement/smoke/T6/passed.json": {
+    "content": "{\n  \"candidate\": \"T6\",\n  \"parameters\": 1561320,\n  \"smoke_batch\": 4,\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 33.16192345436703,\n  \"contract_passed\": true\n}\n",
+    "sha256": "4be5248c52e2825c0d027c51f214810c2af5efe0fcc3a4fe79acd6e7d36cdc18"
+  },
+  "corpus/experiments/structured_dynamics_improvement/smoke/resume/full/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"T4\",\n  \"seed\": 0,\n  \"steps\": 4,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 4,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 4,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"echidna.cs.brown.edu\",\n  \"dataloader_workers\": 0,\n  \"pid\": 3989240,\n  \"transition\": {\n    \"title\": \"Balanced MSE and mixed rollout\",\n    \"balanced\": true,\n    \"mixed\": true\n  },\n  \"component_weights\": {\n    \"p\": 55.96515179691618,\n    \"v\": 6.320432557395449,\n    \"e\": 3.125,\n    \"r\": 5.5024186814251275\n  },\n  \"teacher_seed\": 83173,\n  \"teacher_probability\": 0.5,\n  \"mixed_weight\": 0.5\n}\n",
+    "sha256": "8aa16f0397090f21b8d032bdb50af8fcc17a655aed15d7cda7dccf12c863749b"
+  },
+  "corpus/experiments/structured_dynamics_improvement/smoke/resume/full/cnn-mlp-ref_nce8x/seed0/config.json": {
+    "content": "{\n  \"combo\": \"cnn-mlp-ref_nce8x\",\n  \"encoder\": \"cnn\",\n  \"predictor\": \"mlp\",\n  \"loss\": \"ref_nce8x\",\n  \"seed\": 0,\n  \"steps\": 4,\n  \"batch_size\": 4,\n  \"val_frac\": 0.1,\n  \"resume_step\": 0,\n  \"resume_checkpoint\": null,\n  \"continuation_lr\": null,\n  \"continuation_schedule_steps\": null,\n  \"train_episodes\": 2999,\n  \"precision\": \"32-true\",\n  \"loss_weights\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"disable_tf32\": true,\n  \"encoder_config\": null,\n  \"optim\": {\n    \"encoder\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    },\n    \"predictor\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    }\n  },\n  \"ref_long\": {\n    \"dim\": 256,\n    \"width\": 32,\n    \"hidden\": 512\n  },\n  \"lewm_long\": {\n    \"dim\": 96,\n    \"heads\": 4,\n    \"dim_head\": 24,\n    \"patch\": 8,\n    \"enc_depth\": 6,\n    \"enc_mlp\": 384,\n    \"pred_depth\": 6,\n    \"pred_mlp\": 384,\n    \"proj_hidden\": 384,\n    \"pred_dropout\": 0.1,\n    \"sigreg_weight\": 0.1\n  },\n  \"parameters\": {\n    \"encoder\": 873544,\n    \"predictor\": 687776\n  },\n  \"float32_mib\": 5.96,\n  \"onnx_mib\": 6.06,\n  \"train_seconds\": 2.3,\n  \"host\": \"echidna.cs.brown.edu\",\n  \"gpu\": null,\n  \"torch\": \"2.14.1+cu130\",\n  \"python\": \"3.11.17\",\n  \"git_commit\": \"ea83c90a6957c30d1253c64ac02c38a074af3e3b\",\n  \"slurm_job_id\": \"247505\"\n}\n",
+    "sha256": "e3afe572596de152bdefd50005a711e63ca8ab5ecd8e3245b69f1bc35fb53b6a"
+  },
+  "corpus/experiments/structured_dynamics_improvement/smoke/resume/full/cnn-mlp-ref_nce8x/seed0/done.json": {
+    "content": "{\"eval_exit_codes\": {}, \"train_seconds\": 2.3}\n",
+    "sha256": "82369616ab17d10506c97b1d62ffbcb79a7e3ab6c9beca19e7820649dca95e0e"
+  },
+  "corpus/experiments/structured_dynamics_improvement/smoke/resume/resumed/cnn-mlp-ref_nce8x/seed0/candidate-resume-1795982770.json": {
+    "content": "{\n  \"candidate\": \"T4\",\n  \"seed\": 0,\n  \"steps\": 4,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 4,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 4,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"echidna.cs.brown.edu\",\n  \"dataloader_workers\": 0,\n  \"pid\": 3989629,\n  \"transition\": {\n    \"title\": \"Balanced MSE and mixed rollout\",\n    \"balanced\": true,\n    \"mixed\": true\n  },\n  \"component_weights\": {\n    \"p\": 55.96515179691618,\n    \"v\": 6.320432557395449,\n    \"e\": 3.125,\n    \"r\": 5.5024186814251275\n  },\n  \"teacher_seed\": 83173,\n  \"teacher_probability\": 0.5,\n  \"mixed_weight\": 0.5,\n  \"resume_checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/resume/full/cnn-mlp-ref_nce8x/seed0/step_00002/training.ckpt\"\n}\n",
+    "sha256": "f13d2debf53bee9f65ce8fb824de9d919dbae033db7dd38979e717bde31cc980"
+  },
+  "corpus/experiments/structured_dynamics_improvement/smoke/resume/resumed/cnn-mlp-ref_nce8x/seed0/config.json": {
+    "content": "{\n  \"combo\": \"cnn-mlp-ref_nce8x\",\n  \"encoder\": \"cnn\",\n  \"predictor\": \"mlp\",\n  \"loss\": \"ref_nce8x\",\n  \"seed\": 0,\n  \"steps\": 4,\n  \"batch_size\": 4,\n  \"val_frac\": 0.1,\n  \"resume_step\": 2,\n  \"resume_checkpoint\": \"/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/structured_dynamics_improvement/smoke/resume/full/cnn-mlp-ref_nce8x/seed0/step_00002/training.ckpt\",\n  \"continuation_lr\": null,\n  \"continuation_schedule_steps\": null,\n  \"train_episodes\": 2999,\n  \"precision\": \"32-true\",\n  \"loss_weights\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"disable_tf32\": true,\n  \"encoder_config\": null,\n  \"optim\": {\n    \"encoder\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    },\n    \"predictor\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    }\n  },\n  \"ref_long\": {\n    \"dim\": 256,\n    \"width\": 32,\n    \"hidden\": 512\n  },\n  \"lewm_long\": {\n    \"dim\": 96,\n    \"heads\": 4,\n    \"dim_head\": 24,\n    \"patch\": 8,\n    \"enc_depth\": 6,\n    \"enc_mlp\": 384,\n    \"pred_depth\": 6,\n    \"pred_mlp\": 384,\n    \"proj_hidden\": 384,\n    \"pred_dropout\": 0.1,\n    \"sigreg_weight\": 0.1\n  },\n  \"parameters\": {\n    \"encoder\": 873544,\n    \"predictor\": 687776\n  },\n  \"float32_mib\": 5.96,\n  \"onnx_mib\": 6.06,\n  \"train_seconds\": 1.5,\n  \"host\": \"echidna.cs.brown.edu\",\n  \"gpu\": null,\n  \"torch\": \"2.14.1+cu130\",\n  \"python\": \"3.11.17\",\n  \"git_commit\": \"ea83c90a6957c30d1253c64ac02c38a074af3e3b\",\n  \"slurm_job_id\": \"247505\"\n}\n",
+    "sha256": "6a980efa1d0ee954b5d4170288a86d38f062fe48d3a95b963b858c2bde94c60c"
+  },
+  "corpus/experiments/structured_dynamics_improvement/smoke/resume/resumed/cnn-mlp-ref_nce8x/seed0/done.json": {
+    "content": "{\"eval_exit_codes\": {}, \"train_seconds\": 1.5}\n",
+    "sha256": "6a5c7fca7228f1f2614c2988fad71821b8bd1326ddd4208a39eef3bb3cef81dc"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"T1\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 24576,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 128,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"gpu2003\",\n  \"dataloader_workers\": 4,\n  \"pid\": 1195676\n}\n",
+    "sha256": "ba9745e7f664359245a6aae8faa56fe50d66bbfbd99c7f62a1cf2a0d4043b74e"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/config.json": {
+    "content": "{\n  \"combo\": \"cnn-mlp-ref_nce8x\",\n  \"encoder\": \"cnn\",\n  \"predictor\": \"mlp\",\n  \"loss\": \"ref_nce8x\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"batch_size\": 128,\n  \"val_frac\": 0.1,\n  \"resume_step\": 0,\n  \"resume_checkpoint\": null,\n  \"continuation_lr\": null,\n  \"continuation_schedule_steps\": null,\n  \"train_episodes\": 2999,\n  \"precision\": \"32-true\",\n  \"loss_weights\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"disable_tf32\": true,\n  \"encoder_config\": null,\n  \"optim\": {\n    \"encoder\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    },\n    \"predictor\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    }\n  },\n  \"ref_long\": {\n    \"dim\": 256,\n    \"width\": 32,\n    \"hidden\": 512\n  },\n  \"lewm_long\": {\n    \"dim\": 96,\n    \"heads\": 4,\n    \"dim_head\": 24,\n    \"patch\": 8,\n    \"enc_depth\": 6,\n    \"enc_mlp\": 384,\n    \"pred_depth\": 6,\n    \"pred_mlp\": 384,\n    \"proj_hidden\": 384,\n    \"pred_dropout\": 0.1,\n    \"sigreg_weight\": 0.1\n  },\n  \"parameters\": {\n    \"encoder\": 873544,\n    \"predictor\": 687776\n  },\n  \"float32_mib\": 5.96,\n  \"onnx_mib\": 6.06,\n  \"train_seconds\": 3997.5,\n  \"host\": \"gpu2003\",\n  \"gpu\": \"NVIDIA GeForce RTX 2080 Ti\",\n  \"torch\": \"2.14.1+cu130\",\n  \"python\": \"3.11.17\",\n  \"git_commit\": \"ea83c90a6957c30d1253c64ac02c38a074af3e3b\",\n  \"slurm_job_id\": \"245510\"\n}\n",
+    "sha256": "6ab935584045944fd1751fc58e7f6ba3012a21c25fe033504469a33b3ddba0d9"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/done.json": {
+    "content": "{\"eval_exit_codes\": {}, \"train_seconds\": 3997.5}\n",
+    "sha256": "b19ec7259fa1aeba257d247869bfa6ed1307bdd220514819a710672e65876f40"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_04096/export.json": {
+    "content": "{\n  \"global_step\": 4096,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "4e04b7b4eb7948f04f234517f481c8213e4c833262d1c9652ba6fc06090f1a51"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_04096/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 27.120385232744784,\n  \"contract_passed\": true\n}\n",
+    "sha256": "c46dac6d067f07197b795130c55e4b2a0c8553dcf68d5eb35c248296bcff646f"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_08192/export.json": {
+    "content": "{\n  \"global_step\": 8192,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "3f7958c00ef83851ffc2b3dc9912832ff9b8c73c534f57849f02e6ee7387ac0c"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_08192/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 22.80161943319838,\n  \"contract_passed\": true\n}\n",
+    "sha256": "dbf4b0052d838522f34e2743965474bf3cc8cac398d380e6388ca27de50aa859"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_16384/export.json": {
+    "content": "{\n  \"global_step\": 16384,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "9ce7e46ffda6715277ce93f8746dc6f0bf16170cce5cafc32b46b63b9ce3ccce"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_16384/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 25.19910514541387,\n  \"contract_passed\": true\n}\n",
+    "sha256": "30189f5ccc4e7424a191e48fabd68ccb0c15b003695f777c2bc581a33db21e4d"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_24576/export.json": {
+    "content": "{\n  \"global_step\": 24576,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "3103b3c99d5908cc94b62be7750d552b8dbae3b6baad5e03aaba42eec3ddbdae"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T1/cnn-mlp-ref_nce8x/seed0/step_24576/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 21.67543296985247,\n  \"contract_passed\": true\n}\n",
+    "sha256": "0828e158063818a0f2c692b7850970026616e3db4faefb1bc5619ef6859904b0"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"T2\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 24576,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 128,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"gpu1901\",\n  \"dataloader_workers\": 4,\n  \"pid\": 535039\n}\n",
+    "sha256": "d6387a897b872fb20967b08068bcec417623371ac2fedd5036bc36d5fc09c477"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/config.json": {
+    "content": "{\n  \"combo\": \"cnn-mlp-ref_nce8x\",\n  \"encoder\": \"cnn\",\n  \"predictor\": \"mlp\",\n  \"loss\": \"ref_nce8x\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"batch_size\": 128,\n  \"val_frac\": 0.1,\n  \"resume_step\": 0,\n  \"resume_checkpoint\": null,\n  \"continuation_lr\": null,\n  \"continuation_schedule_steps\": null,\n  \"train_episodes\": 2999,\n  \"precision\": \"32-true\",\n  \"loss_weights\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"disable_tf32\": true,\n  \"encoder_config\": null,\n  \"optim\": {\n    \"encoder\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    },\n    \"predictor\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    }\n  },\n  \"ref_long\": {\n    \"dim\": 256,\n    \"width\": 32,\n    \"hidden\": 512\n  },\n  \"lewm_long\": {\n    \"dim\": 96,\n    \"heads\": 4,\n    \"dim_head\": 24,\n    \"patch\": 8,\n    \"enc_depth\": 6,\n    \"enc_mlp\": 384,\n    \"pred_depth\": 6,\n    \"pred_mlp\": 384,\n    \"proj_hidden\": 384,\n    \"pred_dropout\": 0.1,\n    \"sigreg_weight\": 0.1\n  },\n  \"parameters\": {\n    \"encoder\": 873544,\n    \"predictor\": 687776\n  },\n  \"float32_mib\": 5.96,\n  \"onnx_mib\": 6.06,\n  \"train_seconds\": 4021.8,\n  \"host\": \"gpu1901\",\n  \"gpu\": \"NVIDIA GeForce RTX 2080 Ti\",\n  \"torch\": \"2.14.1+cu130\",\n  \"python\": \"3.11.17\",\n  \"git_commit\": \"ea83c90a6957c30d1253c64ac02c38a074af3e3b\",\n  \"slurm_job_id\": \"245511\"\n}\n",
+    "sha256": "c89768de00d787a46418e4d67b9270d798444d4d9074c2f42720d0a9811b92dc"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/done.json": {
+    "content": "{\"eval_exit_codes\": {}, \"train_seconds\": 4021.8}\n",
+    "sha256": "e09d8b714329c03fde3f56d6c9e6804e326ee45d3def1fb1fa1883fd06650c5d"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/step_04096/export.json": {
+    "content": "{\n  \"global_step\": 4096,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "4e04b7b4eb7948f04f234517f481c8213e4c833262d1c9652ba6fc06090f1a51"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/step_04096/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 23.03476482617587,\n  \"contract_passed\": true\n}\n",
+    "sha256": "8224ed7e9e215aa6bbaafba83116fa032f06a95663bf18a7b85a843dfc4cc312"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/step_08192/export.json": {
+    "content": "{\n  \"global_step\": 8192,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "3f7958c00ef83851ffc2b3dc9912832ff9b8c73c534f57849f02e6ee7387ac0c"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/step_08192/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 22.349206349206348,\n  \"contract_passed\": true\n}\n",
+    "sha256": "6abdd3c28923ed4f3b9ee3236c07c6c6cc3418b8e3d883329821e84ca93a050c"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/step_16384/export.json": {
+    "content": "{\n  \"global_step\": 16384,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "9ce7e46ffda6715277ce93f8746dc6f0bf16170cce5cafc32b46b63b9ce3ccce"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/step_16384/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 24.068376068376068,\n  \"contract_passed\": true\n}\n",
+    "sha256": "e286d93b2a0ea5ab097c3a9da012197bdbea3db56471e0e162f12cd5c40368d8"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/step_24576/export.json": {
+    "content": "{\n  \"global_step\": 24576,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "3103b3c99d5908cc94b62be7750d552b8dbae3b6baad5e03aaba42eec3ddbdae"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T2/cnn-mlp-ref_nce8x/seed0/step_24576/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 26.29727626459144,\n  \"contract_passed\": true\n}\n",
+    "sha256": "24809b2be1df239954ee9a728d81b3251f8e7cbd663d122e01c80ccb825a28ff"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"T3\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 24576,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 128,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"gpu1902\",\n  \"dataloader_workers\": 4,\n  \"pid\": 651846\n}\n",
+    "sha256": "f6af6370ce05843369041b346ad80be8dcaa6cd269bcd3c38afc2ee09b158f93"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/config.json": {
+    "content": "{\n  \"combo\": \"cnn-mlp-ref_nce8x\",\n  \"encoder\": \"cnn\",\n  \"predictor\": \"mlp\",\n  \"loss\": \"ref_nce8x\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"batch_size\": 128,\n  \"val_frac\": 0.1,\n  \"resume_step\": 0,\n  \"resume_checkpoint\": null,\n  \"continuation_lr\": null,\n  \"continuation_schedule_steps\": null,\n  \"train_episodes\": 2999,\n  \"precision\": \"32-true\",\n  \"loss_weights\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"disable_tf32\": true,\n  \"encoder_config\": null,\n  \"optim\": {\n    \"encoder\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    },\n    \"predictor\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    }\n  },\n  \"ref_long\": {\n    \"dim\": 256,\n    \"width\": 32,\n    \"hidden\": 512\n  },\n  \"lewm_long\": {\n    \"dim\": 96,\n    \"heads\": 4,\n    \"dim_head\": 24,\n    \"patch\": 8,\n    \"enc_depth\": 6,\n    \"enc_mlp\": 384,\n    \"pred_depth\": 6,\n    \"pred_mlp\": 384,\n    \"proj_hidden\": 384,\n    \"pred_dropout\": 0.1,\n    \"sigreg_weight\": 0.1\n  },\n  \"parameters\": {\n    \"encoder\": 873544,\n    \"predictor\": 687776\n  },\n  \"float32_mib\": 5.96,\n  \"onnx_mib\": 6.06,\n  \"train_seconds\": 4815.2,\n  \"host\": \"gpu1902\",\n  \"gpu\": \"NVIDIA GeForce RTX 2080 Ti\",\n  \"torch\": \"2.14.1+cu130\",\n  \"python\": \"3.11.17\",\n  \"git_commit\": \"ea83c90a6957c30d1253c64ac02c38a074af3e3b\",\n  \"slurm_job_id\": \"245508\"\n}\n",
+    "sha256": "13e79d786cb6e694acedf6cafa9db10c82ab0a7a92e5c71906dd98cf6f996068"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/done.json": {
+    "content": "{\"eval_exit_codes\": {}, \"train_seconds\": 4815.2}\n",
+    "sha256": "b0fdb4ef3c5e04366e72d30fcd154d3a7c709d1ad17cc302645f89b4b5279305"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/step_04096/export.json": {
+    "content": "{\n  \"global_step\": 4096,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "4e04b7b4eb7948f04f234517f481c8213e4c833262d1c9652ba6fc06090f1a51"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/step_04096/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 23.48297428769979,\n  \"contract_passed\": true\n}\n",
+    "sha256": "7b6e12ffdfa10733f395c41a0b86ada932b6e315d62a3be5ecd919db5b08503f"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/step_08192/export.json": {
+    "content": "{\n  \"global_step\": 8192,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "3f7958c00ef83851ffc2b3dc9912832ff9b8c73c534f57849f02e6ee7387ac0c"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/step_08192/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 23.192862045298558,\n  \"contract_passed\": true\n}\n",
+    "sha256": "1aa49ef423f33e7bd664c8d408624c1dbdbfc4dd845c51c265baa86057deef11"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/step_16384/export.json": {
+    "content": "{\n  \"global_step\": 16384,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "9ce7e46ffda6715277ce93f8746dc6f0bf16170cce5cafc32b46b63b9ce3ccce"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/step_16384/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 23.532033426183844,\n  \"contract_passed\": true\n}\n",
+    "sha256": "6c1f9140e93a9297710edca96dc0338dcafd8441d2d95190fa627ff2bb7ff6c1"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/step_24576/export.json": {
+    "content": "{\n  \"global_step\": 24576,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "3103b3c99d5908cc94b62be7750d552b8dbae3b6baad5e03aaba42eec3ddbdae"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T3/cnn-mlp-ref_nce8x/seed0/step_24576/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 20.936802973977695,\n  \"contract_passed\": true\n}\n",
+    "sha256": "b92e68fe5196dd904963cee39e258531c678a765a416ac2ca2782e638523692c"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"T4\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 24576,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 128,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"braves\",\n  \"dataloader_workers\": 5,\n  \"pid\": 2484371\n}\n",
+    "sha256": "ceed7fe927c773ab817ee22c682d0a4b34edfd3e860b3dc4101627c8c980f849"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/config.json": {
+    "content": "{\n  \"combo\": \"cnn-mlp-ref_nce8x\",\n  \"encoder\": \"cnn\",\n  \"predictor\": \"mlp\",\n  \"loss\": \"ref_nce8x\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"batch_size\": 128,\n  \"val_frac\": 0.1,\n  \"resume_step\": 0,\n  \"resume_checkpoint\": null,\n  \"continuation_lr\": null,\n  \"continuation_schedule_steps\": null,\n  \"train_episodes\": 2999,\n  \"precision\": \"32-true\",\n  \"loss_weights\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"disable_tf32\": true,\n  \"encoder_config\": null,\n  \"optim\": {\n    \"encoder\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    },\n    \"predictor\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    }\n  },\n  \"ref_long\": {\n    \"dim\": 256,\n    \"width\": 32,\n    \"hidden\": 512\n  },\n  \"lewm_long\": {\n    \"dim\": 96,\n    \"heads\": 4,\n    \"dim_head\": 24,\n    \"patch\": 8,\n    \"enc_depth\": 6,\n    \"enc_mlp\": 384,\n    \"pred_depth\": 6,\n    \"pred_mlp\": 384,\n    \"proj_hidden\": 384,\n    \"pred_dropout\": 0.1,\n    \"sigreg_weight\": 0.1\n  },\n  \"parameters\": {\n    \"encoder\": 873544,\n    \"predictor\": 687776\n  },\n  \"float32_mib\": 5.96,\n  \"onnx_mib\": 6.06,\n  \"train_seconds\": 2938.9,\n  \"host\": \"braves\",\n  \"gpu\": \"NVIDIA GeForce RTX 5060 Ti\",\n  \"torch\": \"2.14.1+cu130\",\n  \"python\": \"3.11.17\",\n  \"git_commit\": \"ea83c90a6957c30d1253c64ac02c38a074af3e3b\",\n  \"slurm_job_id\": null\n}\n",
+    "sha256": "29f25be5d61fcfcb2af2e83c727c63ed903746d8d4181775c5d5d393078b96c0"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/done.json": {
+    "content": "{\"eval_exit_codes\": {}, \"train_seconds\": 2938.9}\n",
+    "sha256": "ff98af957409ff1ba08e494cacac9eb43eefedff9eb2875751771f88546b0659"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_04096/export.json": {
+    "content": "{\n  \"global_step\": 4096,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "4e04b7b4eb7948f04f234517f481c8213e4c833262d1c9652ba6fc06090f1a51"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_04096/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 21.146433041301627,\n  \"contract_passed\": true\n}\n",
+    "sha256": "212144ebce0bf17b1a3de76ea97f53a1880f0d21f013acdf0201ce6c7cb90f50"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_08192/export.json": {
+    "content": "{\n  \"global_step\": 8192,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "3f7958c00ef83851ffc2b3dc9912832ff9b8c73c534f57849f02e6ee7387ac0c"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_08192/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 23.03476482617587,\n  \"contract_passed\": true\n}\n",
+    "sha256": "8224ed7e9e215aa6bbaafba83116fa032f06a95663bf18a7b85a843dfc4cc312"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_16384/export.json": {
+    "content": "{\n  \"global_step\": 16384,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "9ce7e46ffda6715277ce93f8746dc6f0bf16170cce5cafc32b46b63b9ce3ccce"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_16384/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 21.041095890410958,\n  \"contract_passed\": true\n}\n",
+    "sha256": "5254b77164b13338b2aacbd2b5078b1f4f988003dd13cca851ec501b6faa31ad"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_24576/export.json": {
+    "content": "{\n  \"global_step\": 24576,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6352532\n}\n",
+    "sha256": "3103b3c99d5908cc94b62be7750d552b8dbae3b6baad5e03aaba42eec3ddbdae"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T4/cnn-mlp-ref_nce8x/seed0/step_24576/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.058246612548828,\n  \"cpu_estimated_seconds\": 24.154395997140814,\n  \"contract_passed\": true\n}\n",
+    "sha256": "9d2d7cb1f8f0b4d96e9a2f9aa49e62392d7dc68a03893c194a264f1caf0f3776"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"T5\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 24576,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 128,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"gpu1904\",\n  \"dataloader_workers\": 4,\n  \"pid\": 324911\n}\n",
+    "sha256": "44a7ba8dcc6e0e49b013287bf21bac82d2c3967f25a827993f8c87f9e3939006"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/config.json": {
+    "content": "{\n  \"combo\": \"cnn-mlp-ref_nce8x\",\n  \"encoder\": \"cnn\",\n  \"predictor\": \"mlp\",\n  \"loss\": \"ref_nce8x\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"batch_size\": 128,\n  \"val_frac\": 0.1,\n  \"resume_step\": 0,\n  \"resume_checkpoint\": null,\n  \"continuation_lr\": null,\n  \"continuation_schedule_steps\": null,\n  \"train_episodes\": 2999,\n  \"precision\": \"32-true\",\n  \"loss_weights\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"disable_tf32\": true,\n  \"encoder_config\": null,\n  \"optim\": {\n    \"encoder\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    },\n    \"predictor\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    }\n  },\n  \"ref_long\": {\n    \"dim\": 256,\n    \"width\": 32,\n    \"hidden\": 512\n  },\n  \"lewm_long\": {\n    \"dim\": 96,\n    \"heads\": 4,\n    \"dim_head\": 24,\n    \"patch\": 8,\n    \"enc_depth\": 6,\n    \"enc_mlp\": 384,\n    \"pred_depth\": 6,\n    \"pred_mlp\": 384,\n    \"proj_hidden\": 384,\n    \"pred_dropout\": 0.1,\n    \"sigreg_weight\": 0.1\n  },\n  \"parameters\": {\n    \"encoder\": 873544,\n    \"predictor\": 687776\n  },\n  \"float32_mib\": 5.96,\n  \"onnx_mib\": 6.06,\n  \"train_seconds\": 3813.0,\n  \"host\": \"gpu1904\",\n  \"gpu\": \"NVIDIA GeForce RTX 2080 Ti\",\n  \"torch\": \"2.14.1+cu130\",\n  \"python\": \"3.11.17\",\n  \"git_commit\": \"ea83c90a6957c30d1253c64ac02c38a074af3e3b\",\n  \"slurm_job_id\": \"245609\"\n}\n",
+    "sha256": "bd3cf817da2de69e1c3cbbb80d26c1b19fa1d04a2c924fbd8e3fc30ebd66fbfa"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/done.json": {
+    "content": "{\"eval_exit_codes\": {}, \"train_seconds\": 3813.0}\n",
+    "sha256": "a0fc1ae54c5456a865128a99394a5823e840e9634f3b3e8ce63d1fe61bae0044"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_04096/export.json": {
+    "content": "{\n  \"global_step\": 4096,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6351974\n}\n",
+    "sha256": "783da5e145125593140c9e756719a40a62b903504f8d1398fde39a92f4aa0f58"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_04096/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 29.616126205083262,\n  \"contract_passed\": true\n}\n",
+    "sha256": "3cb934d1a275b7b7cd59c6f5d209675cccc7221eef73121c2e4df16bccca26a6"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_08192/export.json": {
+    "content": "{\n  \"global_step\": 8192,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6351974\n}\n",
+    "sha256": "518bdb4698c983b8f106e2fbfd05f5fcdd74bf96d8fc73da95affa96109689c5"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_08192/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 30.198391420911527,\n  \"contract_passed\": true\n}\n",
+    "sha256": "090da44c5863b2011b7603836fee8a60290ac76bcfcfb2fefb77bc15dff14eaa"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_16384/export.json": {
+    "content": "{\n  \"global_step\": 16384,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6351974\n}\n",
+    "sha256": "f00ae925fdc59886414d19372bbab43e9a1407dc755986dca7109dededbe8ce7"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_16384/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 21.400886637112094,\n  \"contract_passed\": true\n}\n",
+    "sha256": "9886e0cf07c210e9af26eec09acaabaa72c47d19e6738c28084eeb70212761a3"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_24576/export.json": {
+    "content": "{\n  \"global_step\": 24576,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6351974\n}\n",
+    "sha256": "0988bc95740780f8ff30ec29a4915eddf1095a02b774f1f3c65132a2808bf618"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T5/cnn-mlp-ref_nce8x/seed0/step_24576/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 34.44648318042813,\n  \"contract_passed\": true\n}\n",
+    "sha256": "0cde2bdf2e2673e72713684646f73d069ed05c35ce98b9e624d0d4e232487fbb"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/candidate-config.json": {
+    "content": "{\n  \"candidate\": \"T6\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"loss\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"nominal_schedule_steps\": 24576,\n  \"optimizer\": {\n    \"lr\": 0.001,\n    \"weight_decay\": 0.0001,\n    \"schedule\": \"cosine\",\n    \"clip\": null\n  },\n  \"batch_size\": 128,\n  \"precision\": \"32-true\",\n  \"tf32_disabled\": true,\n  \"train_episodes\": [\n    0,\n    2998\n  ],\n  \"host\": \"gpu2301\",\n  \"dataloader_workers\": 4,\n  \"pid\": 3789693\n}\n",
+    "sha256": "74eca9d83ce396054760d95d00a687357a4078a3c76304e3ca979da045e032cc"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/config.json": {
+    "content": "{\n  \"combo\": \"cnn-mlp-ref_nce8x\",\n  \"encoder\": \"cnn\",\n  \"predictor\": \"mlp\",\n  \"loss\": \"ref_nce8x\",\n  \"seed\": 0,\n  \"steps\": 24576,\n  \"batch_size\": 128,\n  \"val_frac\": 0.1,\n  \"resume_step\": 0,\n  \"resume_checkpoint\": null,\n  \"continuation_lr\": null,\n  \"continuation_schedule_steps\": null,\n  \"train_episodes\": 2999,\n  \"precision\": \"32-true\",\n  \"loss_weights\": {\n    \"mse\": 25,\n    \"infonce\": 8,\n    \"tau\": 0.1,\n    \"vcreg\": 1,\n    \"vcreg_t\": 1,\n    \"sigreg\": 0\n  },\n  \"disable_tf32\": true,\n  \"encoder_config\": null,\n  \"optim\": {\n    \"encoder\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    },\n    \"predictor\": {\n      \"lr\": 0.001,\n      \"weight_decay\": 0.0001,\n      \"schedule\": \"cosine\",\n      \"clip\": null\n    }\n  },\n  \"ref_long\": {\n    \"dim\": 256,\n    \"width\": 32,\n    \"hidden\": 512\n  },\n  \"lewm_long\": {\n    \"dim\": 96,\n    \"heads\": 4,\n    \"dim_head\": 24,\n    \"patch\": 8,\n    \"enc_depth\": 6,\n    \"enc_mlp\": 384,\n    \"pred_depth\": 6,\n    \"pred_mlp\": 384,\n    \"proj_hidden\": 384,\n    \"pred_dropout\": 0.1,\n    \"sigreg_weight\": 0.1\n  },\n  \"parameters\": {\n    \"encoder\": 873544,\n    \"predictor\": 687776\n  },\n  \"float32_mib\": 5.96,\n  \"onnx_mib\": 6.06,\n  \"train_seconds\": 3794.4,\n  \"host\": \"gpu2301\",\n  \"gpu\": \"NVIDIA L40\",\n  \"torch\": \"2.14.1+cu130\",\n  \"python\": \"3.11.17\",\n  \"git_commit\": \"ea83c90a6957c30d1253c64ac02c38a074af3e3b\",\n  \"slurm_job_id\": \"245607\"\n}\n",
+    "sha256": "60bda73ca40845077349bfeeefb9baadcfcb3f51f184b7d4ba804a3c6d4634ce"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/done.json": {
+    "content": "{\"eval_exit_codes\": {}, \"train_seconds\": 3794.4}\n",
+    "sha256": "dd80160785241b77016ef63628c6d97a6c66032117a634128f8ca01bd5169ae1"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/step_04096/export.json": {
+    "content": "{\n  \"global_step\": 4096,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6351974\n}\n",
+    "sha256": "783da5e145125593140c9e756719a40a62b903504f8d1398fde39a92f4aa0f58"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/step_04096/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 24.068376068376068,\n  \"contract_passed\": true\n}\n",
+    "sha256": "473523448210afe17b7ccd875cfa828e02976e34dba575296e0f7a7536a3e0ac"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/step_08192/export.json": {
+    "content": "{\n  \"global_step\": 8192,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6351974\n}\n",
+    "sha256": "518bdb4698c983b8f106e2fbfd05f5fcdd74bf96d8fc73da95affa96109689c5"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/step_08192/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 25.124163568773234,\n  \"contract_passed\": true\n}\n",
+    "sha256": "38653534458a539b3b7cf9a04d4a2914a087579054e7ea89712e73b237c3f50a"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/step_16384/export.json": {
+    "content": "{\n  \"global_step\": 16384,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6351974\n}\n",
+    "sha256": "f00ae925fdc59886414d19372bbab43e9a1407dc755986dca7109dededbe8ce7"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/step_16384/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 23.78043631245602,\n  \"contract_passed\": true\n}\n",
+    "sha256": "7f1e00179fdc072c8b3d068dee35f910fe2d7b73a8635787bc812f473c928c1d"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/step_24576/export.json": {
+    "content": "{\n  \"global_step\": 24576,\n  \"optimizer_count\": 2,\n  \"scheduler_count\": 2,\n  \"training_parameters\": 1561320,\n  \"onnx_bytes\": 6351974\n}\n",
+    "sha256": "0988bc95740780f8ff30ec29a4915eddf1095a02b774f1f3c65132a2808bf618"
+  },
+  "corpus/experiments/structured_dynamics_improvement/training/T6/cnn-mlp-ref_nce8x/seed0/step_24576/submission_passed.json": {
+    "content": "{\n  \"onnx_mib\": 6.057714462280273,\n  \"cpu_estimated_seconds\": 31.434418604651164,\n  \"contract_passed\": true\n}\n",
+    "sha256": "22759ffeee0cf84607c3d55edf2a8299a0f8f9051075473a71503ade4630e40c"
+  }
+}

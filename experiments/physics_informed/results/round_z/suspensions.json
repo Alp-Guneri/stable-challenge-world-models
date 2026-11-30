@@ -1,0 +1,187 @@
+{
+  "L1": {
+    "experiment": "L1",
+    "candidate": "F5",
+    "status": "completed",
+    "update": 100000,
+    "checkpoint": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/step_100000/training.ckpt",
+    "sha256": "50773c3b1132d2d25f245766bc5b02f3da2a2ab71204c2f71ece0433a4ad4660",
+    "original_updates": 100000,
+    "job_step": "245508_1",
+    "node": "gpu2003",
+    "gpu": "RTX 2080 Ti",
+    "scheduler": [
+      {
+        "class": "CosineAnnealingLR",
+        "T_max": 100000,
+        "eta_min": 0.0,
+        "last_epoch": 100000,
+        "lr": 0.0
+      },
+      {
+        "class": "CosineAnnealingLR",
+        "T_max": 100000,
+        "eta_min": 0.0,
+        "last_epoch": 100000,
+        "lr": 0.0
+      }
+    ],
+    "resume": null,
+    "resume_on_existing_allocation": null,
+    "candidate_config": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L1/cnn-mlp-ref_nce8x/seed0/candidate-config.json",
+    "rng": [],
+    "sampled_windows_consumed": 12800000,
+    "dataloader_prefetch_queue_serialized": false,
+    "capture_method": "final checkpoint",
+    "training_step_released": true
+  },
+  "L3": {
+    "experiment": "L3",
+    "candidate": "T4",
+    "status": "suspended",
+    "update": 94208,
+    "checkpoint": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_94208/training.ckpt",
+    "sha256": "04479da18d6709533176bc23ddae837baaf670cf4131b09f1c23043a6ecccdc8",
+    "original_updates": 100000,
+    "job_step": "247779.4",
+    "node": "gpu2301",
+    "gpu": "L40",
+    "scheduler": [
+      {
+        "class": "CosineAnnealingLR",
+        "T_max": 100000,
+        "eta_min": 0.0,
+        "last_epoch": 94208,
+        "lr": 8.254642044687212e-06
+      },
+      {
+        "class": "CosineAnnealingLR",
+        "T_max": 100000,
+        "eta_min": 0.0,
+        "last_epoch": 94208,
+        "lr": 8.254642044687212e-06
+      }
+    ],
+    "resume": "env -u LD_LIBRARY_PATH OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 /cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python -u experiments/ablations/train.py --encoder cnn --predictor mlp --candidate T4 --name L3 --steps 100000 --milestones 4096 8192 16384 24576 32768 49152 65536 81920 100000 --loss ref_nce8x --seeds 1 --workers 3 --val-frac .1 --batch-size 128 --precision 32-true --disable-tf32 --recovery-interval 2048 --results-root /cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training --skip-eval --resume-checkpoint /cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_94208/training.ckpt",
+    "resume_on_existing_allocation": "srun --overlap --exact --jobid=247779 -N1 -n1 -c8 --mem=32G --gres=gpu:1 env -u LD_LIBRARY_PATH OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 /cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python -u experiments/ablations/train.py --encoder cnn --predictor mlp --candidate T4 --name L3 --steps 100000 --milestones 4096 8192 16384 24576 32768 49152 65536 81920 100000 --loss ref_nce8x --seeds 1 --workers 3 --val-frac .1 --batch-size 128 --precision 32-true --disable-tf32 --recovery-interval 2048 --results-root /cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training --skip-eval --resume-checkpoint /cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/step_94208/training.ckpt",
+    "candidate_config": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L3/cnn-mlp-ref_nce8x/seed0/candidate-config.json",
+    "rng": [],
+    "sampled_windows_consumed": 12058624,
+    "dataloader_prefetch_queue_serialized": false,
+    "capture_method": "next published optimizer-boundary recovery",
+    "training_step_released": true
+  },
+  "L4": {
+    "experiment": "L4",
+    "candidate": "T1",
+    "status": "suspended",
+    "update": 88064,
+    "checkpoint": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_88064/training.ckpt",
+    "sha256": "fba0edcb209313caeecee37e975e1cffb5eef550366e5960ab5e3f9d72423c85",
+    "original_updates": 100000,
+    "job_step": "245508_3.37",
+    "node": "gpu1902",
+    "gpu": "RTX 2080 Ti",
+    "scheduler": [
+      {
+        "class": "CosineAnnealingLR",
+        "T_max": 100000,
+        "eta_min": 0.0,
+        "last_epoch": 88064,
+        "lr": 3.474261781627456e-05
+      },
+      {
+        "class": "CosineAnnealingLR",
+        "T_max": 100000,
+        "eta_min": 0.0,
+        "last_epoch": 88064,
+        "lr": 3.474261781627456e-05
+      }
+    ],
+    "resume": "env -u LD_LIBRARY_PATH OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 /cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python -u experiments/ablations/train.py --encoder cnn --predictor mlp --candidate T1 --name L4 --steps 100000 --milestones 4096 8192 16384 24576 32768 49152 65536 81920 100000 --loss ref_nce8x --seeds 1 --workers 3 --val-frac .1 --batch-size 128 --precision 32-true --disable-tf32 --recovery-interval 2048 --results-root /cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training --skip-eval --resume-checkpoint /cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_88064/training.ckpt",
+    "resume_on_existing_allocation": "srun --overlap --exact --jobid=245508 -N1 -n1 -c6 --mem=32G --gres=gpu:1 env -u LD_LIBRARY_PATH OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 /cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python -u experiments/ablations/train.py --encoder cnn --predictor mlp --candidate T1 --name L4 --steps 100000 --milestones 4096 8192 16384 24576 32768 49152 65536 81920 100000 --loss ref_nce8x --seeds 1 --workers 3 --val-frac .1 --batch-size 128 --precision 32-true --disable-tf32 --recovery-interval 2048 --results-root /cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training --skip-eval --resume-checkpoint /cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/step_88064/training.ckpt",
+    "candidate_config": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L4/cnn-mlp-ref_nce8x/seed0/candidate-config.json",
+    "rng": [],
+    "sampled_windows_consumed": 11272192,
+    "dataloader_prefetch_queue_serialized": false,
+    "capture_method": "next published optimizer-boundary recovery",
+    "training_step_released": true
+  },
+  "L2": {
+    "experiment": "L2",
+    "candidate": "T5",
+    "status": "suspended",
+    "update": 90112,
+    "checkpoint": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_90112/training.ckpt",
+    "sha256": "597fa9a08044106f165f967d4528837d4296bdedcf97f2e3cc76dbfdb1295aae",
+    "original_updates": 100000,
+    "job_step": "245508_2.39",
+    "node": "gpu1901",
+    "gpu": "RTX 2080 Ti",
+    "scheduler": [
+      {
+        "class": "CosineAnnealingLR",
+        "T_max": 100000,
+        "eta_min": 0.0,
+        "last_epoch": 90112,
+        "lr": 2.3931035502890492e-05
+      },
+      {
+        "class": "CosineAnnealingLR",
+        "T_max": 100000,
+        "eta_min": 0.0,
+        "last_epoch": 90112,
+        "lr": 2.3931035502890492e-05
+      }
+    ],
+    "resume": "env -u LD_LIBRARY_PATH OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 /cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python -u experiments/ablations/train.py --encoder cnn --predictor mlp --candidate T5 --name L2 --steps 100000 --milestones 4096 8192 16384 24576 32768 49152 65536 81920 100000 --loss ref_nce8x --seeds 1 --workers 3 --val-frac .1 --batch-size 128 --precision 32-true --disable-tf32 --recovery-interval 2048 --results-root /cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training --skip-eval --resume-checkpoint /cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_90112/training.ckpt",
+    "resume_on_existing_allocation": "srun --overlap --exact --jobid=245511 -N1 -n1 -c6 --mem=32G --gres=gpu:1 env -u LD_LIBRARY_PATH OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 /cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python -u experiments/ablations/train.py --encoder cnn --predictor mlp --candidate T5 --name L2 --steps 100000 --milestones 4096 8192 16384 24576 32768 49152 65536 81920 100000 --loss ref_nce8x --seeds 1 --workers 3 --val-frac .1 --batch-size 128 --precision 32-true --disable-tf32 --recovery-interval 2048 --results-root /cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training --skip-eval --resume-checkpoint /cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/step_90112/training.ckpt",
+    "candidate_config": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/breakthrough_campaign/training/L2/cnn-mlp-ref_nce8x/seed0/candidate-config.json",
+    "rng": [],
+    "sampled_windows_consumed": 11534336,
+    "dataloader_prefetch_queue_serialized": false,
+    "capture_method": "next published optimizer-boundary recovery",
+    "training_step_released": true
+  },
+  "Y1": {
+    "experiment": "Y1",
+    "candidate": "X4",
+    "status": "suspended",
+    "update": 45056,
+    "checkpoint": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/training/Y1/cnn-mlp-ref_nce8x/seed0/step_45056/training.ckpt",
+    "sha256": "c4d1151fbd267c3ecee76a16cc6b14bb0b61b90a7a3f5bf8f9f1cd41ea21907b",
+    "original_updates": 100000,
+    "job_step": "247779.25",
+    "node": "gpu2301",
+    "gpu": "L40",
+    "scheduler": [
+      {
+        "class": "CosineAnnealingLR",
+        "T_max": 100000,
+        "eta_min": 0.0,
+        "last_epoch": 45056,
+        "lr": 0.0005773482958811877
+      },
+      {
+        "class": "CosineAnnealingLR",
+        "T_max": 100000,
+        "eta_min": 0.0,
+        "last_epoch": 45056,
+        "lr": 0.0005773482958811877
+      }
+    ],
+    "resume": "env -u LD_LIBRARY_PATH OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 /cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python -u experiments/ablations/train.py --encoder cnn --predictor mlp --candidate X4 --name Y1 --steps 100000 --milestones 4096 8192 16384 24576 32768 49152 65536 81920 100000 --loss ref_nce8x --seeds 1 --workers 3 --val-frac .1 --batch-size 128 --precision 32-true --disable-tf32 --recovery-interval 2048 --results-root /cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/training --skip-eval --resume-checkpoint /cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/training/Y1/cnn-mlp-ref_nce8x/seed0/step_45056/training.ckpt",
+    "resume_on_existing_allocation": "srun --overlap --exact --jobid=247779 -N1 -n1 -c8 --mem=32G --gres=gpu:1 env -u LD_LIBRARY_PATH OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 /cs/local/nbu/people/ashah264/stable-challenge-world-models/.venv/bin/python -u experiments/ablations/train.py --encoder cnn --predictor mlp --candidate X4 --name Y1 --steps 100000 --milestones 4096 8192 16384 24576 32768 49152 65536 81920 100000 --loss ref_nce8x --seeds 1 --workers 3 --val-frac .1 --batch-size 128 --precision 32-true --disable-tf32 --recovery-interval 2048 --results-root /cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/training --skip-eval --resume-checkpoint /cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/training/Y1/cnn-mlp-ref_nce8x/seed0/step_45056/training.ckpt",
+    "candidate_config": "/cs/local/nbu/people/ashah264/stable-challenge-world-models/corpus/experiments/round_y/training/Y1/cnn-mlp-ref_nce8x/seed0/candidate-config.json",
+    "rng": [
+      "cuda",
+      "numpy",
+      "python",
+      "torch"
+    ],
+    "sampled_windows_consumed": 5767168,
+    "dataloader_prefetch_queue_serialized": false,
+    "capture_method": "next published optimizer-boundary recovery",
+    "training_step_released": true
+  }
+}
