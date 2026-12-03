@@ -18,9 +18,13 @@ HYBRIDS=("H1","H2","H3","H4","H5","S1","S2","S3")
 
 
 EXPLORATORY = tuple(f"{prefix}{i}" for prefix in ("X", "Y") for i in range(1, 9)) + ("Z1", "Z2", "Z3", "Z4")
+MULTI_PREDICTOR = ("M1", "M2", "M3", "M4")  # multi_predictor.py
 
 
 def build_candidate(candidate):
+    if candidate in MULTI_PREDICTOR:
+        from multi_predictor import MultiPredictorModel
+        return MultiPredictorModel(candidate)
     if candidate in ("Z1", "Z2", "Z3", "Z4"):
         from round_z_models import RoundZSpatial
         return RoundZSpatial(candidate)
@@ -119,6 +123,11 @@ class CandidateModel(nn.Module):
 def training_forward(self,batch,stage,loss_name):
     model=self.backbone
     frames=reference.to_model_frames(batch["frames"])
+    if model.candidate in MULTI_PREDICTOR:
+        from multi_predictor import training_loss
+        loss, logs = training_loss(self, batch, frames, loss_name)
+        self.log_dict({f"train/{k}": v.detach() for k,v in logs.items()}, on_step=True, on_epoch=False)
+        return {"loss": loss}
     if model.candidate in EXPLORATORY:
         from breakthrough_models import loss_terms
         loss, logs = loss_terms(self, batch, frames, loss_name)

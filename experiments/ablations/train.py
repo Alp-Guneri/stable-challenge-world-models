@@ -380,7 +380,8 @@ def main():
     p.add_argument("--disable-tf32", action="store_true",
                    help="use IEEE float32 kernels on GPUs that support TF32")
     p.add_argument("--candidate", choices=("F1","F2","F3","F4","F5","G1","G2","G3","G4","G5","G6","G7",
-                                           "H1","H2","H3","H4","H5","S1","S2","S3","T1","T2","T3","T4","T5","T6",*(f"{prefix}{i}" for prefix in ("X", "Y") for i in range(1,9)), "Z1", "Z2", "Z3", "Z4", "W1"))
+                                           "H1","H2","H3","H4","H5","S1","S2","S3","T1","T2","T3","T4","T5","T6",*(f"{prefix}{i}" for prefix in ("X", "Y") for i in range(1,9)), "Z1", "Z2", "Z3", "Z4", "W1",
+                                           "M1", "M2", "M3", "M4"))
     p.add_argument("--log-every", type=int, default=1, help="log the training metrics every N steps")
     p.add_argument("--corpus", type=Path, default=ROOT / "corpus")
     p.add_argument("--name", default="default", help="results go to <results-root>/<name>/")
@@ -397,7 +398,8 @@ def main():
         torch.backends.cuda.matmul.allow_tf32 = False
         torch.backends.cudnn.allow_tf32 = False
     if args.resume_checkpoint and (args.seeds != 1 or
-                                   (not args.candidate and (args.encoder, args.predictor, args.loss) != ("cnn", "mlp", "ref"))):
+                                   (not args.candidate and ((args.encoder, args.predictor) != ("cnn", "mlp")
+                                                            or args.loss not in ("ref", "ref_nce8x")))):
         p.error("--resume-checkpoint supports a single reference CNN run")
     if (args.continuation_schedule_steps is None) != (args.continuation_lr is None):
         p.error("continuation learning rate and schedule steps must be specified together")

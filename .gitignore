@@ -55,6 +55,8 @@ experiments/physics_informed/results/**
 !experiments/physics_informed/results/round_z/*.json
 !experiments/physics_informed/results/round_z/*.png
 !experiments/physics_informed/results/round_z/*.html
+!experiments/physics_informed/results/multi_predictor/*.md
+!experiments/physics_informed/results/multi_predictor/*.csv
 # Derived correlation data used in the official-score analysis.
 !experiments/physics_informed/results/official_score_prediction/report/metric_redundancy_matrix.npz
 
