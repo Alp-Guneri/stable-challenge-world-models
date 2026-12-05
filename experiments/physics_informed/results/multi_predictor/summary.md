@@ -4,6 +4,8 @@ Seven runs, one seed each (seed 0), 32,768 updates on one cosine schedule. Gener
 
 **How to read this.** Blend is the local 50/50 mix of retrieval and motion R², scaled so this checkout's untrained floor is 0 and its 6,000-update reference is 1. It is a local proxy, not the official score, and these anchors differ from the archived campaign's, so blends are comparable within this table only. Retrieval has predicted official scores poorly across architectures, so weigh the displacement columns too. With one seed, treat differences smaller than the seed-to-seed spread of earlier replications (F5/G2, F2/G3) as ties.
 
+**Official score.** M4's final export (`step_32768/model.onnx`, SHA-256 prefix `c921836ef169faec`) scored **1.163939** on the official evaluation. It is the highest recorded official score; the archived X8 and F5 (24,576 updates) scored 1.140348 and 1.139752. No other run in this campaign has an official score.
+
 ## Screening split (167 episodes): final checkpoints
 
 | Run | Model | Blend ↑ | Retrieval top-1 ↑ | Green same-maze top-1 ↑ | Action top-1 of 8 ↑ | Motion R² ↑ | Latent NMSE ↓ | Green disp. px ↓ | Red disp. px ↓ |

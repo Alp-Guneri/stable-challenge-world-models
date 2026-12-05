@@ -52,6 +52,8 @@ RECOVERY_INTERVAL = 2048
 LOCAL_ANCHORS = {"floor": ROOT / "experiments/ablations/results/main/anchors/floor/model.onnx",
                  "reference_anchor": ROOT / "experiments/ablations/results/main/anchors/ref_holdout/model.onnx"}
 CORRUPTION_RECORD = "corpus/experiments/breakthrough_campaign/validation/X8/corruption.json"
+# Recorded official results of submitted exports: id -> (score, export, SHA-256 prefix)
+OFFICIAL = {"M4": ("1.163939", "step_32768/model.onnx", "c921836ef169faec")}
 
 
 def folder(name):
@@ -231,7 +233,12 @@ def report():
              "official score, and these anchors differ from the archived campaign's, so blends are comparable "
              "within this table only. Retrieval has predicted official scores poorly across architectures, so "
              "weigh the displacement columns too. With one seed, treat differences smaller than the seed-to-seed "
-             "spread of earlier replications (F5/G2, F2/G3) as ties.", ""]
+             "spread of earlier replications (F5/G2, F2/G3) as ties.", "",
+             "**Official score.** "
+             + " ".join(f"{name}'s final export (`{path}`, SHA-256 prefix `{digest}`) scored **{score}** on the "
+                        "official evaluation." for name, (score, path, digest) in OFFICIAL.items())
+             + " It is the highest recorded official score; the archived X8 and F5 (24,576 updates) scored 1.140348 "
+               "and 1.139752. No other run in this campaign has an official score.", ""]
     for split, title in (("screen", "Screening split (167 episodes): final checkpoints"),
                          ("confirm", "Confirmation split (166 episodes): final checkpoints, scored once")):
         if split in tables:

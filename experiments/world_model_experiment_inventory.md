@@ -15,7 +15,7 @@ This read-only inventory covers full runs, intermediate and recovery checkpoints
 
 ## Main findings
 
-X8 and F5 lead the recorded official results at **1.140348** and **1.139752**. The difference is 0.000596. Spatial models often ranked highly in local retrieval and materially lower on official evaluation. Stage 1–7 results favor the reference backbone, contrastive weighting and action modulation as stable baselines, with several promising but seed- or architecture-dependent changes. Structured diagnostics linked strong position encoding to weak position prediction, which motivated T-series loss and transition interventions. The subsequent extended schedules did not improve both retrieval and speed/forecasting at their final or suspended endpoints. W1 finished all eight milestones but its faster-timescale mechanism did not beat F1 on retrieval, speed or velocity readouts. In the later multi-predictor campaign, averaging five predictors over one encoder improved both F5 and X8 on local screening and confirmation; M4 (X8 + 5 predictors) led every run on blend, retrieval, motion R² and latent NMSE, but has one seed and no official score.
+M4 leads the recorded official results at **1.163939**, followed by X8 at **1.140348** and F5 at **1.139752**. M4 is 0.023591 above X8; X8 and F5 differ by 0.000596. Spatial models often ranked highly in local retrieval and materially lower on official evaluation. Stage 1–7 results favor the reference backbone, contrastive weighting and action modulation as stable baselines, with several promising but seed- or architecture-dependent changes. Structured diagnostics linked strong position encoding to weak position prediction, which motivated T-series loss and transition interventions. The subsequent extended schedules did not improve both retrieval and speed/forecasting at their final or suspended endpoints. W1 finished all eight milestones but its faster-timescale mechanism did not beat F1 on retrieval, speed or velocity readouts. In the later multi-predictor campaign, averaging five predictors over one encoder improved both F5 and X8 on local screening and confirmation; M4 (X8 + 5 predictors) led every run on blend, retrieval, motion R² and latent NMSE, and its final export scored 1.163939 officially, the best recorded result. It has one seed.
 
 ## 1. Early reference, Strong CNN and LeWM
 
@@ -438,7 +438,7 @@ The X variants use the common scratch recipe, keeping T1's dedicated position lo
 | X5 | F5 with X4 hard-negative objective | 83.95% screening, below F5. |
 | X6 | T1 plus zero-initialized causal initial-state/action-prefix/horizon correction of p/v/r; no feedback, static bypass unchanged | 85.66% screening, 0.966400 official. |
 | X7 | T1 with shared 25-step predictor, 2→64→512 action modulation, residual scale 1/5 and five supervised outputs | 82.52% screening. A stale 21,900-update log and lost SSH supervisor did not stop the run. |
-| X8 | T1 + 0.5× auxiliary transitions with detached calibrated p/v errors and equiprobable none/p/v/joint modes | 85.24% screening and best recorded official result, 1.140348. |
+| X8 | T1 + 0.5× auxiliary transitions with detached calibrated p/v errors and equiprobable none/p/v/joint modes | 85.24% screening and official 1.140348, the best recorded result until M4 (1.163939). |
 | L1 | F5 re-trained on a 100,000-update cosine | Completed at 100,000. |
 | L2 | T5 re-trained on a 100,000-update cosine | Suspended at 90,112. |
 | L3 | T4 re-trained on a 100,000-update cosine with its original balance/mixed weights | Suspended at 94,208. |
@@ -483,7 +483,7 @@ W1 used the common 24,576-update scratch schedule on the local RTX 5060 Ti and c
 
 ## 12. Multi-predictor and noise recovery (M1–M4)
 
-This campaign asks whether several independent predictors over one shared encoder, or X8-style latent-noise recovery added to F5, improve on the two best official models. M1–M4 change only the predictor count and the noise-recovery loss. Each predictor rolls out all five action blocks on its own and the exported model outputs their mean. Loss terms that read a prediction are averaged over predictors; terms that read only the encoder's latents are counted once. With one predictor and no noise the loss equals F5's, and with one predictor M4's loss equals X8's; the unit tests check both.
+This campaign asks whether several independent predictors over one shared encoder, or X8-style latent-noise recovery added to F5, improve on the two best official models at the time (X8 and F5). M1–M4 change only the predictor count and the noise-recovery loss. Each predictor rolls out all five action blocks on its own and the exported model outputs their mean. Loss terms that read a prediction are averaged over predictors; terms that read only the encoder's latents are counted once. With one predictor and no noise the loss equals F5's, and with one predictor M4's loss equals X8's; the unit tests check both.
 
 F5 noise recovery follows X8 on F5's undivided latent. At encoded boundaries 1–4 each sample borrows the detached rollout error of a random same-maze sample in the batch (possibly itself). Half of the (sample, boundary) pairs stay clean. The predictor takes one step from the noisy encoded state toward the next encoded state, adding 0.5 × (25× MSE + 8× InfoNCE). F5 has no T1-style calibration, so the error is used at its own size without X8's cap. X8 and M4 read X8's archived T1-calibrated corruption (`corpus/experiments/breakthrough_campaign/validation/X8/corruption.json` · 97cd7401309de199).
 
@@ -497,9 +497,9 @@ All seven runs use the common later scratch recipe except the length: **32,768 u
 | M1 | F5 + latent-noise recovery | 1.57 M. 83.17%/82.95%, blend 1.0345/1.0331. Below F5 on both splits. |
 | M2 | F5 + latent-noise recovery + 5 predictors | 4.04 M. 83.71%/84.52%, blend 1.0445/1.0526. |
 | M3 | F5 + 5 predictors | 4.04 M. 84.37%/83.98%, blend 1.0493/1.0471. Lowest red-wall displacement on both splits (1.564/2.049 px). |
-| M4 | X8 + 5 predictors | 4.31 M, 16.8 MiB ONNX. 85.81%/85.63%, blend 1.0624/1.0642. Best blend, retrieval, motion R², latent NMSE and green-maze displacement on both splits; latent NMSE fell from X8's 0.0529 to 0.0389 on screening. |
+| M4 | X8 + 5 predictors | 4.31 M, 16.8 MiB ONNX. 85.81%/85.63%, blend 1.0624/1.0642. **Official 1.163939** (final 32,768-update export), the best recorded official result. Best blend, retrieval, motion R², latent NMSE and green-maze displacement on both splits; latent NMSE fell from X8's 0.0529 to 0.0389 on screening. |
 
-Five predictors improved both bases on blend, latent NMSE and green-maze displacement on both splits (M3 over F5, M4 over X8). Noise recovery alone on F5 did not help, and M2 and M3 swap order between splits. Each run has one seed, so differences below the seed-to-seed spread of the F5/G2 and F2/G3 replications are ties. The blend is anchored to `floor.onnx` and `ref_holdout.onnx` evaluated in this checkout, so it is comparable within the campaign only, not with historical proxy blends. Local retrieval has transferred poorly to official scores across architectures, and five-predictor exports are 2.6–2.8× larger. No official score is recorded for any run.
+Five predictors improved both bases on blend, latent NMSE and green-maze displacement on both splits (M3 over F5, M4 over X8). Noise recovery alone on F5 did not help, and M2 and M3 swap order between splits. Each run has one seed, so differences below the seed-to-seed spread of the F5/G2 and F2/G3 replications are ties. The blend is anchored to `floor.onnx` and `ref_holdout.onnx` evaluated in this checkout, so it is comparable within the campaign only, not with historical proxy blends. Local retrieval has transferred poorly to official scores across architectures, and five-predictor exports are 2.6–2.8× larger. Only M4 has an official score: its final export scored 1.163939, 0.023591 above the archived X8. The comparison mixes two changes, five predictors and 32,768 rather than 24,576 updates, because the 32,768-update X8 rerun was not submitted.
 
 [Model code](physics_informed/multi_predictor.py) · [Training and evaluation](physics_informed/multi_predictor_campaign.py) · [Tests](physics_informed/test_multi_predictor.py) · [Slurm submission](../slurm_scripts/multi_predictor_submit.sh) · [Complete results](physics_informed/results/multi_predictor/summary.md)
 
@@ -517,10 +517,11 @@ Five predictors improved both bases on blend, latent NMSE and green-maze displac
 
 ## 14. Exact official score ledger
 
-The earlier upload-preparation list is a plan. S3, T2 and T3 appear in it without a verified corresponding official score. Ref Long is 24,000 updates, Strong CNN is 40,000, and seed-0 ×8 reference is 24,576. The master manifest supplies full digests and limitations for each binding.
+The earlier upload-preparation list is a plan. S3, T2 and T3 appear in it without a verified corresponding official score. Ref Long is 24,000 updates, Strong CNN is 40,000, seed-0 ×8 reference is 24,576, and M4 is 32,768. The master manifest supplies full digests and limitations for each binding, except M4, which was scored after the manifest was built. M4's screen and confirm values come from the multi-predictor campaign's stage evaluator, not the checkpoint reevaluation pipeline that produced the other rows; its full SHA-256 is c921836ef169faeca9ba84dbdf1a1a6e81f344df657401c7a547cd128ad24a75.
 
 | Model | Seed | Updates | Official | Screen | Confirm | Coverage | Artifact and SHA-256 prefix |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| M4 | 0 | 32,768 | 1.163939 | 85.81%* | 85.63%* | held out both | exact ONNX `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/step_32768/model.onnx` · c921836ef169faec |
 | X8 | 0 | 24,576 | 1.140348 | 85.24% | 84.97% | held out both | exact ONNX `corpus/experiments/breakthrough_campaign/training/X8/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx` · 22a447684752ec83 |
 | F5 | 0 | 24,576 | 1.139752 | 84.19% | 83.40% | held out both | exact ONNX `corpus/experiments/campaign-stage6-final/training/F5/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx` · 1faa6b8a1768c768 |
 | G5 | 0 | 24,576 | 1.134159 | 84.43% | 83.92% | held out both | exact ONNX `corpus/experiments/campaign-stage7/training/G5/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx` · 98cf2638eab37baa |
@@ -545,7 +546,9 @@ The earlier upload-preparation list is a plan. S3, T2 and T3 appear in it withou
 | X1 | 0 | 24,576 | 0.778523 | 85.06% | 84.94% | held out both | exact ONNX `corpus/experiments/breakthrough_campaign/training/X1/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx` · 44867c285539a555 |
 | Y2 | 0 | 24,576 | 0.750919 | 86.68% | 86.05% | held out both | exact ONNX `corpus/experiments/round_y/training/Y2/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx` · 6500a57bd20ee574 |
 
-[Full official checkpoint provenance](physics_informed/results/master_metrics/report/checkpoint_manifest.csv)
+\* Multi-predictor campaign stage evaluator; see the note above.
+
+[Full official checkpoint provenance](physics_informed/results/master_metrics/report/checkpoint_manifest.csv) · [M4 campaign results](physics_informed/results/multi_predictor/summary.md)
 
 ## 15. Recoverable checkpoint and results ledger
 
@@ -1023,7 +1026,7 @@ This campaign used the stage evaluator rather than the checkpoint reevaluation p
 | M4 | 0 | 8,192 | held out, screen only | 80.66% | — | 1.0263 | 82.99% | 0.9642 | 0.0646 | 6.039 | 4.056 | — | ONNX `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/step_08192/model.onnx` · a7644072dfcae877 · state `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/step_08192/training.ckpt` · cfg `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/config.json` · candidate `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/candidate-config.json` |
 | M4 | 0 | 16,384 | held out, screen only | 84.67% | — | 1.0538 | 85.24% | 0.9650 | 0.0489 | 5.934 | 2.508 | — | ONNX `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/step_16384/model.onnx` · 9475a736f75866c9 · state `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/step_16384/training.ckpt` · cfg `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/config.json` · candidate `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/candidate-config.json` |
 | M4 | 0 | 24,576 | held out, screen only | 85.63% | — | 1.0614 | 85.54% | 0.9664 | 0.0403 | 5.766 | 2.005 | — | ONNX `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/step_24576/model.onnx` · 0936971120aa26f4 · state `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/step_24576/training.ckpt` · cfg `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/config.json` · candidate `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/candidate-config.json` |
-| M4 | 0 | 32,768 | held out both | 85.81% | 85.63% | 1.0624 | 85.42% | 0.9662 | 0.0389 | 5.748 | 1.900 | — | ONNX `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/step_32768/model.onnx` · c921836ef169faec · state `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/step_32768/training.ckpt` · cfg `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/config.json` · candidate `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/candidate-config.json` |
+| M4 | 0 | 32,768 | held out both | 85.81% | 85.63% | 1.0624 | 85.42% | 0.9662 | 0.0389 | 5.748 | 1.900 | 1.163939 | ONNX `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/step_32768/model.onnx` · c921836ef169faec · state `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/step_32768/training.ckpt` · cfg `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/config.json` · candidate `corpus/experiments/multi_predictor/training/M4/cnn-mlp-ref_nce8x/seed0/candidate-config.json` |
 
 ## 16. Archive gaps and verification
 
